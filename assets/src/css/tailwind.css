@@ -104,7 +104,43 @@
 	}
 
 	.qs-dropdown-panel {
-		@apply rounded-xl border border-border-light bg-background p-5 shadow-lg;
+		@apply rounded-2xl border border-border-light bg-background p-6 shadow-lg;
+	}
+
+	.qs-dropdown-grid {
+		@apply grid gap-6 lg:grid-cols-12;
+	}
+
+	.qs-dropdown-main {
+		@apply space-y-5 lg:col-span-8;
+	}
+
+	.qs-dropdown-group-title {
+		@apply text-xs font-semibold uppercase tracking-[0.1em] text-text-muted;
+	}
+
+	.qs-dropdown-list {
+		@apply space-y-2;
+	}
+
+	.qs-dropdown-link {
+		@apply block rounded-lg border border-transparent px-3 py-2 transition-colors duration-200 hover:border-border-light hover:bg-background-soft;
+	}
+
+	.qs-dropdown-title {
+		@apply block text-sm font-semibold leading-snug text-text-primary;
+	}
+
+	.qs-dropdown-desc {
+		@apply block mt-1 text-xs leading-relaxed text-text-muted;
+	}
+
+	.qs-dropdown-aside {
+		@apply rounded-xl border border-border-light bg-background-soft p-4 lg:col-span-4;
+	}
+
+	.qs-dropdown-aside-card {
+		@apply block rounded-lg border border-border-light bg-background p-3 transition-colors duration-200 hover:border-primary-light hover:bg-primary-light/30;
 	}
 
 	.qs-input {
