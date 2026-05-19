@@ -1,13 +1,47 @@
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|40","bottom":"var:preset|spacing|40","left":"var:preset|spacing|24","right":"var:preset|spacing|24"},"blockGap":"var:preset|spacing|20"},"border":{"top":{"color":"var:preset|color|border-light","width":"1px"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull" style="border-top-color:var(--wp--preset--color--border-light);border-top-width:1px;padding-top:var(--wp--preset--spacing--40);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--40);padding-left:var(--wp--preset--spacing--24)">
-	<!-- wp:group {"layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"center","flexWrap":"wrap"}} -->
-	<div class="wp-block-group">
-		<!-- wp:paragraph {"fontSize":"sm","textColor":"text-muted"} -->
-		<p class="has-text-muted-color has-text-color has-sm-font-size">© QodeSphere. All rights reserved.</p>
-		<!-- /wp:paragraph -->
-
-		<!-- wp:site-title {"level":0,"isLink":true,"fontSize":"sm","textColor":"text-secondary"} /-->
+<!-- wp:html -->
+<footer class="bg-navy text-text-inverse">
+	<div class="qs-container py-14">
+		<div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+			<div>
+				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">About</h3>
+				<p class="mt-4 text-sm leading-relaxed text-text-inverse/75">QodeSphere builds enterprise-ready WordPress products, themes, and services with a focus on long-term maintainability.</p>
+			</div>
+			<div>
+				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Products</h3>
+				<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">PostGate</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Floating Forms</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">ContentPilot</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Automerce</a></li>
+				</ul>
+			</div>
+			<div>
+				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Get Help</h3>
+				<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Docs</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">FAQs</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Support Center</a></li>
+					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Contact</a></li>
+				</ul>
+			</div>
+			<div>
+				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Stay Connected</h3>
+				<p class="mt-4 text-sm text-text-inverse/75">Get product updates and implementation insights in your inbox.</p>
+				<div class="mt-4 flex gap-2">
+					<input type="email" class="qs-input border-border-strong bg-background text-text-primary placeholder:text-text-muted" placeholder="you@company.com" aria-label="Email address">
+					<button type="button" class="qs-btn qs-btn-primary px-4">Join</button>
+				</div>
+			</div>
+		</div>
+		<div class="mt-10 border-t border-text-inverse/15 pt-6 text-sm text-text-inverse/60">
+			<div class="flex flex-wrap items-center justify-between gap-3">
+				<p>© QodeSphere. All rights reserved.</p>
+				<div class="flex gap-4">
+					<a href="#" class="text-text-inverse/60 hover:text-text-inverse">Privacy</a>
+					<a href="#" class="text-text-inverse/60 hover:text-text-inverse">Terms</a>
+				</div>
+			</div>
+		</div>
 	</div>
-	<!-- /wp:group -->
-</div>
-<!-- /wp:group -->
+</footer>
+<!-- /wp:html -->
