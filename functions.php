@@ -68,6 +68,26 @@ function qodesphere_enqueue_styles() {
 add_action( 'wp_enqueue_scripts', 'qodesphere_enqueue_styles' );
 
 /**
+ * Enqueues interactive frontend scripts.
+ */
+function qodesphere_enqueue_scripts() {
+	$script_path = 'assets/dist/js/navigation.js';
+
+	if ( ! file_exists( get_theme_file_path( $script_path ) ) ) {
+		return;
+	}
+
+	wp_enqueue_script(
+		'qodesphere-navigation',
+		get_theme_file_uri( $script_path ),
+		array(),
+		qodesphere_asset_version( $script_path ),
+		true
+	);
+}
+add_action( 'wp_enqueue_scripts', 'qodesphere_enqueue_scripts' );
+
+/**
  * Enqueues styles in block editor contexts (post editor + Site Editor iframe).
  */
 function qodesphere_enqueue_editor_styles() {

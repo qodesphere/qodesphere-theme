@@ -31,6 +31,7 @@
 	a:hover {
 		@apply text-primary-hover;
 	}
+
 }
 
 @layer components {
@@ -94,8 +95,16 @@
 		@apply relative;
 	}
 
+	[data-dropdown-trigger] .qs-icon {
+		@apply transition-transform duration-200;
+	}
+
+	[data-dropdown-trigger][aria-expanded="true"] .qs-icon {
+		transform: rotate(180deg);
+	}
+
 	.qs-dropdown-panel {
-		@apply hidden rounded-xl border border-border-light bg-background p-5 shadow-lg;
+		@apply rounded-xl border border-border-light bg-background p-5 shadow-lg;
 	}
 
 	.qs-input {
@@ -110,5 +119,15 @@
 @layer utilities {
 	.qs-stack > * + * {
 		margin-top: var(--qs-stack-space, 1rem);
+	}
+}
+
+body.admin-bar #site-header {
+	top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+	body.admin-bar #site-header {
+		top: 46px;
 	}
 }
