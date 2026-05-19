@@ -6,32 +6,6 @@
 	:root {
 		color-scheme: light;
 	}
-
-	* {
-		@apply border-border-light;
-	}
-
-	body {
-		@apply bg-background font-sans text-base text-text-primary antialiased;
-	}
-
-	h1,
-	h2,
-	h3,
-	h4,
-	h5,
-	h6 {
-		@apply font-serif text-navy;
-	}
-
-	a {
-		@apply text-primary transition-colors duration-200;
-	}
-
-	a:hover {
-		@apply text-primary-hover;
-	}
-
 }
 
 @layer components {
