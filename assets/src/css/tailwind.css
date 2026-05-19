@@ -7,6 +7,10 @@
 		color-scheme: light;
 	}
 
+	* {
+		@apply border-border-light;
+	}
+
 	body {
 		@apply bg-background font-sans text-base text-text-primary antialiased;
 	}
@@ -19,19 +23,79 @@
 	h6 {
 		@apply font-serif text-navy;
 	}
+
+	a {
+		@apply text-primary transition-colors duration-200;
+	}
+
+	a:hover {
+		@apply text-primary-hover;
+	}
 }
 
 @layer components {
+	.qs-container {
+		@apply mx-auto w-full max-w-[1200px] px-4 sm:px-6 lg:px-8;
+	}
+
+	.qs-section {
+		@apply py-16 md:py-20 lg:py-24;
+	}
+
+	.qs-kicker {
+		@apply mb-3 inline-flex items-center rounded-pill border border-border-light bg-background-soft px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-text-muted;
+	}
+
+	.qs-h1 {
+		@apply font-serif text-4xl font-semibold leading-tight text-navy sm:text-5xl lg:text-6xl;
+	}
+
+	.qs-h2 {
+		@apply font-serif text-3xl font-semibold leading-tight text-navy sm:text-4xl lg:text-5xl;
+	}
+
+	.qs-h3 {
+		@apply font-serif text-2xl font-semibold leading-snug text-navy;
+	}
+
+	.qs-body {
+		@apply text-base leading-relaxed text-text-secondary;
+	}
+
+	.qs-small {
+		@apply text-sm leading-relaxed text-text-muted;
+	}
+
 	.qs-btn {
-		@apply inline-flex items-center justify-center gap-2 rounded-md border border-transparent px-5 py-3 text-sm font-semibold leading-none transition-colors duration-200;
+		@apply inline-flex items-center justify-center gap-2 rounded-md border border-transparent px-5 py-3 text-sm font-semibold leading-none transition-all duration-200;
 	}
 
-	.qs-btn--primary {
-		@apply bg-primary text-text-inverse shadow-xs hover:bg-primary-hover hover:shadow-sm;
+	.qs-btn-primary {
+		@apply bg-primary text-text-inverse shadow-xs hover:bg-primary-hover hover:text-text-inverse hover:shadow-sm;
 	}
 
-	.qs-btn--secondary {
+	.qs-btn-outline {
 		@apply border-border-light bg-background text-text-primary hover:bg-background-soft;
+	}
+
+	.qs-card {
+		@apply rounded-xl border border-border-light bg-background p-6 shadow-xs;
+	}
+
+	.qs-badge {
+		@apply inline-flex items-center rounded-pill bg-primary-light px-3 py-1 text-xs font-semibold text-primary;
+	}
+
+	.qs-nav {
+		@apply hidden items-center gap-7 text-sm font-medium text-text-secondary lg:flex;
+	}
+
+	.qs-dropdown {
+		@apply relative;
+	}
+
+	.qs-dropdown-panel {
+		@apply hidden rounded-xl border border-border-light bg-background p-5 shadow-lg;
 	}
 
 	.qs-input {
@@ -40,10 +104,6 @@
 
 	.qs-icon {
 		@apply inline-block h-5 w-5 shrink-0 align-middle;
-	}
-
-	.qs-card {
-		@apply rounded-lg border border-border-light bg-background p-6 shadow-xs;
 	}
 }
 

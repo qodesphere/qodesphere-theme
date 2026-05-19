@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+	<symbol id="qs-icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="m6 9 6 6 6-6"></path>
+	</symbol>
+	<symbol id="qs-icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M5 12h14"></path>
+		<path d="m12 5 7 7-7 7"></path>
+	</symbol>
+	<symbol id="qs-icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<line x1="4" x2="20" y1="12" y2="12"></line>
+		<line x1="4" x2="20" y1="6" y2="6"></line>
+		<line x1="4" x2="20" y1="18" y2="18"></line>
+	</symbol>
+	<symbol id="qs-icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M18 6 6 18"></path>
+		<path d="m6 6 12 12"></path>
+	</symbol>
+	<symbol id="qs-icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M9.94 15.5A2 2 0 0 0 8.5 14.06L6 13.5l2.5-.56A2 2 0 0 0 9.94 11.5L10.5 9l.56 2.5a2 2 0 0 0 1.44 1.44l2.5.56-2.5.56a2 2 0 0 0-1.44 1.44L10.5 18z"></path>
+		<path d="M20 3v4"></path>
+		<path d="M22 5h-4"></path>
+		<path d="M4 17v2"></path>
+		<path d="M5 18H3"></path>
+	</symbol>
+	<symbol id="qs-icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<rect width="20" height="16" x="2" y="4" rx="2"></rect>
+		<path d="m22 7-10 6L2 7"></path>
+	</symbol>
+</svg>

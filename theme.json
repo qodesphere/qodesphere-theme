@@ -365,7 +365,7 @@
 					"lineHeight": "var(--wp--custom--line-heights--tight)"
 				}
 			},
-				"h1": {
+			"h1": {
 					"typography": {
 						"fontSize": "var:preset|font-size|6xl",
 						"lineHeight": "1.1"

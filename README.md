@@ -68,3 +68,6 @@ npm run build
 - Icons:
   - Lucide uses an SVG sprite at `assets/src/icons/lucide-sprite.svg`, copied to `assets/dist/icons/`.
   - Use with `<svg class="qs-icon"><use href="#qs-icon-arrow-right"></use></svg>`.
+
+  ## References:
+  - https://www.greenhouse.com/
