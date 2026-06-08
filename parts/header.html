@@ -1,5 +1,5 @@
 <!-- wp:html -->
-<header id="site-header" class="sticky top-0 z-50 border-b border-border-light bg-background/95 backdrop-blur">
+<header id="site-header" class="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-transparent transition-colors duration-300">
 	<div class="qs-container">
 		<div class="flex h-20 items-center justify-between gap-6">
 			<a href="/" class="inline-flex items-center gap-3 text-navy" aria-label="QodeSphere home">
@@ -9,60 +9,58 @@
 				<span class="text-lg font-semibold tracking-tight">QodeSphere</span>
 			</a>
 
-			<nav class="qs-nav" aria-label="Primary">
-				<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Themes</a>
+			<div class="hidden items-center gap-6 lg:flex">
+				<nav class="qs-nav" aria-label="Primary">
+					<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Themes</a>
 
-				<div class="qs-dropdown" data-dropdown>
-					<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-products">
-						Plugins
-						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
-					</button>
-					<div id="dropdown-products" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
-						<ul class="qs-dropdown-list">
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">PostGate</span><span class="qs-dropdown-desc">Editorial workflow plugin</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Floating Forms</span><span class="qs-dropdown-desc">Conversion-focused form system</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">ContentPilot</span><span class="qs-dropdown-desc">Content automation and governance</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Automerce</span><span class="qs-dropdown-desc">Commerce operations plugin</span></a></li>
-						</ul>
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-products">
+							Plugins
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-products" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
+							<ul class="qs-dropdown-list">
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">PostGate</span><span class="qs-dropdown-desc">Editorial workflow plugin</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Floating Forms</span><span class="qs-dropdown-desc">Conversion-focused form system</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">ContentPilot</span><span class="qs-dropdown-desc">Content automation and governance</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Automerce</span><span class="qs-dropdown-desc">Commerce operations plugin</span></a></li>
+							</ul>
+						</div>
 					</div>
-				</div>
 
-				<div class="qs-dropdown" data-dropdown>
-					<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-services">
-						Services
-						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
-					</button>
-					<div id="dropdown-services" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
-						<ul class="qs-dropdown-list">
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Custom Plugin Development</span><span class="qs-dropdown-desc">Purpose-built features for complex business workflows.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Block Theme Development</span><span class="qs-dropdown-desc">FSE-first theme architecture aligned to your design system.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Performance &amp; Core Web Vitals</span><span class="qs-dropdown-desc">Measured speed improvements across key user journeys.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">WooCommerce Optimization</span><span class="qs-dropdown-desc">Faster storefront, catalog, and checkout experiences.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Support &amp; Maintenance</span><span class="qs-dropdown-desc">Ongoing updates, monitoring, and technical support.</span></a></li>
-						</ul>
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-services">
+							Services
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-services" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
+							<ul class="qs-dropdown-list">
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Custom Plugin Development</span><span class="qs-dropdown-desc">Purpose-built features for complex business workflows.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Block Theme Development</span><span class="qs-dropdown-desc">FSE-first theme architecture aligned to your design system.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Performance &amp; Core Web Vitals</span><span class="qs-dropdown-desc">Measured speed improvements across key user journeys.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">WooCommerce Optimization</span><span class="qs-dropdown-desc">Faster storefront, catalog, and checkout experiences.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Support &amp; Maintenance</span><span class="qs-dropdown-desc">Ongoing updates, monitoring, and technical support.</span></a></li>
+							</ul>
+						</div>
 					</div>
-				</div>
 
-				<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">About Us</a>
-				<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Blog</a>
+					<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">About Us</a>
+					<a href="#" class="hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Blog</a>
 
-				<div class="qs-dropdown" data-dropdown>
-					<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-help">
-						Help
-						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
-					</button>
-					<div id="dropdown-help" class="qs-dropdown-panel hidden absolute right-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
-						<ul class="qs-dropdown-list">
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Docs</span><span class="qs-dropdown-desc">Implementation guides and references.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">FAQs</span><span class="qs-dropdown-desc">Answers to common setup and usage questions.</span></a></li>
-							<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Contact</span><span class="qs-dropdown-desc">Reach our team for direct support.</span></a></li>
-						</ul>
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-help">
+							Help
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-help" class="qs-dropdown-panel hidden absolute right-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
+							<ul class="qs-dropdown-list">
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Docs</span><span class="qs-dropdown-desc">Implementation guides and references.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">FAQs</span><span class="qs-dropdown-desc">Answers to common setup and usage questions.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Contact</span><span class="qs-dropdown-desc">Reach our team for direct support.</span></a></li>
+							</ul>
+						</div>
 					</div>
-				</div>
-			</nav>
-
-			<div class="hidden items-center gap-4 lg:flex">
-				<a href="#" class="text-sm font-medium text-text-secondary hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">Log In</a>
+				</nav>
 				<a href="#" class="qs-btn qs-btn-primary">Contact Us</a>
 			</div>
 
@@ -134,9 +132,8 @@
 			</div>
 		</nav>
 
-		<div class="mt-6 flex items-center gap-3 border-t border-border-light pt-4">
-			<a href="#" class="text-sm font-medium text-text-secondary">Log In</a>
-			<a href="#" class="qs-btn qs-btn-primary flex-1">Contact Us</a>
+		<div class="mt-6 border-t border-border-light pt-4">
+			<a href="#" class="qs-btn qs-btn-primary w-full">Contact Us</a>
 		</div>
 	</div>
 </div>

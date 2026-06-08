@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>QodeSphere - Static Services Prototype</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../assets/dist/css/theme.css">
+</head>
+<body>
+	<div class="qs-lucide-sprite-inline" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+<svg xmlns="http://www.w3.org/2000/svg">
+	<symbol id="qs-icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="m6 9 6 6 6-6"></path>
+	</symbol>
+	<symbol id="qs-icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M5 12h14"></path>
+		<path d="m12 5 7 7-7 7"></path>
+	</symbol>
+	<symbol id="qs-icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<line x1="4" x2="20" y1="12" y2="12"></line>
+		<line x1="4" x2="20" y1="6" y2="6"></line>
+		<line x1="4" x2="20" y1="18" y2="18"></line>
+	</symbol>
+	<symbol id="qs-icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M18 6 6 18"></path>
+		<path d="m6 6 12 12"></path>
+	</symbol>
+	<symbol id="qs-icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M9.94 15.5A2 2 0 0 0 8.5 14.06L6 13.5l2.5-.56A2 2 0 0 0 9.94 11.5L10.5 9l.56 2.5a2 2 0 0 0 1.44 1.44l2.5.56-2.5.56a2 2 0 0 0-1.44 1.44L10.5 18z"></path>
+		<path d="M20 3v4"></path>
+		<path d="M22 5h-4"></path>
+		<path d="M4 17v2"></path>
+		<path d="M5 18H3"></path>
+	</symbol>
+	<symbol id="qs-icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		<rect width="20" height="16" x="2" y="4" rx="2"></rect>
+		<path d="m22 7-10 6L2 7"></path>
+	</symbol>
+	<symbol id="qs-icon-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+	</symbol>
+	<symbol id="qs-icon-layout-template" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <rect width="18" height="7" x="3" y="3" rx="1" />
+		  <rect width="9" height="7" x="3" y="14" rx="1" />
+		  <rect width="5" height="7" x="16" y="14" rx="1" />
+	</symbol>
+	<symbol id="qs-icon-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="m12 14 4-4" />
+		  <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+	</symbol>
+	<symbol id="qs-icon-shopping-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <circle cx="8" cy="21" r="1" />
+		  <circle cx="19" cy="21" r="1" />
+		  <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+	</symbol>
+	<symbol id="qs-icon-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+		  <path d="m9 12 2 2 4-4" />
+	</symbol>
+	<symbol id="qs-icon-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <circle cx="12" cy="12" r="10" />
+		  <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" />
+	</symbol>
+	<symbol id="qs-icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+	</symbol>
+	<symbol id="qs-icon-life-buoy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <circle cx="12" cy="12" r="10" />
+		  <path d="m4.93 4.93 4.24 4.24" />
+		  <path d="m14.83 9.17 4.24-4.24" />
+		  <path d="m14.83 14.83 4.24 4.24" />
+		  <path d="m9.17 14.83-4.24 4.24" />
+		  <circle cx="12" cy="12" r="4" />
+	</symbol>
+	<symbol id="qs-icon-handshake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="m11 17 2 2a1 1 0 1 0 3-3" />
+		  <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" />
+		  <path d="m21 3 1 11h-2" />
+		  <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" />
+		  <path d="M3 4h8" />
+	</symbol>
+	<symbol id="qs-icon-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+		  <circle cx="12" cy="10" r="3" />
+	</symbol>
+	<symbol id="qs-icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <circle cx="12" cy="12" r="10" />
+		  <path d="M12 6v6l4 2" />
+	</symbol>
+	<symbol id="qs-icon-message-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+	</symbol>
+</svg>
+
+	</div>
+		<header id="site-header" class="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-transparent transition-colors duration-300">
+		<div class="qs-container">
+			<div class="flex h-20 items-center justify-between gap-6">
+				<a href="#" class="inline-flex items-center gap-3 text-navy" aria-label="QodeSphere home">
+					<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-text-inverse shadow-xs">
+						<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-sparkles"></use></svg>
+					</span>
+					<span class="text-lg font-semibold tracking-tight">QodeSphere</span>
+				</a>
+
+				<div class="hidden items-center gap-6 lg:flex">
+					<nav class="qs-nav" aria-label="Primary">
+						<a href="#" class="hover:text-text-primary">Themes</a>
+
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-products">
+							Plugins
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-products" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[46rem]" data-dropdown-panel>
+							<div class="qs-dropdown-grid">
+								<div class="qs-dropdown-main">
+									<div>
+										<p class="qs-dropdown-group-title">Plugins</p>
+										<ul class="qs-dropdown-list mt-3">
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode Forms Pro</span><span class="qs-dropdown-desc">Multi-step forms with routing and analytics.</span></a></li>
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode Analytics Hub</span><span class="qs-dropdown-desc">Unified reporting across SEO, content, and revenue.</span></a></li>
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode Schema Engine</span><span class="qs-dropdown-desc">Template-driven structured data at enterprise scale.</span></a></li>
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode A/B Optimizer</span><span class="qs-dropdown-desc">Editorial experiments with built-in conversion tracking.</span></a></li>
+										</ul>
+									</div>
+									<div>
+										<p class="qs-dropdown-group-title">Themes</p>
+										<ul class="qs-dropdown-list mt-3">
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">QodeSphere Core</span><span class="qs-dropdown-desc">Block-first enterprise theme foundation.</span></a></li>
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode SaaS Kit</span><span class="qs-dropdown-desc">Landing and product pages for modern SaaS teams.</span></a></li>
+											<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Qode Commerce Plus</span><span class="qs-dropdown-desc">Performance-ready WooCommerce experience kit.</span></a></li>
+										</ul>
+									</div>
+								</div>
+								<aside class="qs-dropdown-aside">
+									<p class="qs-dropdown-group-title">Featured</p>
+									<div class="mt-3 space-y-2">
+										<a href="#" class="qs-dropdown-aside-card">
+											<p class="qs-dropdown-title">Compare Products</p>
+											<p class="qs-dropdown-desc">Find the best plugin stack for your team.</p>
+										</a>
+										<a href="#" class="qs-dropdown-aside-card">
+											<p class="qs-dropdown-title">View Product Roadmap</p>
+											<p class="qs-dropdown-desc">See upcoming features and release milestones.</p>
+										</a>
+									</div>
+								</aside>
+							</div>
+						</div>
+					</div>
+
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-services">
+							Services
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-services" class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[46rem]" data-dropdown-panel>
+							<div class="qs-dropdown-grid">
+								<div class="qs-dropdown-main">
+									<p class="qs-dropdown-group-title">Services</p>
+									<ul class="qs-dropdown-list mt-3">
+										<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Custom Plugin Development</span><span class="qs-dropdown-desc">Build bespoke functionality with maintainable architecture.</span></a></li>
+										<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Block Theme Development</span><span class="qs-dropdown-desc">Design-system driven Full Site Editing implementation.</span></a></li>
+										<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Performance &amp; Core Web Vitals</span><span class="qs-dropdown-desc">Technical audits and optimization sprints with clear KPIs.</span></a></li>
+										<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">WooCommerce Optimization</span><span class="qs-dropdown-desc">Faster category, product, cart, and checkout journeys.</span></a></li>
+										<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Support &amp; Maintenance</span><span class="qs-dropdown-desc">Ongoing releases, monitoring, and incident response.</span></a></li>
+									</ul>
+								</div>
+								<aside class="qs-dropdown-aside">
+									<p class="qs-dropdown-group-title">Start here</p>
+									<div class="mt-3 space-y-2">
+										<a href="#" class="qs-dropdown-aside-card">
+											<p class="qs-dropdown-title">Book Technical Discovery</p>
+											<p class="qs-dropdown-desc">Map priorities and architecture before development.</p>
+										</a>
+									</div>
+								</aside>
+							</div>
+						</div>
+					</div>
+
+					<a href="#" class="hover:text-text-primary">About Us</a>
+					<a href="#" class="hover:text-text-primary">Blog</a>
+
+					<div class="qs-dropdown" data-dropdown>
+						<button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary" data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-help">
+							Help
+							<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</button>
+						<div id="dropdown-help" class="qs-dropdown-panel hidden absolute right-0 top-[calc(100%+0.75rem)] w-[26rem]" data-dropdown-panel>
+							<p class="qs-dropdown-group-title">Resources</p>
+							<ul class="qs-dropdown-list mt-3">
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Docs</span><span class="qs-dropdown-desc">Implementation guides and references.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">FAQs</span><span class="qs-dropdown-desc">Answers to common setup and workflow questions.</span></a></li>
+								<li><a href="#" class="qs-dropdown-link"><span class="qs-dropdown-title">Contact</span><span class="qs-dropdown-desc">Talk to the QodeSphere support team.</span></a></li>
+							</ul>
+						</div>
+					</div>
+					</nav>
+					<a href="#" class="qs-btn qs-btn-primary">Contact Us</a>
+				</div>
+
+				<button type="button" id="mobile-menu-toggle" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border-light text-text-primary lg:hidden" aria-expanded="false" aria-controls="mobile-menu-overlay" aria-label="Open menu">
+					<svg class="qs-icon" aria-hidden="true"><use href="#qs-icon-menu"></use></svg>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<div id="mobile-menu-overlay" class="fixed inset-0 z-[60] hidden bg-navy/40 lg:hidden" aria-hidden="true">
+		<div id="mobile-menu-panel" class="ml-auto flex h-full w-full max-w-sm flex-col bg-background px-5 pb-6 pt-5 shadow-lg">
+			<div class="mb-6 flex items-center justify-between">
+				<span class="text-base font-semibold text-navy">Menu</span>
+				<button type="button" id="mobile-menu-close" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border-light text-text-primary" aria-label="Close menu">
+					<svg class="qs-icon" aria-hidden="true"><use href="#qs-icon-x"></use></svg>
+				</button>
+			</div>
+
+			<nav class="flex-1 space-y-2 overflow-y-auto" aria-label="Mobile">
+				<a href="#" class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Themes</a>
+
+				<div class="qs-dropdown" data-dropdown>
+					<button type="button" class="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm font-medium text-text-primary hover:bg-background-soft" data-dropdown-trigger aria-expanded="false" aria-controls="mobile-dropdown-products">
+						<span>Plugins</span>
+						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+					</button>
+					<div id="mobile-dropdown-products" class="qs-dropdown-panel hidden mt-1 space-y-3" data-dropdown-panel>
+						<div>
+							<p class="mb-1 text-xs font-semibold uppercase tracking-[0.08em] text-text-muted">Plugins</p>
+							<ul class="space-y-1 text-sm text-text-secondary">
+								<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Qode Forms Pro</a></li>
+								<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Qode Analytics Hub</a></li>
+								<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Qode Schema Engine</a></li>
+							</ul>
+						</div>
+						<div>
+							<p class="mb-1 text-xs font-semibold uppercase tracking-[0.08em] text-text-muted">Themes</p>
+							<ul class="space-y-1 text-sm text-text-secondary">
+								<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">QodeSphere Core</a></li>
+								<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Qode SaaS Kit</a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+
+				<div class="qs-dropdown" data-dropdown>
+					<button type="button" class="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm font-medium text-text-primary hover:bg-background-soft" data-dropdown-trigger aria-expanded="false" aria-controls="mobile-dropdown-services">
+						<span>Services</span>
+						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+					</button>
+					<div id="mobile-dropdown-services" class="qs-dropdown-panel hidden mt-1" data-dropdown-panel>
+						<ul class="space-y-1 text-sm text-text-secondary">
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Custom Plugin Development</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Block Theme Development</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Performance &amp; Core Web Vitals</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">WooCommerce Optimization</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Support &amp; Maintenance</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<a href="#" class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">About Us</a>
+				<a href="#" class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Blog</a>
+
+				<div class="qs-dropdown" data-dropdown>
+					<button type="button" class="flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm font-medium text-text-primary hover:bg-background-soft" data-dropdown-trigger aria-expanded="false" aria-controls="mobile-dropdown-help">
+						<span>Help</span>
+						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+					</button>
+					<div id="mobile-dropdown-help" class="qs-dropdown-panel hidden mt-1" data-dropdown-panel>
+						<ul class="space-y-1 text-sm text-text-secondary">
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Docs</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">FAQs</a></li>
+							<li><a href="#" class="block rounded px-2 py-1 hover:bg-background-soft">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+
+			<div class="mt-6 border-t border-border-light pt-4">
+				<a href="#" class="qs-btn qs-btn-primary w-full">Contact Us</a>
+			</div>
+		</div>
+	</div>
+
+	<main>
+		<section class="border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36">
+			<div class="qs-container">
+				<p class="text-sm font-medium text-text-muted"><a href="#" class="text-text-muted hover:text-primary">Home</a> / Services</p>
+				<div class="mt-4 max-w-4xl">
+					<span class="qs-kicker">Services</span>
+					<h1 class="qs-h1">WordPress engineering services focused on measurable business outcomes.</h1>
+					<p class="qs-body mt-5">From discovery to long-term optimization, QodeSphere helps teams ship faster with stronger quality controls and enterprise-ready governance.</p>
+				</div>
+			</div>
+		</section>
+
+		<section class="qs-section bg-background">
+			<div class="qs-container">
+				<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-wrench"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">Custom Plugin Development</h2>
+						</div>
+						<p class="qs-small mt-3">Build maintainable plugins tailored to your product workflows and integrations.</p>
+					</article>
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-layout-template"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">Block Theme Development</h2>
+						</div>
+						<p class="qs-small mt-3">Design-system driven FSE implementation with governance for content teams.</p>
+					</article>
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-gauge"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">Performance &amp; Core Web Vitals</h2>
+						</div>
+						<p class="qs-small mt-3">Targeted optimization programs aligned to UX and conversion metrics.</p>
+					</article>
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-shopping-cart"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">WooCommerce Optimization</h2>
+						</div>
+						<p class="qs-small mt-3">Reduce checkout friction and improve catalog performance at scale.</p>
+					</article>
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-life-buoy"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">Support &amp; Maintenance</h2>
+						</div>
+						<p class="qs-small mt-3">SLA-backed support, release management, and proactive platform care.</p>
+					</article>
+					<article class="qs-card">
+						<div class="mb-3 flex items-center gap-3">
+							<span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary">
+								<svg class="qs-icon h-5 w-5" aria-hidden="true"><use href="#qs-icon-compass"></use></svg>
+							</span>
+							<h2 class="qs-h3 text-xl">Technical Discovery</h2>
+						</div>
+						<p class="qs-small mt-3">Align architecture, scope, and priorities before implementation begins.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="qs-section border-y border-border-light bg-background-soft">
+			<div class="qs-container">
+				<div class="mx-auto max-w-3xl text-center">
+					<span class="qs-kicker">Process</span>
+					<h2 class="qs-h2">A transparent delivery model from day one.</h2>
+					<p class="qs-body mt-4">Every engagement follows a clear path so stakeholders can track progress, risk, and impact.</p>
+				</div>
+					<div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+						<div class="qs-card">
+							<span class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary">
+								<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-compass"></use></svg>
+							</span>
+							<p class="text-sm font-semibold text-primary">01</p>
+							<h3 class="qs-h3 mt-2 text-xl">Discovery</h3>
+							<p class="qs-small mt-2">Audit goals, constraints, and technical debt.</p>
+						</div>
+						<div class="qs-card">
+							<span class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary">
+								<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-wrench"></use></svg>
+							</span>
+							<p class="text-sm font-semibold text-primary">02</p>
+							<h3 class="qs-h3 mt-2 text-xl">Build</h3>
+							<p class="qs-small mt-2">Implement in milestone-based delivery cycles.</p>
+						</div>
+						<div class="qs-card">
+							<span class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary">
+								<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-gauge"></use></svg>
+							</span>
+							<p class="text-sm font-semibold text-primary">03</p>
+							<h3 class="qs-h3 mt-2 text-xl">Launch</h3>
+							<p class="qs-small mt-2">Release safely with QA and monitoring guardrails.</p>
+						</div>
+						<div class="qs-card">
+							<span class="mb-2 inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary">
+								<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-shield-check"></use></svg>
+							</span>
+							<p class="text-sm font-semibold text-primary">04</p>
+							<h3 class="qs-h3 mt-2 text-xl">Optimize</h3>
+							<p class="qs-small mt-2">Iterate from real data and operational feedback.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="qs-section bg-background">
+			<div class="qs-container grid items-start gap-8 lg:grid-cols-12">
+				<div class="lg:col-span-6">
+					<span class="qs-kicker">Engagement Models</span>
+					<h2 class="qs-h2 mt-3">Flexible service structures for different stages of growth.</h2>
+					<p class="qs-body mt-4">Choose a model that fits your roadmap, internal capacity, and release cadence.</p>
+				</div>
+				<div class="lg:col-span-6 qs-stack" style="--qs-stack-space: 1rem;">
+					<div class="qs-card">
+						<h3 class="qs-h3 text-xl">Project-Based Delivery</h3>
+						<p class="qs-small mt-3">Best for scoped initiatives with clear deadlines and outputs.</p>
+					</div>
+					<div class="qs-card">
+						<h3 class="qs-h3 text-xl">Embedded Team Extension</h3>
+						<p class="qs-small mt-3">Dedicated specialists working alongside your internal product and engineering teams.</p>
+					</div>
+					<div class="qs-card">
+						<h3 class="qs-h3 text-xl">Retainer &amp; Ongoing Optimization</h3>
+						<p class="qs-small mt-3">Continuous performance, support, and governance improvements month over month.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="qs-section border-y border-border-light bg-background-soft">
+			<div class="qs-container">
+				<div class="max-w-3xl">
+					<span class="qs-kicker">Outcomes</span>
+					<h2 class="qs-h2">What teams typically improve with QodeSphere.</h2>
+				</div>
+				<div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<article class="qs-card">
+						<p class="text-3xl font-semibold text-navy">35%</p>
+						<p class="qs-small mt-2">Average LCP improvement on critical templates.</p>
+					</article>
+					<article class="qs-card">
+						<p class="text-3xl font-semibold text-navy">2x</p>
+						<p class="qs-small mt-2">Faster editorial and release workflows.</p>
+					</article>
+					<article class="qs-card">
+						<p class="text-3xl font-semibold text-navy">99.9%</p>
+						<p class="qs-small mt-2">Platform uptime in managed support programs.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section class="qs-section bg-background">
+			<div class="qs-container">
+				<div class="rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+					<div class="max-w-3xl">
+						<span class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Start Here</span>
+						<h2 class="qs-h2 mt-3 text-text-inverse" style="font-family:'Lora', Georgia, serif;">Need a technical plan for your next WordPress milestone?</h2>
+						<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Book a discovery call and get a practical execution path aligned with your goals.</p>
+						<div class="mt-7 flex flex-wrap gap-3">
+							<a href="#" class="qs-btn qs-btn-primary">Contact Us</a>
+							<a href="#" class="qs-btn qs-btn-outline border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-navy">View Case Studies</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+	<footer class="bg-navy text-text-inverse">
+		<div class="qs-container py-14">
+			<div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+				<div>
+					<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">About</h3>
+					<p class="mt-4 text-sm leading-relaxed text-text-inverse/75">QodeSphere builds enterprise-ready WordPress products, themes, and services with a focus on long-term maintainability.</p>
+				</div>
+				<div>
+					<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Products</h3>
+					<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Forms Pro</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Analytics Hub</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Schema Engine</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">QodeSphere Core Theme</a></li>
+					</ul>
+				</div>
+				<div>
+					<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Get Help</h3>
+					<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Documentation</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">FAQs</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Support Center</a></li>
+						<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Contact</a></li>
+					</ul>
+				</div>
+				<div>
+					<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Stay Connected</h3>
+					<p class="mt-4 text-sm text-text-inverse/75">Get product updates and implementation insights in your inbox.</p>
+					<form class="mt-4 space-y-3">
+						<label for="newsletter-email" class="text-sm font-medium text-text-inverse/90">Email</label>
+						<div class="flex gap-2">
+							<input id="newsletter-email" type="email" class="qs-input border-border-strong bg-background text-text-primary placeholder:text-text-muted focus:border-primary" placeholder="you@company.com">
+							<button type="submit" class="qs-btn qs-btn-primary px-4">Join</button>
+						</div>
+					</form>
+					<div class="mt-4 inline-flex items-center gap-2 text-sm text-text-inverse/75">
+						<svg class="qs-icon h-4 w-4" aria-hidden="true"><use href="#qs-icon-mail"></use></svg>
+						hello@qodesphere.com
+					</div>
+				</div>
+			</div>
+
+			<div class="mt-10 border-t border-text-inverse/15 pt-6 text-sm text-text-inverse/60">
+				<p>&copy; 2026 QodeSphere. All rights reserved.</p>
+			</div>
+		</div>
+	</footer>
+		<script>
+			(function () {
+				const siteHeader = document.getElementById('site-header');
+				const mobileOverlay = document.getElementById('mobile-menu-overlay');
+				const mobilePanel = document.getElementById('mobile-menu-panel');
+				const mobileToggle = document.getElementById('mobile-menu-toggle');
+			const mobileClose = document.getElementById('mobile-menu-close');
+
+			const dropdownNodes = Array.from(document.querySelectorAll('[data-dropdown]')).map((node) => {
+				return {
+					node,
+					trigger: node.querySelector('[data-dropdown-trigger]'),
+					panel: node.querySelector('[data-dropdown-panel]')
+				};
+			}).filter((entry) => entry.trigger && entry.panel);
+
+			function closeDropdown(dropdown) {
+				dropdown.trigger.setAttribute('aria-expanded', 'false');
+				dropdown.panel.classList.add('hidden');
+			}
+
+			function openDropdown(dropdown) {
+				dropdown.trigger.setAttribute('aria-expanded', 'true');
+				dropdown.panel.classList.remove('hidden');
+			}
+
+				function closeAllDropdowns(exceptNode) {
+					dropdownNodes.forEach((dropdown) => {
+						if (exceptNode && dropdown.node === exceptNode) {
+							return;
+						}
+						closeDropdown(dropdown);
+					});
+				}
+
+				function syncHeaderState() {
+					if (!siteHeader) {
+						return;
+					}
+
+					if (window.scrollY > 8) {
+						siteHeader.classList.remove('bg-transparent', 'border-transparent');
+						siteHeader.classList.add('bg-background', 'border-border-light', 'shadow-sm');
+						return;
+					}
+
+					siteHeader.classList.remove('bg-background', 'border-border-light', 'shadow-sm');
+					siteHeader.classList.add('bg-transparent', 'border-transparent');
+				}
+
+			function toggleMobileMenu(open) {
+				const shouldOpen = typeof open === 'boolean' ? open : mobileOverlay.classList.contains('hidden');
+				if (shouldOpen) {
+					mobileOverlay.classList.remove('hidden');
+					mobileOverlay.setAttribute('aria-hidden', 'false');
+					mobileToggle.setAttribute('aria-expanded', 'true');
+					document.body.classList.add('overflow-hidden');
+				} else {
+					mobileOverlay.classList.add('hidden');
+					mobileOverlay.setAttribute('aria-hidden', 'true');
+					mobileToggle.setAttribute('aria-expanded', 'false');
+					document.body.classList.remove('overflow-hidden');
+					closeAllDropdowns();
+				}
+			}
+
+			dropdownNodes.forEach((dropdown) => {
+				dropdown.trigger.addEventListener('click', function () {
+					const expanded = dropdown.trigger.getAttribute('aria-expanded') === 'true';
+					closeAllDropdowns(dropdown.node);
+					if (expanded) {
+						closeDropdown(dropdown);
+						return;
+					}
+					openDropdown(dropdown);
+				});
+
+				dropdown.trigger.addEventListener('keydown', function (event) {
+					if (event.key === 'Enter' || event.key === ' ') {
+						event.preventDefault();
+						dropdown.trigger.click();
+					}
+					if (event.key === 'ArrowDown') {
+						event.preventDefault();
+						closeAllDropdowns(dropdown.node);
+						openDropdown(dropdown);
+						const firstLink = dropdown.panel.querySelector('a, button');
+						if (firstLink) {
+							firstLink.focus();
+						}
+					}
+					if (event.key === 'Escape') {
+						closeDropdown(dropdown);
+						dropdown.trigger.focus();
+					}
+				});
+
+				dropdown.panel.addEventListener('keydown', function (event) {
+					if (event.key === 'Escape') {
+						event.preventDefault();
+						closeDropdown(dropdown);
+						dropdown.trigger.focus();
+					}
+				});
+			});
+
+			document.addEventListener('click', function (event) {
+				const clickedInsideDropdown = event.target.closest('[data-dropdown]');
+				if (!clickedInsideDropdown) {
+					closeAllDropdowns();
+				}
+			});
+
+			document.addEventListener('keydown', function (event) {
+				if (event.key === 'Escape') {
+					closeAllDropdowns();
+					toggleMobileMenu(false);
+				}
+			});
+
+			mobileToggle.addEventListener('click', function () {
+				toggleMobileMenu();
+			});
+
+			mobileClose.addEventListener('click', function () {
+				toggleMobileMenu(false);
+				mobileToggle.focus();
+			});
+
+			mobileOverlay.addEventListener('click', function (event) {
+				if (!mobilePanel.contains(event.target)) {
+					toggleMobileMenu(false);
+				}
+			});
+
+				window.addEventListener('resize', function () {
+					if (window.innerWidth >= 1024) {
+						toggleMobileMenu(false);
+					}
+				});
+
+				window.addEventListener('scroll', syncHeaderState, { passive: true });
+
+				closeAllDropdowns();
+				syncHeaderState();
+			})();
+		</script>
+</body>
+</html>

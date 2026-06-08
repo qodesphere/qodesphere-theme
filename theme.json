@@ -493,6 +493,14 @@
 							"style": "solid",
 							"width": "1px"
 						},
+						"spacing": {
+							"padding": {
+								"top": "0.75rem",
+								"right": "1.25rem",
+								"bottom": "0.75rem",
+								"left": "1.25rem"
+							}
+						},
 						":hover": {
 							"color": {
 								"background": "var:preset|color|background-soft",
@@ -529,13 +537,7 @@
 			},
 			"core/group": {
 				"spacing": {
-					"blockGap": "var:preset|spacing|24",
-					"padding": {
-						"top": "var:preset|spacing|16",
-						"right": "var:preset|spacing|16",
-						"bottom": "var:preset|spacing|16",
-						"left": "var:preset|spacing|16"
-					}
+					"blockGap": "var:preset|spacing|24"
 				}
 			},
 			"core/columns": {

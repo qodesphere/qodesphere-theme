@@ -1,54 +1,12 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
 <main class="wp-block-group">
-	<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|64","bottom":"var:preset|spacing|64"},"blockGap":"var:preset|spacing|24"}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--64);padding-bottom:var(--wp--preset--spacing--64)">
-		<!-- wp:heading {"level":1} -->
-		<h1>QodeSphere Homepage</h1>
-		<!-- /wp:heading -->
-
-		<!-- wp:paragraph {"textColor":"text-secondary","fontSize":"lg"} -->
-		<p class="has-text-secondary-color has-text-color has-lg-font-size">This is the structural homepage template. Replace these sections with production patterns in upcoming phases.</p>
-		<!-- /wp:paragraph -->
-
-		<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|24"}}}} -->
-		<div class="wp-block-columns">
-			<!-- wp:column -->
-			<div class="wp-block-column">
-				<!-- wp:group {"style":{"border":{"color":"var:preset|color|border-light","width":"1px","radius":"var:preset|border-radius|lg"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}},"layout":{"type":"constrained"}} -->
-				<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)">
-					<!-- wp:heading {"level":3} -->
-					<h3>Hero Placeholder</h3>
-					<!-- /wp:heading -->
-
-					<!-- wp:paragraph -->
-					<p>Primary value proposition section placeholder.</p>
-					<!-- /wp:paragraph -->
-				</div>
-				<!-- /wp:group -->
-			</div>
-			<!-- /wp:column -->
-
-			<!-- wp:column -->
-			<div class="wp-block-column">
-				<!-- wp:group {"style":{"border":{"color":"var:preset|color|border-light","width":"1px","radius":"var:preset|border-radius|lg"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}},"layout":{"type":"constrained"}} -->
-				<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)">
-					<!-- wp:heading {"level":3} -->
-					<h3>Section Placeholder</h3>
-					<!-- /wp:heading -->
-
-					<!-- wp:paragraph -->
-					<p>Feature, services, or trust section placeholder.</p>
-					<!-- /wp:paragraph -->
-				</div>
-				<!-- /wp:group -->
-			</div>
-			<!-- /wp:column -->
-		</div>
-		<!-- /wp:columns -->
-	</div>
-	<!-- /wp:group -->
+	<!-- wp:pattern {"slug":"qodesphere/home-hero"} /-->
+	<!-- wp:pattern {"slug":"qodesphere/home-services"} /-->
+	<!-- wp:pattern {"slug":"qodesphere/home-products-alternating"} /-->
+	<!-- wp:pattern {"slug":"qodesphere/home-latest-posts"} /-->
+	<!-- wp:pattern {"slug":"qodesphere/home-testimonials"} /-->
 </main>
 <!-- /wp:group -->
 

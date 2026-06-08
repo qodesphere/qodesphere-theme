@@ -141,3 +141,46 @@ body.admin-bar #site-header {
 		top: 46px;
 	}
 }
+
+/* WordPress Overrides */
+.wp-site-blocks > main {
+  margin-block-start: 0;
+}
+.wp-block-avatar img {
+	border-radius: 9999px;
+}
+
+.wp-block-group .wp-block-post-comments-form .comment-reply-title {
+	@apply text-2xl font-semibold text-navy;
+}
+
+.wp-block-group .wp-block-post-comments-form .comment-notes,
+.wp-block-group .wp-block-post-comments-form .logged-in-as {
+	@apply mt-2 text-sm text-text-muted;
+}
+
+.wp-block-group .wp-block-post-comments-form .wp-element-button {
+	@apply qs-btn qs-btn-primary;
+}
+
+.wp-block-group .comment-respond {
+	@apply mt-8;
+}
+
+.qs-single-post-content :where(h2, h2.wp-block-heading) {
+	@apply font-serif font-semibold leading-tight text-navy;
+	font-size: clamp(1.75rem, 1.55rem + 1vw, 2.25rem);
+	margin-top: 2rem;
+}
+
+.qs-single-post-content :where(h3, h3.wp-block-heading) {
+	@apply font-serif font-semibold leading-snug text-navy;
+	font-size: clamp(1.375rem, 1.25rem + 0.6vw, 1.75rem);
+	margin-top: 1.5rem;
+}
+
+.qs-single-post-content :where(h4, h4.wp-block-heading) {
+	@apply font-serif font-semibold leading-snug text-navy;
+	font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.35rem);
+	margin-top: 1.25rem;
+}

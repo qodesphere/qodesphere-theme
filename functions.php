@@ -44,7 +44,7 @@ add_action( 'after_setup_theme', 'qodesphere_setup' );
  * Enqueues shared styles for frontend and editor.
  */
 function qodesphere_enqueue_styles() {
-	$fonts_url      = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap';
+	$fonts_url = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap';
 	$compiled_style = 'assets/dist/css/theme.css';
 
 	wp_enqueue_style( 'qodesphere-fonts', esc_url_raw( $fonts_url ), array(), null );
@@ -108,7 +108,7 @@ add_action( 'enqueue_block_assets', 'qodesphere_enqueue_editor_styles' );
 function qodesphere_resource_hints( $urls, $relation_type ) {
 	if ( 'preconnect' === $relation_type && wp_style_is( 'qodesphere-fonts', 'queue' ) ) {
 		$urls[] = array(
-			'href'        => 'https://fonts.gstatic.com',
+			'href' => 'https://fonts.gstatic.com',
 			'crossorigin' => 'anonymous',
 		);
 	}
@@ -135,7 +135,7 @@ function qodesphere_get_lucide_sprite() {
 	}
 
 	$contents = file_get_contents( $sprite_path ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
-	$sprite   = false !== $contents ? trim( $contents ) : '';
+	$sprite = false !== $contents ? trim( $contents ) : '';
 
 	return $sprite;
 }
@@ -169,3 +169,69 @@ function qodesphere_print_lucide_sprite_in_editor() {
 	qodesphere_print_lucide_sprite();
 }
 add_action( 'admin_footer', 'qodesphere_print_lucide_sprite_in_editor' );
+
+/**
+ * Registers theme pattern categories for inserter organization.
+ */
+function qodesphere_register_pattern_categories() {
+	if ( ! function_exists( 'register_block_pattern_category' ) ) {
+		return;
+	}
+
+	$categories = array(
+		'qodesphere-home' => __( 'QodeSphere Home', 'qodesphere' ),
+		'qodesphere-products' => __( 'QodeSphere Products', 'qodesphere' ),
+		'qodesphere-services' => __( 'QodeSphere Services', 'qodesphere' ),
+		'qodesphere-about' => __( 'QodeSphere About', 'qodesphere' ),
+		'qodesphere-help' => __( 'QodeSphere Help', 'qodesphere' ),
+		'qodesphere-pages' => __( 'QodeSphere Pages', 'qodesphere' ),
+		'qodesphere-posts' => __( 'QodeSphere Posts', 'qodesphere' ),
+	);
+
+	foreach ( $categories as $slug => $label ) {
+		register_block_pattern_category(
+			$slug,
+			array(
+				'label' => $label,
+			)
+		);
+	}
+}
+add_action( 'init', 'qodesphere_register_pattern_categories', 9 );
+
+/**
+ * Invalidates WordPress theme pattern cache when pattern files change.
+ */
+function qodesphere_maybe_invalidate_pattern_cache() {
+	$patterns_dir = trailingslashit( get_theme_file_path( 'patterns' ) );
+
+	if ( ! is_dir( $patterns_dir ) ) {
+		return;
+	}
+
+	$pattern_files = glob( $patterns_dir . '*.php' );
+
+	if ( false === $pattern_files ) {
+		return;
+	}
+
+	sort( $pattern_files );
+
+	$fingerprint_parts = array();
+	foreach ( $pattern_files as $file ) {
+		$relative_file = str_replace( $patterns_dir, '', $file );
+		$fingerprint_parts[] = $relative_file . ':' . (string) filemtime( $file );
+	}
+
+	$fingerprint = md5( implode( '|', $fingerprint_parts ) );
+	$option_key = 'qodesphere_pattern_fingerprint';
+	$stored = get_option( $option_key );
+
+	if ( $stored === $fingerprint ) {
+		return;
+	}
+
+	wp_get_theme()->delete_pattern_cache();
+	update_option( $option_key, $fingerprint, false );
+}
+add_action( 'init', 'qodesphere_maybe_invalidate_pattern_cache', 8 );
