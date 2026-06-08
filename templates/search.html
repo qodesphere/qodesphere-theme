@@ -1,40 +1,74 @@
 <!-- wp:template-part {"slug":"header","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
-	<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|48","bottom":"var:preset|spacing|64"},"blockGap":"var:preset|spacing|24"}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--48);padding-bottom:var(--wp--preset--spacing--64)">
-		<!-- wp:query-title {"type":"search","showPrefix":true} /-->
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+<main class="wp-block-group"><!-- wp:group {"tagName":"section","align":"full","className":"qs-section border-b border-border-light bg-background-soft","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull qs-section border-b border-border-light bg-background-soft" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)"><!-- wp:group {"className":"qs-container","layout":{"type":"default"}} -->
+<div class="wp-block-group qs-container"><!-- wp:group {"className":"max-w-4xl","layout":{"type":"constrained"}} -->
+<div class="wp-block-group max-w-4xl"><!-- wp:paragraph {"className":"qs-kicker"} -->
+<p class="qs-kicker">Search</p>
+<!-- /wp:paragraph -->
 
-		<!-- wp:query {"queryId":2,"query":{"perPage":10,"pages":0,"offset":0,"postType":"any","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":true},"layout":{"type":"constrained"}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":1},"style":{"spacing":{"blockGap":"var:preset|spacing|24"}}} -->
-			<!-- wp:group {"style":{"border":{"color":"var:preset|color|border-light","width":"1px","radius":"var:preset|border-radius|lg"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"},"blockGap":"var:preset|spacing|16"}},"layout":{"type":"constrained"}} -->
-			<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)">
-				<!-- wp:post-title {"isLink":true} /-->
-				<!-- wp:post-excerpt {"moreText":"Read more"} /-->
-			</div>
-			<!-- /wp:group -->
-			<!-- /wp:post-template -->
+<!-- wp:query-title {"type":"search","showPrefix":true,"className":"qs-h1"} /-->
 
-			<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
-			<!-- wp:query-pagination-previous /-->
-			<!-- wp:query-pagination-next /-->
-			<!-- /wp:query-pagination -->
+<!-- wp:paragraph {"className":"qs-body mt-5"} -->
+<p class="qs-body mt-5">Use a keyword to search posts, documentation, and pages across QodeSphere.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
 
-			<!-- wp:query-no-results -->
-			<!-- wp:heading {"level":3} -->
-			<h3>No results found</h3>
-			<!-- /wp:heading -->
-			<!-- wp:paragraph -->
-			<p>Try another keyword or browse recent posts.</p>
-			<!-- /wp:paragraph -->
-			<!-- /wp:query-no-results -->
-		</div>
-		<!-- /wp:query -->
-	</div>
-	<!-- /wp:group -->
-</main>
+<!-- wp:search {"label":"Search","showLabel":false,"buttonText":"Search","buttonUseIcon":false,"className":"mt-8 max-w-2xl"} /--></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"qs-section bg-background","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull qs-section bg-background" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)"><!-- wp:group {"className":"qs-container","layout":{"type":"default"}} -->
+<div class="wp-block-group qs-container"><!-- wp:query {"queryId":2,"query":{"perPage":10,"pages":0,"offset":0,"postType":"any","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":true},"layout":{"type":"constrained"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"layout":{"type":"constrained"},"style":{"spacing":{"blockGap":"var:preset|spacing|20"}}} -->
+<!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:group {"className":"text-sm text-text-muted gap-2","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group text-sm text-text-muted gap-2"><!-- wp:post-type /-->
+
+<!-- wp:paragraph {"className":"text-sm text-text-muted"} -->
+<p class="text-sm text-text-muted">•</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:post-date /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"isLink":true,"className":"mt-3 text-2xl font-semibold text-navy"} /-->
+
+<!-- wp:post-excerpt {"moreText":"Open result","className":"qs-small mt-3"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"className":"mt-8","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<!-- wp:query-pagination-previous {"label":"Previous","className":"qs-btn qs-btn-outline"} /-->
+<!-- wp:query-pagination-next {"label":"Next","className":"qs-btn qs-btn-outline"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:heading {"level":2,"className":"text-xl font-semibold text-navy"} -->
+<h2 class="wp-block-heading text-xl font-semibold text-navy">No results found</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"qs-small mt-2"} -->
+<p class="qs-small mt-2">Try another keyword or browse our latest posts and documentation.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"mt-4"} -->
+<div class="wp-block-buttons mt-4"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/">Go to Homepage</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/blog">Browse Blog</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></main>
 <!-- /wp:group -->
 
 <!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
