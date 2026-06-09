@@ -1,59 +1,108 @@
-<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+<!-- wp:template-part {"slug":"header","theme":"qodesphere","tagName":"header"} /-->
 
-<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
-<main class="wp-block-group">
-	<!-- wp:group {"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|48","bottom":"var:preset|spacing|64"}}},"layout":{"type":"constrained"}} -->
-	<div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--48);padding-bottom:var(--wp--preset--spacing--64)">
-		<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|32"}}}} -->
-		<div class="wp-block-columns">
-			<!-- wp:column {"width":"70%"} -->
-			<div class="wp-block-column" style="flex-basis:70%">
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|32"}},"layout":{"type":"constrained"}} -->
-				<div class="wp-block-group">
-					<!-- wp:heading {"level":1} -->
-					<h1>Blog</h1>
-					<!-- /wp:heading -->
+<!-- wp:group {"tagName":"main","layout":{"type":"default"}} -->
+<main class="wp-block-group"><!-- wp:group {"tagName":"section","align":"full","className":"border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36"><!-- wp:group {"className":"qs-container","layout":{"type":"default"}} -->
+<div class="wp-block-group qs-container"><!-- wp:group {"className":"mt-4 max-w-3xl","layout":{"type":"constrained"}} -->
+<div class="wp-block-group mt-4 max-w-3xl"><!-- wp:paragraph {"className":"qs-kicker"} -->
+<p class="qs-kicker">blog</p>
+<!-- /wp:paragraph -->
 
-					<!-- wp:query {"queryId":0,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":true},"layout":{"type":"constrained"}} -->
-					<div class="wp-block-query">
-						<!-- wp:post-template {"layout":{"type":"grid","columnCount":1},"style":{"spacing":{"blockGap":"var:preset|spacing|24"}}} -->
-						<!-- wp:group {"style":{"border":{"color":"var:preset|color|border-light","width":"1px","radius":"var:preset|border-radius|lg"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"},"blockGap":"var:preset|spacing|16"}},"layout":{"type":"constrained"}} -->
-						<div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)">
-							<!-- wp:post-title {"isLink":true} /-->
-							<!-- wp:post-date {"textColor":"text-muted","fontSize":"sm"} /-->
-							<!-- wp:post-excerpt {"moreText":"Read more"} /-->
-							<!-- wp:read-more {"content":"Read More","fontSize":"sm"} /-->
-						</div>
-						<!-- /wp:group -->
-						<!-- /wp:post-template -->
+<!-- wp:heading {"level":1,"className":"qs-h1"} -->
+<h1 class="wp-block-heading qs-h1">Insights and product updates from QodeSphere</h1>
+<!-- /wp:heading -->
 
-						<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
-						<!-- wp:query-pagination-previous /-->
-						<!-- wp:query-pagination-next /-->
-						<!-- /wp:query-pagination -->
-
-						<!-- wp:query-no-results -->
-						<!-- wp:paragraph -->
-						<p>No posts found.</p>
-						<!-- /wp:paragraph -->
-						<!-- /wp:query-no-results -->
-					</div>
-					<!-- /wp:query -->
-				</div>
-				<!-- /wp:group -->
-			</div>
-			<!-- /wp:column -->
-
-			<!-- wp:column {"width":"30%"} -->
-			<div class="wp-block-column" style="flex-basis:30%">
-				<!-- wp:template-part {"slug":"sidebar","tagName":"aside"} /-->
-			</div>
-			<!-- /wp:column -->
-		</div>
-		<!-- /wp:columns -->
-	</div>
-	<!-- /wp:group -->
-</main>
+<!-- wp:paragraph {"className":"qs-body mt-5"} -->
+<p class="qs-body mt-5">A curated archive of technical articles, product announcements, and implementation playbooks for enterprise WordPress teams.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
 
-<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
+<!-- wp:group {"tagName":"section","align":"full","className":"qs-section bg-background","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull qs-section bg-background" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)"><!-- wp:group {"className":"qs-container grid gap-10 lg:grid-cols-12","layout":{"type":"default"}} -->
+<div class="wp-block-group qs-container grid gap-10 lg:grid-cols-12"><!-- wp:group {"className":"lg:col-span-8","layout":{"type":"default"}} -->
+<div class="wp-block-group lg:col-span-8"><!-- wp:group {"className":"mb-8 flex flex-wrap items-center gap-2","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group mb-8 flex flex-wrap items-center gap-2"><!-- wp:paragraph -->
+<p><a class="qs-badge" href="/blog/">All Posts</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:categories {"showOnlyTopLevel":true,"className":"archive-filter-list"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":3,"query":{"perPage":2,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":true},"layout":{"type":"default"}} -->
+<div class="wp-block-query"><!-- wp:post-template {"className":"space-y-5","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"article","className":"qs-card","layout":{"type":"constrained"}} -->
+<article class="wp-block-group qs-card"><!-- wp:group {"className":"text-sm text-text-muted","layout":{"type":"flex","flexWrap":"wrap"}} -->
+<div class="wp-block-group text-sm text-text-muted"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}}} /-->
+
+<!-- wp:post-terms {"term":"category","separator":" · "} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:post-title {"isLink":true,"className":"mt-3 text-2xl font-semibold text-navy"} /-->
+
+<!-- wp:post-excerpt {"moreText":"","className":"qs-body mt-3","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|0"}}}} /-->
+
+<!-- wp:read-more {"content":"Read article","className":"mt-5 inline-flex items-center gap-2 text-sm font-semibold text-primary","style":{"spacing":{"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}}} /--></article>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results {"className":"mt-8 mb-8"} -->
+<!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:paragraph {"className":"qs-body"} -->
+<p class="qs-body">No posts found.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+<!-- /wp:query-no-results -->
+
+<!-- wp:query-pagination {"className":"mt-8 flex items-center justify-between border-t border-border-light pt-6","layout":{"type":"flex","justifyContent":"space-between"}} -->
+<!-- wp:query-pagination-previous {"label":"Previous","className":"qs-btn qs-btn-outline"} /-->
+
+<!-- wp:query-pagination-numbers {"className":"flex items-center gap-2 text-sm font-medium text-text-secondary"} /-->
+
+<!-- wp:query-pagination-next {"label":"Next","className":"qs-btn qs-btn-outline"} /-->
+<!-- /wp:query-pagination --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"aside","className":"lg:col-span-4","style":{"spacing":{"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<aside class="wp-block-group lg:col-span-4" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)"><!-- wp:group {"className":"sticky top-24 space-y-6","layout":{"type":"default"}} -->
+<div class="wp-block-group sticky top-24 space-y-6"><!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:heading {"className":"text-lg font-semibold text-navy"} -->
+<h2 class="wp-block-heading text-lg font-semibold text-navy">Search archive</h2>
+<!-- /wp:heading -->
+
+<!-- wp:search {"label":"Search by keyword","showLabel":false,"placeholder":"Search by keyword","buttonText":"Search","buttonPosition":"button-inside","className":"mt-4"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:heading {"className":"text-lg font-semibold text-navy"} -->
+<h2 class="wp-block-heading text-lg font-semibold text-navy">Categories</h2>
+<!-- /wp:heading -->
+
+<!-- wp:categories {"showPostCounts":true,"className":"mt-4 space-y-2 text-sm text-text-secondary"} /--></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"qs-card","layout":{"type":"constrained"}} -->
+<div class="wp-block-group qs-card"><!-- wp:heading {"className":"text-lg font-semibold text-navy"} -->
+<h2 class="wp-block-heading text-lg font-semibold text-navy">Newsletter</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"qs-small mt-2"} -->
+<p class="qs-small mt-2">Monthly insights on WordPress architecture, design systems, and release workflows.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:html -->
+<form class="mt-4 space-y-3">
+	<input type="email" class="qs-input" placeholder="you@company.com">
+	<button type="submit" class="qs-btn qs-btn-outline w-full">Subscribe</button>
+</form>
+<!-- /wp:html --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></aside>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"qodesphere","tagName":"footer","style":{"css":"margin: 0;"}} /-->
