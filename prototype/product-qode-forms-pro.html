@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Qode Forms Pro - Advanced Form Builder for WordPress</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../assets/dist/css/theme.css">
+</head>
+<body class="bg-background text-text-primary">
+	<div class="qs-lucide-sprite-inline" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+		<svg xmlns="http://www.w3.org/2000/svg">
+			<symbol id="qs-icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="m6 9 6 6 6-6"></path>
+			</symbol>
+			<symbol id="qs-icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M20 6 9 17l-5-5"></path>
+			</symbol>
+			<symbol id="qs-icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M18 6 6 18"></path>
+				<path d="m6 6 12 12"></path>
+			</symbol>
+			<symbol id="qs-icon-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<circle cx="12" cy="12" r="10"></circle>
+				<circle cx="12" cy="12" r="6"></circle>
+				<circle cx="12" cy="12" r="2"></circle>
+			</symbol>
+			<symbol id="qs-icon-repeat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="m17 2 4 4-4 4"></path>
+				<path d="M3 11v-1a4 4 0 0 1 4-4h14"></path>
+				<path d="m7 22-4-4 4-4"></path>
+				<path d="M21 13v1a4 4 0 0 1-4 4H3"></path>
+			</symbol>
+			<symbol id="qs-icon-bar-chart-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M3 3v18h18"></path>
+				<path d="M13 17V9"></path>
+				<path d="M18 17V5"></path>
+				<path d="M8 17v-3"></path>
+			</symbol>
+			<symbol id="qs-icon-link-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M9 17H7A5 5 0 0 0 7 7h2"></path>
+				<path d="M15 7h2a5 5 0 0 1 0 10h-2"></path>
+			</symbol>
+			<symbol id="qs-icon-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+				<circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+				<circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+				<circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+				<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2"></path>
+			</symbol>
+			<symbol id="qs-icon-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+			</symbol>
+			<symbol id="qs-icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+				<circle cx="9" cy="7" r="4"></circle>
+				<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+				<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+			</symbol>
+			<symbol id="qs-icon-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+				<path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+				<path d="M9 11v4"></path>
+				<path d="M15 11v4"></path>
+			</symbol>
+			<symbol id="qs-icon-graduation-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M22 10v6M2 10l10-5 10 5-10 5-10-5"></path>
+				<path d="M6 12v5a6 6 0 0 0 12 0v-5"></path>
+			</symbol>
+			<symbol id="qs-icon-heart-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M19 14c1.49-1.46 3-3.72 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 1.78 1.51 4.04 3 5.5"></path>
+				<path d="M3.22 12.542c-.35.866-.424 1.409-.645 2.205-.766 2.566-2.77 3.757-4.577 4.605"></path>
+			</symbol>
+		</svg>
+	</div>
+
+	<header class="sticky top-0 z-40 border-b border-border-light bg-background/95 backdrop-blur-sm">
+		<div class="qs-container">
+			<div class="flex h-20 items-center justify-between gap-6">
+				<a href="#" class="inline-flex items-center gap-2 text-navy font-semibold">← Back to Products</a>
+				<a href="#" class="qs-btn qs-btn-primary">Get Started Free</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- Hero Section -->
+		<section class="qs-section bg-gradient-to-b from-background-soft via-background to-background py-32 md:py-40 lg:py-48 border-b border-border-light">
+			<div class="qs-container">
+				<div class="max-w-4xl mx-auto text-center">
+					<span class="qs-kicker inline-block">SMARTER FORMS</span>
+					<h1 class="qs-h1 mt-4">Forms that convert, without the complexity.</h1>
+					<p class="qs-body mt-6 text-xl max-w-3xl mx-auto">Multi-step forms with dynamic routing, conditional logic, and conversion intelligence. Deploy enterprise-grade forms in minutes, not months.</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+						<a href="#" class="qs-btn qs-btn-primary">Start Free Trial</a>
+						<a href="#" class="qs-btn qs-btn-outline">Watch Demo (2 min)</a>
+					</div>
+					<p class="text-sm text-text-secondary mt-6">No credit card required. 14-day free access to all features.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Problem/Solution Section -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">The reality check</h2>
+					<p class="qs-body mt-4 text-text-secondary">Modern teams face unique challenges. See how Qode Forms Pro solves the problems you encounter every day.</p>
+				</div>
+				<div class="grid gap-12 md:grid-cols-2 lg:gap-16">
+					<div>
+						<h2 class="qs-h2 text-lg">Forms shouldn't slow you down.</h2>
+						<div class="mt-8 space-y-6">
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<svg class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"><use href="#qs-icon-x"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Maintenance overload</h3>
+									<p class="text-text-secondary text-sm mt-1">Updating forms requires developer intervention. Simple changes become technical sprints.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<svg class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"><use href="#qs-icon-x"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Limited intelligence</h3>
+									<p class="text-text-secondary text-sm mt-1">Standard forms can't adapt. No conditional logic, no routing, no personalization.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<svg class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"><use href="#qs-icon-x"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Data chaos</h3>
+									<p class="text-text-secondary text-sm mt-1">Form submissions scattered across tools. No unified pipeline or insights.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div>
+						<h2 class="qs-h2">We solved it.</h2>
+						<div class="mt-8 space-y-6">
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<svg class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"><use href="#qs-icon-check"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">No-code builder</h3>
+									<p class="text-text-secondary text-sm mt-1">Drag-and-drop interface. Marketers can iterate forms independently, instantly.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<svg class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"><use href="#qs-icon-check"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Dynamic routing</h3>
+									<p class="text-text-secondary text-sm mt-1">Rules engine powers conditional fields, progressive profiling, and personalized flows.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<svg class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"><use href="#qs-icon-check"></use></svg>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Unified pipeline</h3>
+									<p class="text-text-secondary text-sm mt-1">Automatic syncing to CRM, email, analytics. One source of truth for all submissions.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Key Features -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16">
+					<h2 class="qs-h2">Built for conversion and scale</h2>
+					<p class="qs-body mt-4 text-text-secondary">Everything you need to deploy sophisticated forms across your entire digital property.</p>
+				</div>
+				<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-target"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Progressive Profiling</h3>
+						<p class="text-sm text-text-secondary mt-2">Ask different questions based on previous answers. Reduce form fatigue while collecting deeper insights.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-repeat"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Conditional Logic</h3>
+						<p class="text-sm text-text-secondary mt-2">Show/hide fields and steps based on user input. Create perfectly tailored experiences for each visitor.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-bar-chart-3"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Conversion Analytics</h3>
+						<p class="text-sm text-text-secondary mt-2">Real-time insights on drop-off rates, field performance, and completion trends. Optimize with data.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-link-2"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Native Integrations</h3>
+						<p class="text-sm text-text-secondary mt-2">HubSpot, Salesforce, Slack, Zapier. Submissions flow automatically to where you need them.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-palette"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Design Control</h3>
+						<p class="text-sm text-text-secondary mt-2">Match your brand perfectly. Full styling control without touching code.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-zap"></use></svg>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Blazing Fast</h3>
+						<p class="text-sm text-text-secondary mt-2">Optimized for Core Web Vitals. Forms that load and respond instantly.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- How It Works Section -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-20 max-w-3xl mx-auto">
+					<h2 class="qs-h2">How it works in 3 steps</h2>
+					<p class="qs-body mt-4 text-text-secondary">From concept to live form in minutes. Our streamlined workflow removes complexity so you can focus on results.</p>
+				</div>
+				<div class="grid gap-8 md:grid-cols-3 mb-12">
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">1</div>
+						<h3 class="text-lg font-semibold text-navy">Design your form</h3>
+						<p class="text-sm text-text-secondary mt-2">Drag fields, set conditions, and add logic. No coding required.</p>
+					</div>
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">2</div>
+						<h3 class="text-lg font-semibold text-navy">Connect your tools</h3>
+						<p class="text-sm text-text-secondary mt-2">Select integrations for automatic syncing and data routing.</p>
+					</div>
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">3</div>
+						<h3 class="text-lg font-semibold text-navy">Deploy and optimize</h3>
+						<p class="text-sm text-text-secondary mt-2">Monitor analytics, iterate, and watch conversions grow.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Use Cases Section -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">Built for every team</h2>
+					<p class="qs-body mt-4 text-text-secondary">Whether you're in marketing, sales, education, or healthcare, Qode Forms Pro adapts to your workflows and use cases.</p>
+				</div>
+				<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+					<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-users"></use></svg>
+						<h3 class="font-semibold text-navy">Marketing</h3>
+						<p class="text-sm text-text-secondary mt-2">Lead capture, segmentation, and nurture flows without touching code.</p>
+					</div>
+					<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-briefcase"></use></svg>
+						<h3 class="font-semibold text-navy">Sales</h3>
+						<p class="text-sm text-text-secondary mt-2">Enterprise demos, RFP submission, and qualification workflows.</p>
+					</div>
+					<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-graduation-cap"></use></svg>
+						<h3 class="font-semibold text-navy">Education</h3>
+						<p class="text-sm text-text-secondary mt-2">Enrollment, surveys, and course registration at scale.</p>
+					</div>
+					<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-heart-pulse"></use></svg>
+						<h3 class="font-semibold text-navy">Healthcare</h3>
+						<p class="text-sm text-text-secondary mt-2">Patient intake, appointment booking, and compliance workflows.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Social Proof / Results -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">Trusted by ambitious teams</h2>
+					<p class="qs-body mt-4 text-text-secondary">See what growth leaders say about how Qode Forms Pro transformed their conversion strategy and saved their teams time.</p>
+				</div>
+				<div class="grid gap-8 md:grid-cols-3">
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"Forms Pro helped us reduce form abandonment by 34% in the first month. The conditional logic feature alone saved us thousands in development hours."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Sarah Chen</p>
+								<p class="text-xs text-text-muted">VP Marketing, TechFlow</p>
+							</div>
+						</div>
+					</div>
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"The integration with our CRM was seamless. We now have visibility into every form submission without manual exports or data entry."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Marcus Rodriguez</p>
+								<p class="text-xs text-text-muted">Director of Operations, Growth Co</p>
+							</div>
+						</div>
+					</div>
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"As a non-technical marketer, I was skeptical. But the builder is so intuitive, I had a multi-step form live in an hour."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Lisa Wong</p>
+								<p class="text-xs text-text-muted">Content Manager, PublishHub</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ Section -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container max-w-3xl">
+				<div class="text-center mb-16">
+					<h2 class="qs-h2">Frequently asked questions</h2>
+					<p class="qs-body mt-4 text-text-secondary">Have questions? We've got answers. Explore common topics or reach out to our support team for personalized assistance.</p>
+				</div>
+				<div class="space-y-4">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							How long does it take to set up a form?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Most forms can be created and deployed within 15-30 minutes. Simple forms take even less. Our templates can get you started even faster.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Does it work with my CRM?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We have native integrations with HubSpot, Salesforce, Zoho, and Pipedrive. For other tools, Zapier and webhooks enable unlimited possibilities.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Is my data secure?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. We use enterprise-grade encryption, comply with GDPR and CCPA, and offer SOC 2 Type II certification. Your data is never sold or shared.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Can I customize the appearance?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Complete design control. Match your brand colors, typography, and layout. Advanced users can add custom CSS if needed.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							What's the pricing?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We offer usage-based pricing starting at 99/month for growing teams. Enterprise plans with custom features and support available.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Final CTA Section -->
+		<section class="qs-section bg-background">
+			<div class="qs-container">
+				<div class="rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+					<div class="max-w-3xl">
+						<span class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Ready to Get Started?</span>
+						<h2 class="qs-h2 mt-3 text-text-inverse md:text-5xl" style="font-family:'Lora', Georgia, serif;">Powerful forms deserve powerful builders.</h2>
+						<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Get 14 days free. No credit card. Full feature access.</p>
+						<div class="mt-7 flex flex-wrap gap-3">
+							<a href="#" class="qs-btn qs-btn-primary">Start Free Trial</a>
+							<a href="#" class="qs-btn qs-btn-outline border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-navy">Schedule Demo</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="border-t border-border-light bg-background">
+		<div class="qs-container py-10">
+			<p class="text-sm text-text-muted">&copy; 2026 QodeSphere. All rights reserved.</p>
+		</div>
+	</footer>
+</body>
+</html>
+	<header class="sticky top-0 z-40 border-b border-border-light bg-background/95 backdrop-blur-sm">
+		<div class="qs-container">
+			<div class="flex h-20 items-center justify-between gap-6">
+				<a href="#" class="inline-flex items-center gap-2 text-navy font-semibold">← Back to Products</a>
+				<a href="#" class="qs-btn qs-btn-primary">Get Started Free</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- Hero Section -->
+		<section class="qs-section bg-gradient-to-b from-background-soft via-background to-background py-32 md:py-40 lg:py-48 border-b border-border-light">
+			<div class="qs-container">
+				<div class="max-w-4xl mx-auto text-center">
+					<span class="qs-kicker inline-block">SMARTER FORMS</span>
+					<h1 class="qs-h1 mt-4">Forms that convert, without the complexity.</h1>
+					<p class="qs-body mt-6 text-xl max-w-3xl mx-auto">Multi-step forms with dynamic routing, conditional logic, and conversion intelligence. Deploy enterprise-grade forms in minutes, not months.</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+						<a href="#" class="qs-btn qs-btn-primary">Start Free Trial</a>
+						<a href="#" class="qs-btn qs-btn-outline">Watch Demo (2 min)</a>
+					</div>
+					<p class="text-sm text-text-secondary mt-6">No credit card required. 14-day free access to all features.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- Problem/Solution Section -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">The reality check</h2>
+					<p class="qs-body mt-4 text-text-secondary">Modern teams face unique challenges. See how Qode Forms Pro solves the problems you encounter every day.</p>
+				</div>
+				<div class="grid gap-12 md:grid-cols-2 lg:gap-16">
+					<div>
+						<h2 class="qs-h2 text-lg">Forms shouldn't slow you down.</h2>
+						<div class="mt-8 space-y-6">
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<span class="text-red-600 font-bold">✕</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Maintenance overload</h3>
+									<p class="text-text-secondary text-sm mt-1">Updating forms requires developer intervention. Simple changes become technical sprints.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<span class="text-red-600 font-bold">✕</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Limited intelligence</h3>
+									<p class="text-text-secondary text-sm mt-1">Standard forms can't adapt. No conditional logic, no routing, no personalization.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100">
+										<span class="text-red-600 font-bold">✕</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Data chaos</h3>
+									<p class="text-text-secondary text-sm mt-1">Form submissions scattered across tools. No unified pipeline or insights.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div>
+						<h2 class="qs-h2">We solved it.</h2>
+						<div class="mt-8 space-y-6">
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<span class="text-green-600 font-bold">✓</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">No-code builder</h3>
+									<p class="text-text-secondary text-sm mt-1">Drag-and-drop interface. Marketers can iterate forms independently, instantly.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<span class="text-green-600 font-bold">✓</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Dynamic routing</h3>
+									<p class="text-text-secondary text-sm mt-1">Rules engine powers conditional fields, progressive profiling, and personalized flows.</p>
+								</div>
+							</div>
+							<div class="flex gap-4">
+								<div class="flex-shrink-0">
+									<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100">
+										<span class="text-green-600 font-bold">✓</span>
+									</div>
+								</div>
+								<div>
+									<h3 class="font-semibold text-navy">Unified pipeline</h3>
+									<p class="text-text-secondary text-sm mt-1">Automatic syncing to CRM, email, analytics. One source of truth for all submissions.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Key Features -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16">
+					<h2 class="qs-h2">Built for conversion and scale</h2>
+					<p class="qs-body mt-4 text-text-secondary">Everything you need to deploy sophisticated forms across your entire digital property.</p>
+				</div>
+				<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">🎯</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Progressive Profiling</h3>
+						<p class="text-sm text-text-secondary mt-2">Ask different questions based on previous answers. Reduce form fatigue while collecting deeper insights.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">🔄</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Conditional Logic</h3>
+						<p class="text-sm text-text-secondary mt-2">Show/hide fields and steps based on user input. Create perfectly tailored experiences for each visitor.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">📊</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Conversion Analytics</h3>
+						<p class="text-sm text-text-secondary mt-2">Real-time insights on drop-off rates, field performance, and completion trends. Optimize with data.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">🔗</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Native Integrations</h3>
+						<p class="text-sm text-text-secondary mt-2">HubSpot, Salesforce, Slack, Zapier. Submissions flow automatically to where you need them.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">🎨</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Design Control</h3>
+						<p class="text-sm text-text-secondary mt-2">Match your brand perfectly. Full styling control without touching code.</p>
+					</div>
+					<div class="qs-card">
+						<div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-primary-light">
+							<span class="text-xl">🚀</span>
+						</div>
+						<h3 class="text-lg font-semibold text-navy">Blazing Fast</h3>
+						<p class="text-sm text-text-secondary mt-2">Optimized for Core Web Vitals. Forms that load and respond instantly.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- How It Works Section -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-20 max-w-3xl mx-auto">
+					<h2 class="qs-h2">How it works in 3 steps</h2>
+					<p class="qs-body mt-4 text-text-secondary">From concept to live form in minutes. Our streamlined workflow removes complexity so you can focus on results.</p>
+				</div>
+				<div class="grid gap-8 md:grid-cols-3 mb-12">
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">1</div>
+						<h3 class="text-lg font-semibold text-navy">Design your form</h3>
+						<p class="text-sm text-text-secondary mt-2">Drag fields, set conditions, and add logic. No coding required.</p>
+					</div>
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">2</div>
+						<h3 class="text-lg font-semibold text-navy">Connect your tools</h3>
+						<p class="text-sm text-text-secondary mt-2">Select integrations for automatic syncing and data routing.</p>
+					</div>
+					<div class="text-center">
+						<div class="inline-flex h-16 w-16 items-center justify-center rounded-full bg-primary text-white font-bold text-2xl mb-6">3</div>
+						<h3 class="text-lg font-semibold text-navy">Deploy and optimize</h3>
+						<p class="text-sm text-text-secondary mt-2">Monitor analytics, iterate, and watch conversions grow.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Use Cases Section -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">Built for every team</h2>
+					<p class="qs-body mt-4 text-text-secondary">Whether you're in marketing, sales, education, or healthcare, Qode Forms Pro adapts to your workflows and use cases.</p>
+				</div>
+				<div class="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+					<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-users"></use></svg>
+					<h3 class="font-semibold text-navy">Marketing</h3>
+					<p class="text-sm text-text-secondary mt-2">Lead capture, segmentation, and nurture flows without touching code.</p>
+				</div>
+				<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-briefcase"></use></svg>
+					<h3 class="font-semibold text-navy">Sales</h3>
+					<p class="text-sm text-text-secondary mt-2">Enterprise demos, RFP submission, and qualification workflows.</p>
+				</div>
+				<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-graduation-cap"></use></svg>
+					<h3 class="font-semibold text-navy">Education</h3>
+					<p class="text-sm text-text-secondary mt-2">Enrollment, surveys, and course registration at scale.</p>
+				</div>
+				<div class="qs-card">
+					<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"><use href="#qs-icon-heart-pulse"></use></svg>
+						<h3 class="font-semibold text-navy">Healthcare</h3>
+						<p class="text-sm text-text-secondary mt-2">Patient intake, appointment booking, and compliance workflows.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Social Proof / Results -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="text-center mb-16 max-w-3xl mx-auto">
+					<h2 class="qs-h2">Trusted by ambitious teams</h2>
+					<p class="qs-body mt-4 text-text-secondary">See what growth leaders say about how Qode Forms Pro transformed their conversion strategy and saved their teams time.</p>
+				</div>
+				<div class="grid gap-8 md:grid-cols-3">
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"Forms Pro helped us reduce form abandonment by 34% in the first month. The conditional logic feature alone saved us thousands in development hours."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Sarah Chen</p>
+								<p class="text-xs text-text-muted">VP Marketing, TechFlow</p>
+							</div>
+						</div>
+					</div>
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"The integration with our CRM was seamless. We now have visibility into every form submission without manual exports or data entry."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Marcus Rodriguez</p>
+								<p class="text-xs text-text-muted">Director of Operations, Growth Co</p>
+							</div>
+						</div>
+					</div>
+					<div class="border border-border-light rounded-lg p-8">
+						<p class="text-text-secondary text-sm">
+							"As a non-technical marketer, I was skeptical. But the builder is so intuitive, I had a multi-step form live in an hour."
+						</p>
+						<div class="mt-6 flex items-center gap-3">
+							<div class="h-10 w-10 rounded-full bg-primary-light"></div>
+							<div>
+								<p class="font-semibold text-sm">Lisa Wong</p>
+								<p class="text-xs text-text-muted">Content Manager, PublishHub</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ Section -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container max-w-3xl">
+				<div class="text-center mb-16">
+					<h2 class="qs-h2">Frequently asked questions</h2>
+					<p class="qs-body mt-4 text-text-secondary">Have questions? We've got answers. Explore common topics or reach out to our support team for personalized assistance.</p>
+				</div>
+				<div class="space-y-6">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group">
+						<summary class="font-semibold text-navy flex items-center justify-between">
+							How long does it take to set up a form?
+							<span class="group-open:rotate-180 transition-transform">▼</span>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Most forms can be created and deployed within 15-30 minutes. Simple forms take even less. Our templates can get you started even faster.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group">
+						<summary class="font-semibold text-navy flex items-center justify-between">
+							Does it work with my CRM?
+							<span class="group-open:rotate-180 transition-transform">▼</span>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We have native integrations with HubSpot, Salesforce, Zoho, and Pipedrive. For other tools, Zapier and webhooks enable unlimited possibilities.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group">
+						<summary class="font-semibold text-navy flex items-center justify-between">
+							Is my data secure?
+							<span class="group-open:rotate-180 transition-transform">▼</span>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. We use enterprise-grade encryption, comply with GDPR and CCPA, and offer SOC 2 Type II certification. Your data is never sold or shared.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group">
+						<summary class="font-semibold text-navy flex items-center justify-between">
+							Can I customize the appearance?
+							<span class="group-open:rotate-180 transition-transform">▼</span>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Complete design control. Match your brand colors, typography, and layout. Advanced users can add custom CSS if needed.</p>
+					</details>
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group">
+						<summary class="font-semibold text-navy flex items-center justify-between">
+							What's the pricing?
+							<span class="group-open:rotate-180 transition-transform">▼</span>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We offer usage-based pricing starting at 99/month for growing teams. Enterprise plans with custom features and support available.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Final CTA Section -->
+		<section class="qs-section bg-gradient-to-r from-primary to-primary-dark text-white">
+			<div class="qs-container text-center">
+				<h2 class="text-4xl md:text-5xl font-bold">Ready to build better forms?</h2>
+				<p class="text-lg mt-5 opacity-90">Get 14 days free. No credit card. Full feature access.</p>
+				<div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+					<a href="#" class="qs-btn bg-white text-primary hover:bg-gray-50 font-semibold">Start Free Trial</a>
+					<a href="#" class="qs-btn border-2 border-white text-white hover:bg-white/10">Schedule Demo</a>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="border-t border-border-light bg-background">
+		<div class="qs-container py-10">
+			<p class="text-sm text-text-muted">&copy; 2026 QodeSphere. All rights reserved.</p>
+		</div>
+	</footer>
+</body>
+</html>

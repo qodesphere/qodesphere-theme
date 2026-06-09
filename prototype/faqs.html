@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>FAQs - QodeSphere</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../assets/dist/css/theme.css">
+</head>
+<body class="bg-background text-text-primary">
+	<div class="qs-lucide-sprite-inline" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">
+		<svg xmlns="http://www.w3.org/2000/svg">
+			<symbol id="qs-icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="m6 9 6 6 6-6"></path>
+			</symbol>
+			<symbol id="qs-icon-help-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<circle cx="12" cy="12" r="10"></circle>
+				<path d="M12 16v-4M12 8h.01"></path>
+			</symbol>
+			<symbol id="qs-icon-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+			</symbol>
+			<symbol id="qs-icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+			</symbol>
+			<symbol id="qs-icon-credit-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+				<path d="M1 10h22"></path>
+			</symbol>
+			<symbol id="qs-icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+				<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+				<circle cx="9" cy="7" r="4"></circle>
+				<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+				<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+			</symbol>
+		</svg>
+	</div>
+
+	<header class="sticky top-0 z-40 border-b border-border-light bg-background/95 backdrop-blur-sm">
+		<div class="qs-container">
+			<div class="flex h-20 items-center justify-between gap-6">
+				<a href="#" class="inline-flex items-center gap-2 text-navy font-semibold">← Back to Home</a>
+				<a href="#" class="qs-btn qs-btn-primary">Contact Support</a>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<!-- Hero Section -->
+		<section class="qs-section bg-gradient-to-b from-background-soft via-background to-background py-32 md:py-40 border-b border-border-light">
+			<div class="qs-container">
+				<div class="max-w-4xl mx-auto text-center">
+					<div class="inline-flex items-center justify-center gap-2 mb-6">
+						<svg class="qs-icon h-6 w-6 text-primary" aria-hidden="true"><use href="#qs-icon-help-circle"></use></svg>
+						<span class="qs-kicker">HELPFUL RESOURCES</span>
+					</div>
+					<h1 class="qs-h1 mt-4">Frequently Asked Questions</h1>
+					<p class="qs-body mt-6 text-xl max-w-3xl mx-auto">Find answers to common questions about QodeSphere, our products, billing, support, and more. Can't find what you're looking for? <a href="#" class="text-primary font-semibold hover:underline">Contact our support team</a>.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- FAQ Categories Navigation -->
+		<section class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container">
+				<div class="flex flex-wrap justify-center gap-4 mb-16">
+					<a href="#general" class="px-4 py-2 rounded-full border border-primary bg-primary-light text-primary font-semibold text-sm">General Questions</a>
+					<a href="#products" class="px-4 py-2 rounded-full border border-border-light text-text-secondary font-semibold text-sm hover:border-primary hover:text-primary transition-colors">Our Products</a>
+					<a href="#billing" class="px-4 py-2 rounded-full border border-border-light text-text-secondary font-semibold text-sm hover:border-primary hover:text-primary transition-colors">Billing & Plans</a>
+					<a href="#support" class="px-4 py-2 rounded-full border border-border-light text-text-secondary font-semibold text-sm hover:border-primary hover:text-primary transition-colors">Support & Security</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- General Questions Section -->
+		<section id="general" class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container max-w-4xl">
+				<h2 class="qs-h2 mb-12">General Questions</h2>
+				<div class="space-y-4">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							What is QodeSphere?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">QodeSphere is a comprehensive platform for WordPress professionals. We provide premium plugins, themes, and tools designed to help agencies, developers, and content creators build sophisticated digital experiences without complexity.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Do I need to be a developer to use QodeSphere products?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">No. Our products are designed for users of all skill levels. While developers will appreciate the advanced features and customization options, non-technical users can accomplish most tasks through our intuitive visual interfaces.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Is QodeSphere WordPress-only?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes, we're 100% focused on WordPress. This allows us to build deeply integrated solutions that work seamlessly with WordPress core and the broader ecosystem.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Where can I find documentation?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Complete documentation is available in our <a href="#" class="text-primary font-semibold hover:underline">Knowledge Base</a>. Each product has detailed guides, video tutorials, and code examples. You can also access help directly from your WordPress admin dashboard.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Products Section -->
+		<section id="products" class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container max-w-4xl">
+				<h2 class="qs-h2 mb-12">Our Products</h2>
+				<div class="space-y-4">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							<span class="flex items-center gap-3">
+								<svg class="qs-icon h-5 w-5 text-primary" aria-hidden="true"><use href="#qs-icon-zap"></use></svg>
+								What is Qode Forms Pro?
+							</span>
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Qode Forms Pro is an advanced form builder that helps you create sophisticated forms with conditional logic, progressive profiling, and native integrations. It's perfect for lead generation, surveys, and data collection.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							<span class="flex items-center gap-3">
+								<svg class="qs-icon h-5 w-5 text-primary" aria-hidden="true"><use href="#qs-icon-credit-card"></use></svg>
+								What does PostGate do?
+							</span>
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">PostGate is a WordPress paywall and membership plugin that lets you monetize content directly. Create flexible paywalls, manage subscriptions via Stripe, and maintain complete control over your revenue model.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Can I use multiple QodeSphere products together?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Absolutely. Our products are designed to work together seamlessly. For example, use Qode Forms Pro to collect subscriber information and PostGate to manage access. They integrate naturally within WordPress.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							What hosting do I need?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">QodeSphere products work on any standard WordPress hosting that meets WordPress's minimum requirements (PHP 7.4+, MySQL 5.7+). We recommend hosts like Kinsta, WP Engine, or Cloudways for optimal performance.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Billing Section -->
+		<section id="billing" class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container max-w-4xl">
+				<h2 class="qs-h2 mb-12">Billing & Plans</h2>
+				<div class="space-y-4">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							What are the different license types?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We offer Personal (1 site), Professional (3 sites), Agency (10 sites), and Enterprise (unlimited sites) licenses. Each tier includes updates and support. Choose based on how many websites you'll use our products on.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Can I get a refund?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. We offer a 30-day money-back guarantee, no questions asked. If you're not satisfied with our products, we'll refund your purchase in full.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Do you offer annual billing discounts?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. Annual licenses receive a 20% discount compared to monthly billing. We also offer volume discounts for Enterprise customers. Contact sales for a custom quote.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							What's included in support?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">All licenses include email support, documentation, and access to our community forum. Professional and higher tiers include priority support with faster response times.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Support & Security Section -->
+		<section id="support" class="qs-section bg-background border-b border-border-light">
+			<div class="qs-container max-w-4xl">
+				<h2 class="qs-h2 mb-12">Support & Security</h2>
+				<div class="space-y-4">
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							<span class="flex items-center gap-3">
+								<svg class="qs-icon h-5 w-5 text-primary" aria-hidden="true"><use href="#qs-icon-shield"></use></svg>
+								Is my data secure?
+							</span>
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. Your data stays in your WordPress database. We never store customer data on our servers. All communications use HTTPS encryption, and we follow WordPress security best practices.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							How often do you release updates?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">We release feature updates regularly (typically monthly) and security patches immediately when needed. All updates are tested thoroughly before release.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							<span class="flex items-center gap-3">
+								<svg class="qs-icon h-5 w-5 text-primary" aria-hidden="true"><use href="#qs-icon-users"></use></svg>
+								What's your support response time?
+							</span>
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Standard support responds within 24 hours. Priority support (Professional tier and above) responds within 4 business hours. Critical issues are escalated immediately.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Is there an SLA for Enterprise customers?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. Enterprise customers receive a custom SLA with guaranteed uptime and response times. Contact our Enterprise team to discuss your specific requirements.</p>
+					</details>
+
+					<details class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
+						<summary class="font-semibold text-navy flex items-center justify-between select-none">
+							Do you comply with GDPR?
+							<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform" aria-hidden="true"><use href="#qs-icon-chevron-down"></use></svg>
+						</summary>
+						<p class="text-text-secondary text-sm mt-4">Yes. QodeSphere products are GDPR compliant. We help you manage data collection, consent, and right-to-be-forgotten requests within your WordPress installation.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+
+		<!-- Still Have Questions -->
+		<section class="qs-section bg-background-soft border-b border-border-light">
+			<div class="qs-container">
+				<div class="max-w-3xl mx-auto text-center">
+					<h2 class="qs-h2">Still have questions?</h2>
+					<p class="qs-body mt-4 text-text-secondary">Can't find the answer you're looking for? Our support team is here to help.</p>
+					<div class="flex flex-col sm:flex-row gap-4 justify-center mt-8">
+						<a href="#" class="qs-btn qs-btn-primary">Contact Support</a>
+						<a href="#" class="qs-btn qs-btn-outline">Visit Knowledge Base</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Final CTA -->
+		<section class="qs-section bg-background">
+			<div class="qs-container">
+				<div class="rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+					<div class="max-w-3xl">
+						<span class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Ready to Get Started?</span>
+						<h2 class="qs-h2 mt-3 text-text-inverse md:text-5xl" style="font-family:'Lora', Georgia, serif;">Explore our products today.</h2>
+						<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Join thousands of professionals building better with QodeSphere.</p>
+						<div class="mt-7 flex flex-wrap gap-3">
+							<a href="#" class="qs-btn qs-btn-primary">Browse Products</a>
+							<a href="#" class="qs-btn qs-btn-outline border-text-inverse text-text-inverse hover:bg-text-inverse hover:text-navy">Start Free Trial</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="border-t border-border-light bg-background">
+		<div class="qs-container py-10">
+			<p class="text-sm text-text-muted">&copy; 2026 QodeSphere. All rights reserved.</p>
+		</div>
+	</footer>
+</body>
+</html>

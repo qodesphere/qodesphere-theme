@@ -503,8 +503,8 @@
 						},
 						":hover": {
 							"color": {
-								"background": "var:preset|color|background-soft",
-								"text": "var:preset|color|text-primary"
+								"background": "var:preset|color|background",
+								"text": "var:preset|color|navy"
 							}
 						}
 					}

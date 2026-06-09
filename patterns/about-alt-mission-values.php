@@ -7,22 +7,103 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"color":{"background":"var:preset|color|background-soft"},"spacing":{"padding":{"top":"var:preset|spacing|56","bottom":"var:preset|spacing|56"},"blockGap":"var:preset|spacing|32"},"border":{"top":{"color":"var:preset|color|border-light","width":"1px"},"bottom":{"color":"var:preset|color|border-light","width":"1px"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background" style="border-top-color:var(--wp--preset--color--border-light);border-top-width:1px;border-bottom-color:var(--wp--preset--color--border-light);border-bottom-width:1px;background-color:var(--wp--preset--color--background-soft);padding-top:var(--wp--preset--spacing--56);padding-bottom:var(--wp--preset--spacing--56)"><!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:paragraph {"align":"center","fontSize":"sm","textColor":"text-muted"} --><p class="has-text-align-center has-text-muted-color has-text-color has-sm-font-size">Mission &amp; Values</p><!-- /wp:paragraph -->
-<!-- wp:heading {"textAlign":"center","level":2} --><h2 class="wp-block-heading has-text-align-center">A practical approach to enterprise delivery.</h2><!-- /wp:heading -->
-<!-- wp:paragraph {"align":"center","textColor":"text-secondary"} --><p class="has-text-align-center has-text-secondary-color has-text-color">We combine systems thinking with implementation discipline so teams can ship fast without sacrificing governance or maintainability.</p><!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<!-- wp:group {"metadata":{"patternName":"qodesphere/about-alt-mission-values","name":"About Alternate Mission Values","categories":["qodesphere-about"]},"align":"full","className":"qs-section border-y border-border-light bg-background-soft","style":{"color":{"background":"var:preset|color|background-soft"},"spacing":{"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull qs-section border-y border-border-light bg-background-soft has-background"
+	style="background-color:var(--wp--preset--color--background-soft);margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)">
+	<!-- wp:group {"align":"wide","className":"qs-container","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide qs-container">
+		<!-- wp:group {"className":"mx-auto max-w-3xl text-center","layout":{"type":"default"}} -->
+		<div class="wp-block-group mx-auto max-w-3xl text-center">
+			<!-- wp:paragraph {"className":"qs-kicker","style":{"typography":{"textAlign":"center"}}} -->
+			<p class="has-text-align-center qs-kicker">Mission &amp; Values</p>
+			<!-- /wp:paragraph -->
 
-<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|24"}}}} -->
-<div class="wp-block-columns"><!-- wp:column --><div class="wp-block-column"><!-- wp:group {"style":{"border":{"width":"1px","radius":"var:preset|border-radius|lg","color":"var:preset|color|border-light"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}}} --><div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)"><!-- wp:heading {"level":3,"fontSize":"2xl"} --><h3 class="wp-block-heading has-2-xl-font-size">Clarity by default</h3><!-- /wp:heading --><!-- wp:paragraph {"fontSize":"sm","textColor":"text-secondary"} --><p class="has-text-secondary-color has-text-color has-sm-font-size">We make architecture, tradeoffs, and roadmap decisions explicit so teams align quickly.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:column -->
-<!-- wp:column --><div class="wp-block-column"><!-- wp:group {"style":{"border":{"width":"1px","radius":"var:preset|border-radius|lg","color":"var:preset|color|border-light"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}}} --><div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)"><!-- wp:heading {"level":3,"fontSize":"2xl"} --><h3 class="wp-block-heading has-2-xl-font-size">Quality with velocity</h3><!-- /wp:heading --><!-- wp:paragraph {"fontSize":"sm","textColor":"text-secondary"} --><p class="has-text-secondary-color has-text-color has-sm-font-size">Delivery speed matters, but only when paired with durable code and predictable operations.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:column --></div>
-<!-- /wp:columns -->
+			<!-- wp:heading {"className":"qs-h2","style":{"typography":{"textAlign":"center"}}} -->
+			<h2 class="wp-block-heading has-text-align-center qs-h2">A practical approach to enterprise delivery.</h2>
+			<!-- /wp:heading -->
 
-<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|24"}}}} -->
-<div class="wp-block-columns"><!-- wp:column --><div class="wp-block-column"><!-- wp:group {"style":{"border":{"width":"1px","radius":"var:preset|border-radius|lg","color":"var:preset|color|border-light"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}}} --><div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)"><!-- wp:heading {"level":3,"fontSize":"2xl"} --><h3 class="wp-block-heading has-2-xl-font-size">Collaborative ownership</h3><!-- /wp:heading --><!-- wp:paragraph {"fontSize":"sm","textColor":"text-secondary"} --><p class="has-text-secondary-color has-text-color has-sm-font-size">We work as an embedded extension of your team with shared accountability for outcomes.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:column -->
-<!-- wp:column --><div class="wp-block-column"><!-- wp:group {"style":{"border":{"width":"1px","radius":"var:preset|border-radius|lg","color":"var:preset|color|border-light"},"spacing":{"padding":{"top":"var:preset|spacing|24","right":"var:preset|spacing|24","bottom":"var:preset|spacing|24","left":"var:preset|spacing|24"}}}} --><div class="wp-block-group has-border-color" style="border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding-top:var(--wp--preset--spacing--24);padding-right:var(--wp--preset--spacing--24);padding-bottom:var(--wp--preset--spacing--24);padding-left:var(--wp--preset--spacing--24)"><!-- wp:heading {"level":3,"fontSize":"2xl"} --><h3 class="wp-block-heading has-2-xl-font-size">Continuous optimization</h3><!-- /wp:heading --><!-- wp:paragraph {"fontSize":"sm","textColor":"text-secondary"} --><p class="has-text-secondary-color has-text-color has-sm-font-size">From launch onward, we use metrics and feedback loops to improve performance and UX.</p><!-- /wp:paragraph --></div><!-- /wp:group --></div><!-- /wp:column --></div>
-<!-- /wp:columns --></div>
-<!-- /wp:group --></div>
+			<!-- wp:paragraph {"className":"qs-body mt-4","style":{"typography":{"textAlign":"center"}},"textColor":"text-secondary"} -->
+			<p class="has-text-align-center qs-body mt-4 has-text-secondary-color has-text-color">We combine systems
+				thinking with implementation discipline so teams can ship fast without sacrificing governance or
+				maintainability.</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:group {"className":"mt-12","layout":{"type":"default"}} -->
+		<div class="wp-block-group mt-12">
+			<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|24"}}}} -->
+			<div class="wp-block-columns"><!-- wp:column -->
+				<div class="wp-block-column">
+					<!-- wp:group {"className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}}} -->
+					<div class="wp-block-group qs-card"><!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
+						<h3 class="wp-block-heading qs-h3 text-xl">Clarity by default</h3>
+						<!-- /wp:heading -->
+
+						<!-- wp:paragraph {"className":"qs-small mt-3"} -->
+						<p class="qs-small mt-3">We make architecture, tradeoffs, and roadmap decisions explicit so
+							teams align quickly.</p>
+						<!-- /wp:paragraph -->
+					</div>
+					<!-- /wp:group -->
+				</div>
+				<!-- /wp:column -->
+
+				<!-- wp:column -->
+				<div class="wp-block-column">
+					<!-- wp:group {"className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}}} -->
+					<div class="wp-block-group qs-card"><!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
+						<h3 class="wp-block-heading qs-h3 text-xl">Quality with velocity</h3>
+						<!-- /wp:heading -->
+
+						<!-- wp:paragraph {"className":"qs-small mt-3"} -->
+						<p class="qs-small mt-3">Delivery speed matters, but only when paired with durable code and
+							predictable operations.</p>
+						<!-- /wp:paragraph -->
+					</div>
+					<!-- /wp:group -->
+				</div>
+				<!-- /wp:column -->
+			</div>
+			<!-- /wp:columns -->
+
+			<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|24"}}}} -->
+			<div class="wp-block-columns"><!-- wp:column -->
+				<div class="wp-block-column">
+					<!-- wp:group {"className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}}} -->
+					<div class="wp-block-group qs-card"><!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
+						<h3 class="wp-block-heading qs-h3 text-xl">Collaborative ownership</h3>
+						<!-- /wp:heading -->
+
+						<!-- wp:paragraph {"className":"qs-small mt-3"} -->
+						<p class="qs-small mt-3">We work as an embedded extension of your team with shared
+							accountability for outcomes.</p>
+						<!-- /wp:paragraph -->
+					</div>
+					<!-- /wp:group -->
+				</div>
+				<!-- /wp:column -->
+
+				<!-- wp:column -->
+				<div class="wp-block-column">
+					<!-- wp:group {"className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}}} -->
+					<div class="wp-block-group qs-card"><!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
+						<h3 class="wp-block-heading qs-h3 text-xl">Continuous optimization</h3>
+						<!-- /wp:heading -->
+
+						<!-- wp:paragraph {"className":"qs-small mt-3"} -->
+						<p class="qs-small mt-3">From launch onward, we use metrics and feedback loops to improve
+							performance and UX.</p>
+						<!-- /wp:paragraph -->
+					</div>
+					<!-- /wp:group -->
+				</div>
+				<!-- /wp:column -->
+			</div>
+			<!-- /wp:columns -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
 <!-- /wp:group -->
