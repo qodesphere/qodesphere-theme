@@ -219,6 +219,23 @@ body.admin-bar #site-header {
 	@apply mt-2 text-sm text-text-muted;
 }
 
+.wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea) {
+	@apply w-full rounded-md border border-border-light bg-background px-3 py-2 text-sm text-text-primary;
+}
+
+.wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea)::placeholder {
+	@apply text-text-muted;
+}
+
+.wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea):focus {
+	@apply border-primary outline-none ring-2 ring-primary-light;
+}
+
+.wp-block-group .wp-block-post-comments-form textarea {
+	@apply min-h-32;
+	resize: vertical;
+}
+
 .wp-block-group .wp-block-post-comments-form .wp-element-button {
 	@apply qs-btn qs-btn-primary;
 }
@@ -228,7 +245,7 @@ body.admin-bar #site-header {
 }
 
 .wp-block-post-featured-image img {
-	@apply mb-8 rounded-xl border border-border-light bg-background-soft;
+	@apply rounded-xl;
 }
 
 .wp-block-query-pagination .page-numbers {
