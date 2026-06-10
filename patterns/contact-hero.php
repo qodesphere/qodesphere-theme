@@ -7,24 +7,26 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"color":{"background":"var:preset|color|background-soft"},"spacing":{"padding":{"top":"var:preset|spacing|56","bottom":"var:preset|spacing|40"}},"border":{"bottom":{"color":"var:preset|color|border-light","width":"1px"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background" style="border-bottom-color:var(--wp--preset--color--border-light);border-bottom-width:1px;background-color:var(--wp--preset--color--background-soft);padding-top:var(--wp--preset--spacing--56);padding-bottom:var(--wp--preset--spacing--40)"><!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignwide"><!-- wp:paragraph {"fontSize":"sm","textColor":"text-muted"} -->
-<p class="has-text-muted-color has-text-color has-sm-font-size"><a href="#">Home</a> / Contact Us</p>
-<!-- /wp:paragraph -->
+<!-- wp:group {"metadata":{"patternName":"qodesphere/contact-hero","name":"Contact Hero","categories":["qodesphere-help"]},"align":"full","className":"border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36">
+	<!-- wp:group {"align":"wide","className":"qs-container","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide qs-container">
+		<!-- wp:group {"className":"mt-4 max-w-4xl","layout":{"type":"default"}} -->
+		<div class="wp-block-group mt-4 max-w-4xl"><!-- wp:paragraph {"className":"qs-kicker"} -->
+			<p class="qs-kicker">Contact</p>
+			<!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|16"},"blockGap":"var:preset|spacing|16"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--16)"><!-- wp:paragraph {"fontSize":"sm","textColor":"text-muted"} -->
-<p class="has-text-muted-color has-text-color has-sm-font-size">Contact</p>
-<!-- /wp:paragraph -->
+			<!-- wp:heading {"level":1,"className":"qs-h1"} -->
+			<h1 class="wp-block-heading qs-h1">Talk to QodeSphere about your WordPress platform goals.</h1>
+			<!-- /wp:heading -->
 
-<!-- wp:heading {"level":1,"fontSize":"6xl"} -->
-<h1 class="has-6-xl-font-size">Talk to QodeSphere about your WordPress platform goals.</h1>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"fontSize":"lg","textColor":"text-secondary"} -->
-<p class="has-text-secondary-color has-text-color has-lg-font-size">Share your context, timelines, and priorities. We will respond with a practical next step tailored to your team and stack.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
+			<!-- wp:paragraph {"className":"qs-body mt-5"} -->
+			<p class="qs-body mt-5">Share your context, timelines, and priorities. We will respond with a practical next
+				step tailored to your team and stack edit.</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
 <!-- /wp:group -->
