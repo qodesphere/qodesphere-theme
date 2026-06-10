@@ -13,12 +13,10 @@
  */
 
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"qs-section border-b border-border-light bg-background-soft py-32 md:py-40 lg:py-48","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
-<section
-	class="wp-block-group alignfull qs-section border-b border-border-light bg-background-soft py-32 md:py-40 lg:py-48"
-	style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)">
+<!-- wp:group {"metadata":{"patternName":"qodesphere/products-hero","name":"Products Hero","description":"Hero section for products page with title and description.","categories":["qodesphere-products"]},"className":"alignfull border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36","style":{"spacing":{"blockGap":"var:preset|spacing|0"}}} -->
+<div class="wp-block-group alignfull border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36">
 	<!-- wp:group {"className":"qs-container","layout":{"type":"default"}} -->
-	<div class="wp-block-group qs-container"><!-- wp:group {"className":"max-w-3xl","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group qs-container"><!-- wp:group {"className":"max-w-3xl","layout":{"type":"default"}} -->
 		<div class="wp-block-group max-w-3xl"><!-- wp:paragraph {"className":"qs-kicker"} -->
 			<p class="qs-kicker">Products</p>
 			<!-- /wp:paragraph -->
@@ -35,5 +33,5 @@
 		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
-</section>
+</div>
 <!-- /wp:group -->
