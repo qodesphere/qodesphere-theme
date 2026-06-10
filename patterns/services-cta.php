@@ -7,14 +7,50 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"color":{"background":"var:preset|color|navy"},"spacing":{"padding":{"top":"var:preset|spacing|48","bottom":"var:preset|spacing|48"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background" style="background-color:var(--wp--preset--color--navy);padding-top:var(--wp--preset--spacing--48);padding-bottom:var(--wp--preset--spacing--48)"><!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignwide"><!-- wp:heading {"textAlign":"center","textColor":"text-inverse"} -->
-<h2 class="wp-block-heading has-text-align-center has-text-inverse-color has-text-color">Need a partner for your next WordPress initiative?</h2>
-<!-- /wp:heading -->
+<!-- wp:group {"metadata":{"patternName":"qodesphere/services-cta","name":"Services CTA","categories":["qodesphere-services"]},"align":"full","className":"qs-section bg-background","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull qs-section bg-background"
+	style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)">
+	<!-- wp:group {"align":"wide","className":"qs-container","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide qs-container">
+		<!-- wp:group {"className":"rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+		<div
+			class="wp-block-group rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+			<!-- wp:group {"className":"max-w-3xl","layout":{"type":"default"}} -->
+			<div class="wp-block-group max-w-3xl">
+				<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75"} -->
+				<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Start Here</p>
+				<!-- /wp:paragraph -->
 
-<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-<div class="wp-block-buttons"><!-- wp:button --><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Contact Us</a></div><!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
-<!-- /wp:group --></div>
+				<!-- wp:heading {"className":"qs-h2 mt-3 text-text-inverse"} -->
+				<h2 class="wp-block-heading qs-h2 mt-3 text-text-inverse">Need a technical plan for your next WordPress
+					milestone?</h2>
+				<!-- /wp:heading -->
+
+				<!-- wp:paragraph {"className":"mt-4 text-base leading-relaxed text-text-inverse/80"} -->
+				<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Book a discovery call and get a practical
+					execution path aligned with your goals.</p>
+				<!-- /wp:paragraph -->
+
+				<!-- wp:buttons {"className":"mt-7","style":{"spacing":{"margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}}} -->
+				<div class="wp-block-buttons mt-7"
+					style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)">
+					<!-- wp:button -->
+					<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Contact
+							Us</a></div>
+					<!-- /wp:button -->
+
+					<!-- wp:button {"backgroundColor":"text-inverse","textColor":"navy","className":"is-style-fill","style":{"elements":{"link":{"color":{"text":"var:preset|color|navy"}}}}} -->
+					<div class="wp-block-button is-style-fill"><a
+							class="wp-block-button__link has-navy-color has-text-inverse-background-color has-text-color has-background has-link-color wp-element-button"
+							href="#">View Case Studies</a></div>
+					<!-- /wp:button -->
+				</div>
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:group -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
 <!-- /wp:group -->

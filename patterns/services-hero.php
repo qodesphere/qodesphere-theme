@@ -7,22 +7,27 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|64","bottom":"var:preset|spacing|48"}},"color":{"background":"var:preset|color|background-soft"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background" style="background-color:var(--wp--preset--color--background-soft);padding-top:var(--wp--preset--spacing--64);padding-bottom:var(--wp--preset--spacing--48)"><!-- wp:group {"align":"wide","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignwide"><!-- wp:paragraph {"textColor":"text-muted","fontSize":"sm"} -->
-<p class="has-text-muted-color has-text-color has-sm-font-size">Services</p>
-<!-- /wp:paragraph -->
+<!-- wp:group {"metadata":{"patternName":"qodesphere/services-hero","name":"Services Hero","categories":["qodesphere-services"]},"align":"full","className":"border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull border-b border-border-light bg-background-soft pb-14 pt-32 md:pb-16 md:pt-36">
+	<!-- wp:group {"align":"wide","className":"qs-container","layout":{"type":"default"}} -->
+	<div class="wp-block-group alignwide qs-container">
+		<!-- wp:group {"className":"mt-4 max-w-4xl","layout":{"type":"default"}} -->
+		<div class="wp-block-group mt-4 max-w-4xl"><!-- wp:paragraph {"className":"qs-kicker"} -->
+			<p class="qs-kicker">Services</p>
+			<!-- /wp:paragraph -->
 
-<!-- wp:heading {"level":1,"fontSize":"6xl"} -->
-<h1 class="has-6-xl-font-size">Engineering services built for enterprise WordPress outcomes.</h1>
-<!-- /wp:heading -->
+			<!-- wp:heading {"level":1,"className":"qs-h1"} -->
+			<h1 class="wp-block-heading qs-h1">WordPress engineering services focused on measurable business outcomes.
+			</h1>
+			<!-- /wp:heading -->
 
-<!-- wp:paragraph {"fontSize":"lg","textColor":"text-secondary"} -->
-<p class="has-text-secondary-color has-text-color has-lg-font-size">We partner with product, marketing, and engineering teams to deliver resilient WordPress platforms with measurable performance and governance improvements.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button --><div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Contact Us</a></div><!-- /wp:button --><!-- wp:button {"className":"is-style-outline"} --><div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="#">View Services</a></div><!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
-<!-- /wp:group --></div>
+			<!-- wp:paragraph {"className":"qs-body mt-5"} -->
+			<p class="qs-body mt-5">From discovery to long-term optimization, QodeSphere helps teams ship faster with
+				stronger quality controls and enterprise-ready governance.</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
 <!-- /wp:group -->
