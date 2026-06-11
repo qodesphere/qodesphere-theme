@@ -8,37 +8,49 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|64","bottom":"var:preset|spacing|64"}},"color":{"background":"var:preset|color|navy"},"border":{"color":"var:preset|color|border-light","width":"1px","radius":"var:preset|border-radius|2xl"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background has-border-color has-navy-background-color"
-	style="background-color:var(--wp--preset--color--navy);border-color:var(--wp--preset--color--border-light);border-width:1px;border-radius:var(--wp--preset--border-radius--2xl);padding-top:var(--wp--preset--spacing--64);padding-bottom:var(--wp--preset--spacing--64)">
-	<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|24"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
-	<div class="wp-block-group alignwide" style="max-width:800px">
-		<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75"} -->
-		<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Ready to Get Started?</p>
-		<!-- /wp:paragraph -->
+<!-- wp:group {"metadata":{"categories":["qodesphere-products"],"patternName":"qodesphere/product-cta","name":"Product CTA"},"align":"full","className":"qs-section bg-background","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull qs-section bg-background"
+	style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0)">
+	<!-- wp:group {"className":"qs-container","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+	<div class="wp-block-group qs-container">
+		<!-- wp:group {"align":"wide","className":"rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12","layout":{"type":"default"}} -->
+		<div
+			class="wp-block-group alignwide rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+			<!-- wp:group {"className":"max-w-3xl","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group max-w-3xl">
+				<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75"} -->
+				<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Ready to Monetize?</p>
+				<!-- /wp:paragraph -->
 
-		<!-- wp:heading {"level":2,"textColor":"text-inverse","className":"mt-3 md:text-5xl","style":{"typography":{"fontFamily":"Lora, Georgia, serif"}}} -->
-		<h2 class="wp-block-heading mt-3 md:text-5xl has-text--inverse-color has-text-color"
-			style="font-family:Lora, Georgia, serif;">Powerful forms deserve powerful builders.</h2>
-		<!-- /wp:heading -->
+				<!-- wp:heading {"className":"qs-h2 mt-3 text-text-inverse md:text-5xl","textColor":"text-inverse"} -->
+				<h2
+					class="wp-block-heading qs-h2 mt-3 text-text-inverse md:text-5xl has-text-inverse-color has-text-color">
+					Start earning from your
+					content today.</h2>
+				<!-- /wp:heading -->
 
-		<!-- wp:paragraph {"textColor":"text-inverse","className":"text-base leading-relaxed text-text-inverse/80"} -->
-		<p class="has-text-inverse-color has-text-color text-base leading-relaxed text-text-inverse/80">Get 14 days
-			free. No credit card. Full feature access.</p>
-		<!-- /wp:paragraph -->
+				<!-- wp:paragraph {"className":"mt-4 text-base leading-relaxed text-text-inverse/80"} -->
+				<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Free to install.
+					Stripe integration included. No credit card required to get started.</p>
+				<!-- /wp:paragraph -->
 
-		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"flex-start"},"className":"mt-7 flex-wrap gap-3"} -->
-		<div class="wp-block-buttons mt-7 flex-wrap gap-3"><!-- wp:button -->
-			<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Start Free
-					Trial</a></div>
-			<!-- /wp:button -->
+				<!-- wp:buttons {"className":"mt-7 flex-wrap gap-3","layout":{"type":"flex","justifyContent":"flex-start"}} -->
+				<div class="wp-block-buttons mt-7 flex-wrap gap-3"><!-- wp:button -->
+					<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Start Free
+							Trial</a></div>
+					<!-- /wp:button -->
 
-			<!-- wp:button {"className":"is-style-outline"} -->
-			<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"
-					href="#">Schedule Demo</a></div>
-			<!-- /wp:button -->
+					<!-- wp:button {"backgroundColor":"text-inverse","textColor":"navy","style":{"elements":{"link":{"color":{"text":"var:preset|color|navy"}}}}} -->
+					<div class="wp-block-button"><a
+							class="wp-block-button__link has-navy-color has-text-inverse-background-color has-text-color has-background has-link-color wp-element-button"
+							href="#">View Documentation</a></div>
+					<!-- /wp:button -->
+				</div>
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:group -->
 		</div>
-		<!-- /wp:buttons -->
+		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
 </div>

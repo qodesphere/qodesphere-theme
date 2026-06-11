@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Product Hero with Kicker
+ * Title: Product Hero
  * Slug: qodesphere/product-hero
  * Description: Full-width hero section with kicker, headline, description, overview content, and CTA buttons.
  * Categories: qodesphere-products
@@ -8,53 +8,44 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|80","bottom":"var:preset|spacing|80"}},"color":{"background":"var:preset|color|background-soft"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-background"
-	style="background-color:var(--wp--preset--color--background-soft);padding-top:var(--wp--preset--spacing--80);padding-bottom:var(--wp--preset--spacing--80)">
-	<!-- KICKER -->
-	<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|16","margin":{"bottom":"var:preset|spacing|32"}}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
-	<div class="wp-block-group alignwide">
-		<!-- wp:paragraph {"fontSize":"xs","className":"text-xs font-semibold uppercase tracking-[0.08em] text-primary"} -->
-		<p class="text-xs font-semibold uppercase tracking-[0.08em] text-primary has-xs-font-size">CONTENT MONETIZATION
-		</p>
-		<!-- /wp:paragraph -->
-	</div>
-	<!-- /wp:group -->
+<!-- wp:group {"metadata":{"patternName":"qodesphere/product-hero","name":"Product Hero with Kicker","description":"Full-width hero section with kicker, headline, description, overview content, and CTA buttons.","categories":["qodesphere-products"]},"align":"full","className":"border-b border-border-light bg-gradient-to-b from-background-soft via-background to-background pb-14 pt-32 md:pb-16 md:pt-36","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+<div
+	class="wp-block-group alignfull border-b border-border-light bg-gradient-to-b from-background-soft via-background to-background pb-14 pt-32 md:pb-16 md:pt-36">
+	<!-- wp:group {"className":"qs-container","layout":{"type":"default"}} -->
+	<div class="wp-block-group qs-container">
+		<!-- wp:group {"className":"max-w-4xl mx-auto text-center","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+		<div class="wp-block-group max-w-4xl mx-auto text-center"><!-- wp:paragraph {"className":"qs-kicker"} -->
+			<p class="qs-kicker">Content Monetization</p>
+			<!-- /wp:paragraph -->
 
-	<!-- MAIN CONTENT - CENTERED -->
-	<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|24"}},"layout":{"type":"flex","orientation":"vertical","justifyContent":"center"}} -->
-	<div class="wp-block-group alignwide">
-		<!-- wp:heading {"textAlign":"center","level":1,"fontSize":"5xl"} -->
-		<h1 class="wp-block-heading has-text-align-center has-5xl-font-size">Turn your content into revenue, directly
-			from WordPress.</h1>
-		<!-- /wp:heading -->
+			<!-- wp:heading {"level":1,"className":"qs-h1"} -->
+			<h1 class="wp-block-heading qs-h1">Turn your content into revenue, directly from WordPress.</h1>
+			<!-- /wp:heading -->
 
-		<!-- wp:paragraph {"align":"center","fontSize":"lg","textColor":"text-secondary"} -->
-		<p class="has-text-align-center has-text-secondary-color has-text-color has-lg-font-size">Flexible paywalls,
-			memberships, and subscriptions powered by Stripe. Lock posts, categories, or blocks with zero complexity.
-			Start monetizing in minutes.</p>
-		<!-- /wp:paragraph -->
+			<!-- wp:paragraph {"className":"qs-body mt-6 text-xl max-w-3xl mx-auto"} -->
+			<p class="qs-body mt-6 text-xl max-w-3xl mx-auto">Flexible paywalls, memberships, and subscriptions powered
+				by Stripe. Lock posts, categories, or blocks with zero complexity. Start monetizing in minutes.</p>
+			<!-- /wp:paragraph -->
 
-		<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
-		<div class="wp-block-buttons">
-			<!-- wp:button -->
-			<div class="wp-block-button">
-				<a class="wp-block-button__link wp-element-button" href="#">Start Free Trial</a>
+			<!-- wp:buttons {"className":"flex flex-col sm:flex-row gap-4 justify-center mt-10","layout":{"type":"flex","justifyContent":"center"}} -->
+			<div class="wp-block-buttons flex flex-col sm:flex-row gap-4 justify-center mt-10"><!-- wp:button -->
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="#">Start Free
+						Trial</a></div>
+				<!-- /wp:button -->
+
+				<!-- wp:button {"className":"is-style-outline"} -->
+				<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button"
+						href="#">Watch Demo (3 min)</a></div>
+				<!-- /wp:button -->
 			</div>
-			<!-- /wp:button -->
+			<!-- /wp:buttons -->
 
-			<!-- wp:button {"className":"is-style-outline"} -->
-			<div class="wp-block-button is-style-outline">
-				<a class="wp-block-button__link wp-element-button" href="#">Watch Demo (3 min)</a>
-			</div>
-			<!-- /wp:button -->
+			<!-- wp:paragraph {"className":"text-sm text-text-secondary mt-6"} -->
+			<p class="text-sm text-text-secondary mt-6">Free to install. Stripe payment fees apply. No platform fees.
+			</p>
+			<!-- /wp:paragraph -->
 		</div>
-		<!-- /wp:buttons -->
-
-		<!-- wp:paragraph {"align":"center","fontSize":"sm","textColor":"text-secondary"} -->
-		<p class="has-text-align-center has-text-secondary-color has-text-color has-sm-font-size">Free to install.
-			Stripe payment fees apply. No platform fees.</p>
-		<!-- /wp:paragraph -->
+		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
 </div>
