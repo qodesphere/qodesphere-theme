@@ -1,47 +1,75 @@
-<!-- wp:html -->
-<footer class="bg-navy text-text-inverse">
-	<div class="qs-container py-14">
-		<div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-			<div>
-				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">About</h3>
+<!-- wp:group {"tagName":"footer","className":"bg-navy text-text-inverse","layout":{"type":"default"}} -->
+<footer class="wp-block-group bg-navy text-text-inverse">
+	<!-- wp:group {"className":"qs-container py-14","layout":{"type":"default"}} -->
+	<div class="wp-block-group qs-container py-14">
+		<!-- wp:group {"className":"gap-10","layout":{"type":"grid","columnCount":4}} -->
+		<div class="wp-block-group gap-10">
+			<!-- wp:group {"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"level":3,"className":"text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse"} -->
+				<h3 class="wp-block-heading text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">About</h3>
+				<!-- /wp:heading -->
+
+				<!-- wp:paragraph {"className":"mt-4 text-sm leading-relaxed text-text-inverse/75"} -->
 				<p class="mt-4 text-sm leading-relaxed text-text-inverse/75">QodeSphere builds enterprise-ready WordPress products, themes, and services with a focus on long-term maintainability.</p>
+				<!-- /wp:paragraph -->
 			</div>
-			<div>
-				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Products</h3>
-				<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">PostGate</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Floating Forms</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">ContentPilot</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Automerce</a></li>
-				</ul>
+			<!-- /wp:group -->
+
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"level":3,"className":"text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse"} -->
+				<h3 class="wp-block-heading text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Products</h3>
+				<!-- /wp:heading -->
+
+				<!-- wp:navigation {"ref":5,"overlayMenu":"never","className":"mt-4 gap-2 text-sm text-text-inverse/75","layout":{"type":"flex","orientation":"vertical"}} /-->
 			</div>
-			<div>
-				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Get Help</h3>
-				<ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Docs</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">FAQs</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Support Center</a></li>
-					<li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Contact</a></li>
-				</ul>
+			<!-- /wp:group -->
+
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"level":3,"className":"text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse"} -->
+				<h3 class="wp-block-heading text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Get Help</h3>
+				<!-- /wp:heading -->
+
+				<!-- wp:navigation {"ref":674,"overlayMenu":"never","className":"mt-4 gap-2 text-sm text-text-inverse/75","layout":{"type":"flex","orientation":"vertical"}} /-->
 			</div>
-			<div>
-				<h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Stay Connected</h3>
+			<!-- /wp:group -->
+
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"constrained"}} -->
+			<div class="wp-block-group">
+				<!-- wp:heading {"level":3,"className":"text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse"} -->
+				<h3 class="wp-block-heading text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Stay Connected</h3>
+				<!-- /wp:heading -->
+
+				<!-- wp:paragraph {"className":"mt-4 text-sm text-text-inverse/75"} -->
 				<p class="mt-4 text-sm text-text-inverse/75">Get product updates and implementation insights in your inbox.</p>
-				<div class="mt-4 flex gap-2">
-					<input type="email" class="qs-input border-border-strong bg-background text-text-primary placeholder:text-text-muted" placeholder="you@company.com" aria-label="Email address">
-					<button type="button" class="qs-btn qs-btn-primary px-4">Join</button>
+				<!-- /wp:paragraph -->
+
+				<!-- wp:group {"className":"mt-4 gap-2","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<div class="wp-block-group mt-4 gap-2">
+					<!-- wp:qs-addons/newsletter-signup /-->
 				</div>
+				<!-- /wp:group -->
 			</div>
+			<!-- /wp:group -->
 		</div>
-		<div class="mt-10 border-t border-text-inverse/15 pt-6">
-			<div class="flex flex-wrap items-center justify-between gap-3">
+		<!-- /wp:group -->
+
+		<!-- wp:group {"className":"mt-10 border-t border-text-inverse/15 pt-6","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+		<div class="wp-block-group mt-10 border-t border-text-inverse/15 pt-6">
+			<!-- wp:group {"className":"flex flex-wrap items-center justify-between gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0","margin":{"top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"},"padding":{"right":"var:preset|spacing|0","left":"var:preset|spacing|0","top":"var:preset|spacing|0","bottom":"var:preset|spacing|0"}}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group flex flex-wrap items-center justify-between gap-3" style="margin-top:var(--wp--preset--spacing--0);margin-bottom:var(--wp--preset--spacing--0);padding-top:var(--wp--preset--spacing--0);padding-right:var(--wp--preset--spacing--0);padding-bottom:var(--wp--preset--spacing--0);padding-left:var(--wp--preset--spacing--0)">
+				<!-- wp:paragraph {"className":"text-sm text-text-inverse/60","style":{"layout":{"selfStretch":"fit","flexSize":null}}} -->
 				<p class="text-sm text-text-inverse/60">© 2026 QodeSphere. All rights reserved.</p>
-				<div class="flex gap-4">
-					<a href="#" class="text-text-inverse/60 hover:text-text-inverse text-sm">Privacy</a>
-					<a href="#" class="text-text-inverse/60 hover:text-text-inverse text-sm">Terms</a>
-				</div>
+				<!-- /wp:paragraph -->
+
+				<!-- wp:navigation {"ref":692,"overlayMenu":"never","className":"gap-4","layout":{"type":"flex","justifyContent":"space-between"}} /-->
 			</div>
+			<!-- /wp:group -->
 		</div>
+		<!-- /wp:group -->
 	</div>
+	<!-- /wp:group -->
 </footer>
-<!-- /wp:html -->
+<!-- /wp:group -->
