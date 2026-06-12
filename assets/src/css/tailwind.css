@@ -91,6 +91,23 @@
 		@apply flex items-center gap-7 text-sm font-medium text-text-secondary;
 	}
 
+	.qs-nav .wp-block-navigation-item__content {
+		@apply rounded-md px-1 py-1 text-text-secondary transition-colors duration-150 hover:text-text-primary;
+	}
+
+	.qs-nav .wp-block-navigation-item__content:focus-visible,
+	.qs-nav > .wp-block-navigation__responsive-container-open:focus-visible,
+	.qs-nav .wp-block-navigation__responsive-container-close:focus-visible {
+		@apply rounded-md outline-none ring-2 ring-primary-light;
+	}
+
+	.qs-nav .current-menu-item > .wp-block-navigation-item__content,
+	.qs-nav .current-menu-ancestor > .wp-block-navigation-item__content,
+	.qs-nav .current-menu-parent > .wp-block-navigation-item__content,
+	.qs-nav .wp-block-navigation-item__content[aria-current="page"] {
+		@apply text-primary;
+	}
+
 	.qs-nav > .wp-block-navigation__responsive-container-open:not(.always-shown) {
 		@apply !inline-flex lg:!hidden;
 	}
@@ -101,6 +118,31 @@
 
 	.qs-nav > .wp-block-navigation__responsive-container.is-menu-open {
 		@apply !block;
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container {
+		@apply border-0 bg-background;
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container.is-menu-open {
+		animation: qs-nav-overlay-in 140ms cubic-bezier(0.2, 0.8, 0.2, 1);
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container .wp-block-navigation__container {
+		@apply gap-4;
+	}
+
+	@media (min-width: 1024px) {
+		.qs-nav .wp-block-navigation-submenu > .wp-block-navigation__submenu-container {
+			@apply !block invisible -translate-y-1 opacity-0 transition-all duration-150;
+			pointer-events: none;
+		}
+
+		.qs-nav .wp-block-navigation-submenu:hover > .wp-block-navigation__submenu-container,
+		.qs-nav .wp-block-navigation-submenu:focus-within > .wp-block-navigation__submenu-container {
+			@apply visible translate-y-0 opacity-100;
+			pointer-events: auto;
+		}
 	}
 
 	.qs-dropdown {
@@ -167,6 +209,17 @@
 @layer utilities {
 	.qs-stack > * + * {
 		margin-top: var(--qs-stack-space, 1rem);
+	}
+}
+
+@keyframes qs-nav-overlay-in {
+	from {
+		opacity: 0;
+		transform: translateY(-6px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
 	}
 }
 

@@ -52,6 +52,19 @@
 		siteHeader.classList.add('bg-transparent', 'border-transparent');
 	}
 
+	function lockBodyScroll() {
+		const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
+		document.body.classList.add('overflow-hidden');
+		if (scrollbarWidth > 0) {
+			document.body.style.paddingRight = `${scrollbarWidth}px`;
+		}
+	}
+
+	function unlockBodyScroll() {
+		document.body.classList.remove('overflow-hidden');
+		document.body.style.paddingRight = '';
+	}
+
 	function toggleMobileMenu(open) {
 		if (!mobileOverlay || !mobileToggle) {
 			return;
@@ -62,12 +75,12 @@
 			mobileOverlay.classList.remove('hidden');
 			mobileOverlay.setAttribute('aria-hidden', 'false');
 			mobileToggle.setAttribute('aria-expanded', 'true');
-			document.body.classList.add('overflow-hidden');
+			lockBodyScroll();
 		} else {
 			mobileOverlay.classList.add('hidden');
 			mobileOverlay.setAttribute('aria-hidden', 'true');
 			mobileToggle.setAttribute('aria-expanded', 'false');
-			document.body.classList.remove('overflow-hidden');
+			unlockBodyScroll();
 			closeAllDropdowns();
 		}
 	}
