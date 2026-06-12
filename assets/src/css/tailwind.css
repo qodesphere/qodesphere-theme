@@ -274,6 +274,34 @@ body.admin-bar #site-header {
 	margin-top: 1.25rem;
 }
 
+.qs-contact-form-block .qs-h2 {
+	margin: 0;
+}
+
+.qs-form-status {
+	@apply mt-3 mb-0 flex items-start gap-2 rounded-md border px-3 py-2 text-sm font-medium;
+}
+
+.qs-form-status__icon {
+	@apply mt-0.5 inline-flex h-4 w-4 shrink-0;
+}
+
+.qs-form-status__icon svg {
+	@apply h-4 w-4;
+}
+
+.qs-form-status__text {
+	@apply leading-relaxed;
+}
+
+.qs-form-status--success {
+	@apply border-success bg-success-light text-success;
+}
+
+.qs-form-status--error {
+	@apply border-error bg-error-light text-error;
+}
+
 /* Editor canvas: keep heading hierarchy readable while writing post content. */
 .editor-styles-wrapper :where(.block-editor-block-list__layout.is-root-container, .wp-block-post-content) :where(h2, h2.wp-block-heading) {
 	@apply font-serif font-semibold leading-tight text-navy;
