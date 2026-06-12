@@ -88,7 +88,19 @@
 	}
 
 	.qs-nav {
-		@apply hidden items-center gap-7 text-sm font-medium text-text-secondary lg:flex;
+		@apply flex items-center gap-7 text-sm font-medium text-text-secondary;
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container-open:not(.always-shown) {
+		@apply !inline-flex lg:!hidden;
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container:not(.is-menu-open) {
+		@apply !hidden lg:!block;
+	}
+
+	.qs-nav > .wp-block-navigation__responsive-container.is-menu-open {
+		@apply !block;
 	}
 
 	.qs-dropdown {
