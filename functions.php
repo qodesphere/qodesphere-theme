@@ -44,23 +44,20 @@ add_action( 'after_setup_theme', 'qodesphere_setup' );
  * Enqueues shared styles for frontend and editor.
  */
 function qodesphere_enqueue_styles() {
-	$fonts_url = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap';
 	$compiled_style = 'assets/dist/css/theme.css';
-
-	wp_enqueue_style( 'qodesphere-fonts', esc_url_raw( $fonts_url ), array(), null );
 
 	if ( file_exists( get_theme_file_path( $compiled_style ) ) ) {
 		wp_enqueue_style(
 			'qodesphere-theme',
 			get_theme_file_uri( $compiled_style ),
-			array( 'qodesphere-fonts' ),
+			array(),
 			qodesphere_asset_version( $compiled_style )
 		);
 	} else {
 		wp_enqueue_style(
 			'qodesphere-theme',
 			get_stylesheet_uri(),
-			array( 'qodesphere-fonts' ),
+			array(),
 			qodesphere_asset_version( 'style.css' )
 		);
 	}
@@ -98,24 +95,6 @@ function qodesphere_enqueue_editor_styles() {
 	qodesphere_enqueue_styles();
 }
 add_action( 'enqueue_block_assets', 'qodesphere_enqueue_editor_styles' );
-
-/**
- * Adds resource hints for Google Fonts.
- *
- * @param array  $urls          URLs to print.
- * @param string $relation_type Resource relation type.
- */
-function qodesphere_resource_hints( $urls, $relation_type ) {
-	if ( 'preconnect' === $relation_type && wp_style_is( 'qodesphere-fonts', 'queue' ) ) {
-		$urls[] = array(
-			'href' => 'https://fonts.gstatic.com',
-			'crossorigin' => 'anonymous',
-		);
-	}
-
-	return $urls;
-}
-add_filter( 'wp_resource_hints', 'qodesphere_resource_hints', 10, 2 );
 
 /**
  * Returns the Lucide SVG sprite markup.

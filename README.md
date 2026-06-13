@@ -49,6 +49,20 @@ npm run dev
 npm run build
 ```
 
+## Distribution ZIP
+
+Generate a production-ready theme zip with build assets and filtered files:
+
+```bash
+npm run dist
+```
+
+What it does:
+
+- Runs the production asset build.
+- Packages the theme into `release/<theme-slug>-<version>.zip`.
+- Excludes files listed in `.distignore` (for example: `node_modules`, `assets/src`, docs, prototypes, tooling files).
+
 ## Conventions
 
 - Class naming:

@@ -17,9 +17,8 @@
 			class="wp-block-group rounded-2xl border border-border-light has-navy-background-color px-8 py-12 text-text-inverse md:px-12">
 			<!-- wp:group {"className":"max-w-3xl","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 			<div class="wp-block-group max-w-3xl">
-				<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75","style":{"color":{"text":"#ffffffbf"},"elements":{"link":{"color":{"text":"#ffffffbf"}}}}} -->
-				<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75 has-text-color has-link-color"
-					style="color:#ffffffbf">Work With Us</p>
+				<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75"} -->
+				<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Work With Us</p>
 				<!-- /wp:paragraph -->
 
 				<!-- wp:heading {"className":"qs-h2 mt-3 text-text-inverse md:text-5xl","style":{"elements":{"link":{"color":{"text":"var:preset|color|text-inverse"}}}},"textColor":"text-inverse"} -->
@@ -29,9 +28,9 @@
 					next initiative?</h2>
 				<!-- /wp:heading -->
 
-				<!-- wp:paragraph {"className":"mt-4 text-base leading-relaxed text-text-inverse/80","style":{"color":{"text":"#ffffffcc"},"elements":{"link":{"color":{"text":"#ffffffcc"}}}}} -->
-				<p class="mt-4 text-base leading-relaxed text-text-inverse/80 has-text-color has-link-color"
-					style="color:#ffffffcc">Let’s map priorities, scope, and delivery approach for your
+				<!-- wp:paragraph {"className":"mt-4 text-base leading-relaxed text-text-inverse/80"} -->
+				<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Let’s map priorities, scope, and delivery
+					approach for your
 					platform goals.</p>
 				<!-- /wp:paragraph -->
 

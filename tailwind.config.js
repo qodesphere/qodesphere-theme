@@ -2,7 +2,6 @@
 module.exports = {
 	content: [
 		'./*.php',
-		'./prototype/**/*.html',
 		'./templates/**/*.html',
 		'./parts/**/*.html',
 		'./patterns/**/*.{php,html}',
