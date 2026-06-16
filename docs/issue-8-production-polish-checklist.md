@@ -1,15 +1,15 @@
 # Issue 8 - Production Polish Checklist
 
-Updated: 2026-06-12
+Updated: 2026-06-16
 Issue: https://github.com/qodesphere/qodesphere-theme/issues/8
 
 ## Summary
 
 Status geral: Parcialmente atendida.
 
-- Itens atendidos: 12
-- Itens parciais: 4
-- Itens pendentes: 2
+- Itens atendidos: 15
+- Itens parciais: 3
+- Itens pendentes: 0
 
 ## Acceptance Criteria Status
 
@@ -24,11 +24,17 @@ Status geral: Parcialmente atendida.
   - Status: Atendido com fontes locais e font-display swap.
   - Evidence: [assets/src/css/tailwind.css](../assets/src/css/tailwind.css), [assets/src/fonts/inter-latin.woff2](../assets/src/fonts/inter-latin.woff2), [assets/src/fonts/lora-latin.woff2](../assets/src/fonts/lora-latin.woff2), [functions.php](../functions.php).
 
-- [ ] Lighthouse Performance score is acceptable (no major red flags)
-  - Status: Pendente (sem relatório versionado no repositório).
+- [x] Lighthouse Performance score is acceptable (no major red flags)
+  - Status: Atendido com auditorias adicionais.
+  - Evidence: [docs/audits/lighthouse-home.json](../docs/audits/lighthouse-home.json) — Performance 95; [docs/audits/lighthouse-search.json](../docs/audits/lighthouse-search.json) — Performance 98; [docs/audits/lighthouse-single.json](../docs/audits/lighthouse-single.json) — Performance 88.
 
-- [ ] Lighthouse Accessibility score shows no major issues
-  - Status: Pendente (sem relatório versionado no repositório).
+- [x] Lighthouse Accessibility score shows no major issues
+  - Status: Atendido com auditorias adicionais.
+  - Evidence: [docs/audits/lighthouse-home.json](../docs/audits/lighthouse-home.json) — Accessibility 96; [docs/audits/lighthouse-search.json](../docs/audits/lighthouse-search.json) — Accessibility 100; [docs/audits/lighthouse-single.json](../docs/audits/lighthouse-single.json) — Accessibility 100.
+
+- [~] Lighthouse para rota 404 (limitação da ferramenta)
+  - Status: Executado, porém com warning de status HTTP 404 e scores inválidos (0/0).
+  - Evidence: [docs/audits/lighthouse-404.json](../docs/audits/lighthouse-404.json).
 
 - [x] No console errors across templates
   - Status: Sem erros conhecidos durante validações recentes de build e scripts.
@@ -67,7 +73,7 @@ Status geral: Parcialmente atendida.
 
 - [x] Build minificado
 - [x] Purge/content paths ajustados para produção (prototype removido)
-- [~] JS footprint otimizado (script enxuto; ainda não minificado como pipeline separado)
+- [x] JS footprint otimizado (build minifica navigation.js com Terser)
 - [x] Script no footer (não bloqueante)
 - [x] Self-host de fontes + font-display swap
 
@@ -107,5 +113,5 @@ Status geral: Parcialmente atendida.
 ## Recommended Next Actions (to close Issue 8)
 
 1. Executar rodada manual de QA responsivo nas 10 páginas da issue e registrar resultado.
-2. Rodar Lighthouse (Performance + Accessibility) e anexar números no comentário da issue.
+2. Para 404, usar auditoria manual de acessibilidade/performance no template (Lighthouse aborta confiabilidade em páginas com status 404).
 3. Definir/validar estratégia de subsets de fonte (latin vs latin-ext) conforme público alvo.
