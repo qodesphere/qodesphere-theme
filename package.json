@@ -6,15 +6,17 @@
 	"scripts": {
 		"dev": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/dist/css/theme.css --watch",
 		"build:css": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/dist/css/theme.css --minify",
+		"build:js": "mkdir -p ./assets/dist/js && terser ./assets/src/js/navigation.js --compress --mangle --output ./assets/dist/js/navigation.js",
 		"build:fonts": "mkdir -p ./assets/dist/fonts && cp ./assets/src/fonts/*.woff2 ./assets/dist/fonts/",
 		"build:icons": "mkdir -p ./assets/dist/icons && cp ./assets/src/icons/lucide-sprite.svg ./assets/dist/icons/lucide-sprite.svg",
-		"build": "npm run build:css && npm run build:fonts && npm run build:icons",
+		"build": "npm run build:css && npm run build:js && npm run build:fonts && npm run build:icons",
 		"package:theme": "sh ./scripts/package-theme.sh",
 		"dist": "npm run build && npm run package:theme"
 	},
 	"devDependencies": {
 		"autoprefixer": "^10.4.21",
 		"postcss": "^8.5.6",
-		"tailwindcss": "^3.4.18"
+		"tailwindcss": "^3.4.18",
+		"terser": "^5.43.1"
 	}
 }

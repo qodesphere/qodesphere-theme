@@ -24,11 +24,15 @@ qodesphere/
     src/
       css/
         tailwind.css
+      js/
+        navigation.js
       icons/
         lucide-sprite.svg
     dist/
       css/
         theme.css
+      js/
+        navigation.js
       icons/
         lucide-sprite.svg
   package.json
@@ -48,6 +52,11 @@ npm run dev
 ```bash
 npm run build
 ```
+
+Build output details:
+- CSS is minified via Tailwind CLI.
+- Navigation JS is minified via Terser from `assets/src/js/navigation.js` to `assets/dist/js/navigation.js`.
+- Fonts and icon sprite are copied to `assets/dist/`.
 
 ## Distribution ZIP
 
