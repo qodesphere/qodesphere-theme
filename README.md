@@ -54,6 +54,7 @@ npm run build
 ```
 
 Build output details:
+
 - CSS is minified via Tailwind CLI.
 - Navigation JS is minified via Terser from `assets/src/js/navigation.js` to `assets/dist/js/navigation.js`.
 - Fonts and icon sprite are copied to `assets/dist/`.
