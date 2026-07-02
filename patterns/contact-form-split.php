@@ -14,47 +14,9 @@
 	<div class="wp-block-group alignwide qs-container grid items-start gap-8 lg:grid-cols-12">
 		<!-- wp:group {"className":"lg:col-span-7","layout":{"type":"default"}} -->
 		<div class="wp-block-group lg:col-span-7">
-			<!-- wp:group {"className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group qs-card"><!-- wp:heading {"className":"qs-h2 text-3xl"} -->
-				<h2 class="wp-block-heading qs-h2 text-3xl">Send us a message</h2>
-				<!-- /wp:heading -->
-
-				<!-- wp:paragraph {"className":"qs-small mt-3"} -->
-				<p class="qs-small mt-3">Tell us what you are building and where you need support.</p>
-				<!-- /wp:paragraph -->
-
-				<!-- wp:html -->
-				<form class="mt-6 qs-stack" style="--qs-stack-space: 0.875rem;">
-					<div class="grid gap-3 md:grid-cols-2">
-						<div>
-							<label class="mb-2 block text-sm font-medium text-text-primary"
-								for="contact-name">Name</label>
-							<input id="contact-name" type="text" class="qs-input" placeholder="Your full name">
-						</div>
-						<div>
-							<label class="mb-2 block text-sm font-medium text-text-primary"
-								for="contact-email">Email</label>
-							<input id="contact-email" type="email" class="qs-input" placeholder="you@company.com">
-						</div>
-					</div>
-					<div>
-						<label class="mb-2 block text-sm font-medium text-text-primary"
-							for="contact-company">Company</label>
-						<input id="contact-company" type="text" class="qs-input" placeholder="Company name">
-					</div>
-					<div>
-						<label class="mb-2 block text-sm font-medium text-text-primary" for="contact-message">Project
-							details</label>
-						<textarea id="contact-message" class="qs-input" rows="6"
-							placeholder="Goals, timeline, and current challenges"></textarea>
-					</div>
-					<div class="flex flex-wrap gap-3 pt-2">
-						<button type="submit" class="qs-btn qs-btn-primary">Send Message</button>
-						<button type="button" class="qs-btn qs-btn-outline">Book Discovery Call</button>
-					</div>
-				</form>
-				<!-- /wp:html -->
-			</div>
+			<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:qs-addons/contact-form {"bookCallUrl":"#","recipientEmail":"hello@qodesphere.com"} /--></div>
 			<!-- /wp:group -->
 		</div>
 		<!-- /wp:group -->
