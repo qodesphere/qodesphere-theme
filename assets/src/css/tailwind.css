@@ -342,14 +342,18 @@ body.admin-bar #site-header {
 
 .wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea) {
 	@apply w-full rounded-md border border-border-light bg-background px-3 py-2 text-sm text-text-primary;
+	font-size: var(--wp--preset--font-size--small, 0.875rem);
+	line-height: 1.45;
 }
 
 .wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea)::placeholder {
 	@apply text-text-muted;
+	font-size: var(--wp--preset--font-size--small, 0.875rem);
 }
 
 .wp-block-group .wp-block-post-comments-form :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea):focus {
 	@apply border-primary outline-none ring-2 ring-primary-light;
+	font-size: var(--wp--preset--font-size--small, 0.875rem);
 }
 
 .wp-block-group .wp-block-post-comments-form textarea {
@@ -363,6 +367,17 @@ body.admin-bar #site-header {
 
 .wp-block-group .comment-respond {
 	@apply mt-8;
+}
+
+/* Keep comments typography at small size (14px equivalent). */
+:where(.wp-block-comments, .wp-block-post-comments, .wp-block-comment-template) {
+	font-size: var(--wp--preset--font-size--small, 0.875rem);
+	line-height: 1.65;
+}
+
+:where(.wp-block-comments, .wp-block-post-comments, .wp-block-comment-template)
+	:is(.wp-block-comment-content, .wp-block-comment-content p, .wp-block-comment-author-name, .wp-block-comment-date, .wp-block-comment-edit-link, .comment-reply-link) {
+	font-size: 1em;
 }
 
 .wp-block-post-featured-image img {
@@ -445,7 +460,7 @@ body.admin-bar #site-header {
 /* Post and page typography defaults for frontend + editor. */
 :where(.qs-single-post-content, .wp-block-post-content) {
 	@apply text-base leading-relaxed text-text-secondary;
-	font-size: clamp(1rem, 0.985rem + 0.2vw, 1.1rem);
+	font-size: var(--wp--preset--font-size--base, 1rem);
 	line-height: 1.78;
 	text-wrap: pretty;
 }
@@ -541,7 +556,7 @@ body.admin-bar #site-header {
 :where(.qs-single-post-content, .wp-block-post-content) :where(ol li)::marker {
 	color: var(--wp--preset--color--primary);
 	font-weight: 700;
-	font-size: 1.05em;
+	font-size: 1em;
 }
 
 :where(.qs-single-post-content, .wp-block-post-content) a:not(.wp-element-button) {
@@ -684,7 +699,7 @@ body.admin-bar #site-header {
 
 .editor-styles-wrapper :where(.block-editor-block-list__layout.is-root-container, .wp-block-post-content) {
 	@apply text-base leading-relaxed text-text-secondary;
-	font-size: clamp(1rem, 0.985rem + 0.2vw, 1.1rem);
+	font-size: var(--wp--preset--font-size--base, 1rem);
 	line-height: 1.78;
 	text-wrap: pretty;
 }
@@ -775,7 +790,7 @@ body.admin-bar #site-header {
 .editor-styles-wrapper :where(.block-editor-block-list__layout.is-root-container, .wp-block-post-content) :where(ol li)::marker {
 	color: var(--wp--preset--color--primary);
 	font-weight: 700;
-	font-size: 1.05em;
+	font-size: 1em;
 }
 
 .editor-styles-wrapper :where(.block-editor-block-list__layout.is-root-container, .wp-block-post-content) a:not(.wp-element-button) {
@@ -920,6 +935,7 @@ body.admin-bar #site-header {
 .qs-single-post-content,
 .editor-styles-wrapper .block-editor-block-list__layout.is-root-container,
 .editor-styles-wrapper .wp-block-post-content {
+	--qs-prose-base-size: var(--wp--preset--font-size--base, 1rem);
 	--qs-prose-primary: var(--wp--preset--color--primary, #2e6bff);
 	--qs-prose-primary-hover: var(--wp--preset--color--primary-hover, #1f56e5);
 	--qs-prose-primary-light: var(--wp--preset--color--primary-light, #e9f0ff);
@@ -931,7 +947,7 @@ body.admin-bar #site-header {
 	--qs-prose-bg-soft: var(--wp--preset--color--background-soft, #f8fafc);
 	--qs-prose-border: var(--wp--preset--color--border-light, #e2e8f0);
 	--qs-prose-border-strong: var(--wp--preset--color--border-strong, #cbd5e1);
-	font-size: clamp(1rem, 0.985rem + 0.2vw, 1.1rem);
+	font-size: var(--qs-prose-base-size);
 	line-height: 1.78;
 	text-wrap: pretty;
 	color: var(--qs-prose-text);
@@ -1085,7 +1101,7 @@ body.admin-bar #site-header {
 .editor-styles-wrapper .wp-block-post-content ol li::marker {
 	color: var(--qs-prose-primary);
 	font-weight: 700;
-	font-size: 1.05em;
+	font-size: 1em;
 }
 
 .qs-single-post-content a:not(.wp-element-button),
@@ -1256,6 +1272,13 @@ body.admin-bar #site-header {
 	line-height: 1.45;
 	color: var(--qs-prose-text-muted);
 	caption-side: top;
+}
+
+/* Keep prose body text consistent with WordPress base size across all content elements. */
+.qs-single-post-content :is(p, ul, ol, li, blockquote, pre, table, thead, tbody, tfoot, tr, th, td, caption, figcaption, code, kbd, cite, dl, dt, dd, address),
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container :is(p, ul, ol, li, blockquote, pre, table, thead, tbody, tfoot, tr, th, td, caption, figcaption, code, kbd, cite, dl, dt, dd, address),
+.editor-styles-wrapper .wp-block-post-content :is(p, ul, ol, li, blockquote, pre, table, thead, tbody, tfoot, tr, th, td, caption, figcaption, code, kbd, cite, dl, dt, dd, address) {
+	font-size: 1em;
 }
 
 .qs-single-post-content p.has-drop-cap,
