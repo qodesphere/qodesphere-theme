@@ -5,6 +5,7 @@ module.exports = {
 		'./templates/**/*.html',
 		'./parts/**/*.html',
 		'./patterns/**/*.{php,html}',
+		'./prototype/**/*.{html,js}',
 		'./assets/src/**/*.{js,ts,tsx,jsx,html,php}',
 	],
 	theme: {
