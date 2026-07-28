@@ -44,6 +44,10 @@ add_action( 'after_setup_theme', 'qodesphere_setup' );
  * Enqueues shared styles for frontend and editor.
  */
 function qodesphere_enqueue_styles() {
+	if ( is_page( 'postgate' ) ) {
+		return;
+	}
+
 	$compiled_style = 'assets/dist/css/theme.css';
 
 	if ( file_exists( get_theme_file_path( $compiled_style ) ) ) {
@@ -123,6 +127,56 @@ function qodesphere_enqueue_scripts() {
 				qodesphere_asset_version( $postgate_script ),
 				true
 			);
+
+			wp_add_inline_script(
+				'qodesphere-postgate',
+				'window.REQUIRED_CODE_ERROR_MESSAGE = "Please choose a country code";
+				window.LOCALE = "en";
+				window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+				window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank. ";
+				window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review the field format and try again.";
+				window.INVALID_NUMBER = "The information provided is invalid. Please review the field format and try again.";
+				window.INVALID_DATE = "Please enter a valid date";
+				window.REQUIRED_MULTISELECT_MESSAGE = "Please select at least 1 option";
+				window.translation = {
+					common: {
+						selectedList: "{quantity} list selected",
+						selectedLists: "{quantity} lists selected",
+						selectedOption: "{quantity} selected",
+						selectedOptions: "{quantity} selected"
+					}
+				};
+				window.AUTOHIDE = Boolean(1);
+				window.handleCaptchaResponse = function () {
+					var captcha = document.getElementById("sib-captcha");
+
+					if (captcha) {
+						captcha.dispatchEvent(new Event("captchaChange"));
+					}
+
+					window.grecaptcha = window.turnstile;
+				};',
+				'before'
+			);
+
+			wp_enqueue_script(
+				'qodesphere-brevo-form',
+				'https://sibforms.com/forms/end-form/build/main.js',
+				array( 'qodesphere-postgate' ),
+				null,
+				true
+			);
+			wp_script_add_data( 'qodesphere-brevo-form', 'defer', true );
+
+			wp_enqueue_script(
+				'qodesphere-turnstile',
+				'https://challenges.cloudflare.com/turnstile/v0/api.js',
+				array(),
+				null,
+				true
+			);
+			wp_script_add_data( 'qodesphere-turnstile', 'async', true );
+			wp_script_add_data( 'qodesphere-turnstile', 'defer', true );
 		}
 	}
 }
