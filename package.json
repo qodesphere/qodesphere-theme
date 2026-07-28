@@ -12,7 +12,7 @@
 		"build:js:postgate": "mkdir -p ./assets/dist/js && terser ./assets/src/js/postgate.js --compress --mangle --output ./assets/dist/js/postgate.js",
 		"build:fonts": "mkdir -p ./assets/dist/fonts && cp ./assets/src/fonts/*.woff2 ./assets/dist/fonts/",
 		"build:icons": "mkdir -p ./assets/dist/icons && cp ./assets/src/icons/lucide-sprite.svg ./assets/dist/icons/lucide-sprite.svg",
-		"build": "npm run build:css && npm run build:js && npm run build:fonts && npm run build:icons",
+		"build": "npm run build:css && npm run build:css:postgate && npm run build:js && npm run build:js:postgate && npm run build:fonts && npm run build:icons",
 		"package:theme": "sh ./scripts/package-theme.sh",
 		"dist": "npm run build && npm run package:theme"
 	},

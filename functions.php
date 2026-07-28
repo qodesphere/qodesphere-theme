@@ -68,19 +68,63 @@ add_action( 'wp_enqueue_scripts', 'qodesphere_enqueue_styles' );
  * Enqueues interactive frontend scripts.
  */
 function qodesphere_enqueue_scripts() {
-	$script_path = 'assets/dist/js/navigation.js';
+	$lucide_path = 'assets/dist/js/lucide.min.js';
+	$lucide_deps = array();
 
-	if ( ! file_exists( get_theme_file_path( $script_path ) ) ) {
-		return;
+	if ( file_exists( get_theme_file_path( $lucide_path ) ) ) {
+		wp_enqueue_script(
+			'qodesphere-lucide',
+			get_theme_file_uri( $lucide_path ),
+			array(),
+			qodesphere_asset_version( $lucide_path ),
+			true
+		);
+
+		wp_add_inline_script(
+			'qodesphere-lucide',
+			'if (window.lucide) { if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", function () { window.lucide.createIcons(); }); } else { window.lucide.createIcons(); } }',
+			'after'
+		);
+
+		$lucide_deps[] = 'qodesphere-lucide';
 	}
 
-	wp_enqueue_script(
-		'qodesphere-navigation',
-		get_theme_file_uri( $script_path ),
-		array(),
-		qodesphere_asset_version( $script_path ),
-		true
-	);
+	$script_path = 'assets/dist/js/navigation.js';
+
+	if ( file_exists( get_theme_file_path( $script_path ) ) ) {
+		wp_enqueue_script(
+			'qodesphere-navigation',
+			get_theme_file_uri( $script_path ),
+			array(),
+			qodesphere_asset_version( $script_path ),
+			true
+		);
+	}
+
+	if ( is_page( 'postgate' ) ) {
+		$postgate_style = 'assets/dist/css/postgate.css';
+
+		if ( file_exists( get_theme_file_path( $postgate_style ) ) ) {
+			wp_enqueue_style(
+				'qodesphere-postgate',
+				get_theme_file_uri( $postgate_style ),
+				array(),
+				qodesphere_asset_version( $postgate_style )
+			);
+		}
+
+		$postgate_script = 'assets/dist/js/postgate.js';
+
+		if ( file_exists( get_theme_file_path( $postgate_script ) ) ) {
+			wp_enqueue_script(
+				'qodesphere-postgate',
+				get_theme_file_uri( $postgate_script ),
+				$lucide_deps,
+				qodesphere_asset_version( $postgate_script ),
+				true
+			);
+		}
+	}
 }
 add_action( 'wp_enqueue_scripts', 'qodesphere_enqueue_scripts' );
 
