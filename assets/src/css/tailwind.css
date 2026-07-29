@@ -414,6 +414,10 @@ body.admin-bar #site-header {
 	margin: 0;
 }
 
+.qs-contact-form-block :where(section, article, div, aside) > * + *  {
+	margin-block-start: 0;
+}
+
 .qs-form-status {
 	@apply mt-3 mb-0 flex items-start gap-2 rounded-md border px-3 py-2 text-sm font-medium;
 }
