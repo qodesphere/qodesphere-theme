@@ -84,10 +84,17 @@ body.admin-bar #site-header {
 }
 
 @layer base {
-	#download :where(input, textarea, select, button) {
-		font: inherit;
-		letter-spacing: inherit;
-		box-shadow: none;
+	:where(.sib-form-message-panel) {
+		display: none;
+	}
+
+	:where(.sib-form-message-panel.sib-form-message-panel--active) {
+		display: inline-block;
+	}
+
+	:where(.sib-form-message-panel .sib-notification__icon) {
+		height: 20px;
+		width: 20px;
 	}
 
 	#download :where(input:not([type='checkbox']):not([type='radio']), textarea, select) {
