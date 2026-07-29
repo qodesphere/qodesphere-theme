@@ -636,6 +636,11 @@ body {
   display: none;
 }
 
+#download .progress-indicator__icon {
+  animation: postgate-indicator-spin 1.3s cubic-bezier(0.46, 0.35, 0.39, 0.85) infinite;
+  fill: currentColor;
+}
+
 #download :where(fieldset) {
   border: 0;
   border-radius: 0;
@@ -2193,6 +2198,16 @@ body.admin-bar #site-header {
 :root :where(.is-layout-flow) > * {
   margin-block-start: 0;
   margin-block-end: 0;
+}
+
+@keyframes postgate-indicator-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(1turn);
+  }
 }
 
 .marker\:text-primary *::marker {

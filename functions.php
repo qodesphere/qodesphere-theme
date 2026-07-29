@@ -172,17 +172,17 @@ function qodesphere_enqueue_scripts() {
 			$is_postgate_local = in_array( $postgate_host, array( 'localhost', '127.0.0.1' ), true );
 			$is_postgate_local |= is_string( $postgate_host ) && '.local' === substr( $postgate_host, -6 );
 
-			// if ( ! $is_postgate_local ) {
-			wp_enqueue_script(
-				'qodesphere-turnstile',
-				'https://challenges.cloudflare.com/turnstile/v0/api.js',
-				array(),
-				null,
-				true
-			);
-			wp_script_add_data( 'qodesphere-turnstile', 'async', true );
-			wp_script_add_data( 'qodesphere-turnstile', 'defer', true );
-			//}
+			if ( ! $is_postgate_local ) {
+				wp_enqueue_script(
+					'qodesphere-turnstile',
+					'https://challenges.cloudflare.com/turnstile/v0/api.js',
+					array(),
+					null,
+					true
+				);
+				wp_script_add_data( 'qodesphere-turnstile', 'async', true );
+				wp_script_add_data( 'qodesphere-turnstile', 'defer', true );
+			}
 		}
 	}
 }
