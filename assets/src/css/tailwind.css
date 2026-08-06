@@ -331,6 +331,85 @@ body.admin-bar #site-header {
 	border-radius: 9999px;
 }
 
+/* Brevo newsletter form overrides (sidebar cards) */
+.wp-block-group.qs-card .sib_signup_form {
+	@apply mt-4;
+}
+
+.wp-block-group.qs-card .sib_signup_form > p {
+	display: none;
+}
+
+.wp-block-group.qs-card .sib_signup_form [class*="sib_signup_box_inside"] {
+	@apply grid gap-3;
+}
+
+.wp-block-group.qs-card .sib_signup_form .sib_msg_disp {
+	@apply text-sm text-text-muted;
+}
+
+.wp-block-group.qs-card .sib_signup_form p {
+	@apply m-0;
+}
+
+.wp-block-group.qs-card .sib_signup_form [class*="sib_signup_box_inside"] > p {
+	@apply grid gap-3;
+}
+
+.wp-block-group.qs-card .sib_signup_form br {
+	display: none;
+}
+
+.wp-block-group.qs-card .sib_signup_form input[type="email"] {
+	@apply qs-input;
+}
+
+.wp-block-group.qs-card .sib_signup_form input[type="submit"] {
+	@apply qs-btn qs-btn-outline w-full;
+}
+
+/* Brevo newsletter form overrides (footer) */
+footer .sib_signup_form {
+	@apply mt-4;
+}
+
+footer .sib_signup_form > p {
+	display: none;
+}
+
+footer .sib_signup_form [class*="sib_signup_box_inside"] {
+	display: block;
+}
+
+footer .sib_signup_form .sib_msg_disp {
+	@apply mt-3 text-sm text-text-inverse/75;
+}
+
+footer .sib_signup_form p,
+footer .sib_signup_form .sib-email-area {
+	@apply m-0;
+}
+
+footer .sib_signup_form .sib-email-area {
+	@apply grow;
+}
+
+footer .sib_signup_form [class*="sib_signup_box_inside"] > p {
+	@apply flex items-center gap-2;
+}
+
+footer .sib_signup_form br {
+	display: none;
+}
+
+footer .sib_signup_form input[type="email"] {
+	@apply w-full rounded-md border border-border-strong bg-background px-3 py-2 text-sm text-text-primary placeholder:text-text-muted focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary-light;
+}
+
+footer .sib_signup_form input[type="submit"] {
+	@apply qs-btn qs-btn-primary px-4;
+}
+
 .wp-block-group .wp-block-post-comments-form .comment-reply-title {
 	@apply text-2xl font-semibold text-navy;
 }
