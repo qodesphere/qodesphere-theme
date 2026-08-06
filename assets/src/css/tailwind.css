@@ -341,7 +341,7 @@ body.admin-bar #site-header {
 }
 
 .wp-block-group.qs-card .sib_signup_form [class*="sib_signup_box_inside"] {
-	@apply grid gap-3;
+	display: block;
 }
 
 .wp-block-group.qs-card .sib_signup_form .sib_msg_disp {
