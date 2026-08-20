@@ -1,0 +1,4916 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PostGate Landing</title>
+    <link rel="stylesheet" href="../../assets/dist/css/postgate.css" />
+  </head>
+  <body>
+    <!-- PostGate Header -->
+    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
+        <div class="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-6 lg:px-10 xl:px-12" >
+            <!-- Logo -->
+            <a
+            href="/"
+            class="flex shrink-0 items-center gap-3"
+            aria-label="PostGate home"
+            >
+                <!-- Replace with your real PostGate logo -->
+                <img
+                    src="../../assets/images/postgate-logo.png"
+                    alt="PostGate"
+                    class="h-10 w-auto"
+                />
+            </a>
+
+            <!-- Desktop navigation -->
+            <nav
+            class="hidden items-center gap-8 lg:flex"
+            aria-label="Primary navigation"
+            >
+                <a
+                    href="#features"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    Features
+                </a>
+
+                <a
+                    href="#how-it-works"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    How It Works
+                </a>
+
+                <a
+                    href="#use-cases"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    Use Cases
+                </a>
+
+                <a
+                    href="#pricing"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    Pricing
+                </a>
+
+                <a
+                    href="#faq"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    FAQ
+                </a>
+
+                <a
+                    href="/docs/postgate/"
+                    class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"
+                >
+                    Docs
+                </a>
+            </nav>
+
+            <!-- Desktop actions -->
+            <div class="hidden items-center gap-3 lg:flex">
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-sm font-semibold text-[#0b172a] shadow-sm transition hover:border-slate-300 hover:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-slate-200"
+            >
+                View on WordPress.org
+
+                <i
+                data-lucide="external-link"
+                class="h-4 w-4"
+                aria-hidden="true"
+                ></i>
+            </a>
+
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#b1ea03] px-5 text-sm font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+            >
+                Get PostGate Free
+            </a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <button
+            type="button"
+            id="postgate-menu-toggle"
+            class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#0b172a] transition hover:bg-slate-50 lg:hidden"
+            aria-label="Open navigation"
+            aria-controls="postgate-mobile-menu"
+            aria-expanded="false"
+            >
+            <i
+                data-lucide="menu"
+                class="h-5 w-5"
+                aria-hidden="true"
+            ></i>
+            </button>
+        </div>
+
+        <!-- Mobile navigation -->
+        <div
+            id="postgate-mobile-menu"
+            class="hidden border-t border-slate-200 bg-white lg:hidden"
+        >
+            <div class="mx-auto max-w-[1440px] px-6 py-5">
+            <nav
+                class="flex flex-col gap-1"
+                aria-label="Mobile navigation"
+            >
+                <a
+                href="#features"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                Features
+                </a>
+
+                <a
+                href="#how-it-works"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                How It Works
+                </a>
+
+                <a
+                href="#use-cases"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                Use Cases
+                </a>
+
+                <a
+                href="#pricing"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                Pricing
+                </a>
+
+                <a
+                href="#faq"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                FAQ
+                </a>
+
+                <a
+                href="/docs/postgate/"
+                class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]"
+                >
+                Docs
+                </a>
+            </nav>
+
+            <div class="mt-5 grid gap-3">
+                <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-sm font-semibold text-[#0b172a]"
+                >
+                View on WordPress.org
+
+                <i
+                    data-lucide="external-link"
+                    class="h-4 w-4"
+                    aria-hidden="true"
+                ></i>
+                </a>
+
+                <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#b1ea03] px-5 text-sm font-semibold text-[#002e1e]"
+                >
+                Get PostGate Free
+                </a>
+            </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- PostGate Hero -->
+        <section class="relative overflow-hidden bg-white">
+            <!-- Optional soft brand glow -->
+            <div
+                class="pointer-events-none absolute right-0 top-24 -z-0 h-[520px] w-[520px] rounded-full bg-[#b1ea03]/10 blur-[120px]"
+                aria-hidden="true"
+            ></div>
+
+                <div class="relative z-10 mx-auto max-w-[1440px] px-6 py-16 lg:px-10 lg:py-24 xl:px-12">
+                    <div class="grid items-center gap-14 lg:grid-cols-[0.82fr_1.18fr] xl:gap-20">
+
+                    <!-- LEFT COLUMN -->
+                    <div class="max-w-[620px]">
+
+                        <!-- Eyebrow -->
+                        <div
+                        class="mb-8 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-800 shadow-sm"
+                        >
+                        <i
+                            data-lucide="sparkles"
+                            class="h-4 w-4 text-[#70bf22]"
+                            aria-hidden="true"
+                        ></i>
+
+                        <span>WordPress Paywall &amp; Content Monetization Plugin</span>
+                        </div>
+
+                        <!-- Heading -->
+                        <h1
+                        class="max-w-[600px] font-['Lora'] text-5xl font-bold leading-[1.05] tracking-[-0.045em] text-[#0b172a] sm:text-6xl xl:text-[72px]"
+                        >
+                            Turn Your WordPress Content Into
+                            <span class="text-[#70bf22]">Revenue</span>
+                        </h1>
+
+                        <!-- Supporting copy -->
+                        <p
+                        class="mt-7 max-w-[600px] font-['Inter'] text-lg leading-8 text-slate-600 sm:text-xl"
+                        >
+                        Create flexible paywalls for articles, pages, categories, or even
+                        individual Gutenberg blocks. Sell access with one-time payments or
+                        Stripe subscriptions — without WooCommerce or a complex membership
+                        system.
+                        </p>
+
+                        <!-- Benefit grid -->
+                        <div class="mt-10 grid gap-7 sm:grid-cols-3">
+
+                        <!-- Benefit -->
+                        <div>
+                            <div
+                            class="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                            >
+                            <i
+                                data-lucide="lock-keyhole"
+                                class="h-5 w-5 text-[#70bf22]"
+                                aria-hidden="true"
+                            ></i>
+                            </div>
+
+                            <h2 class="text-base font-['Lora'] font-semibold text-[#0b172a]">
+                            Protect Any Content
+                            </h2>
+
+                            <p class="mt-1 text-sm font-['Inter'] leading-6 text-slate-500">
+                            Site, categories, posts or blocks
+                            </p>
+                        </div>
+
+                        <!-- Benefit -->
+                        <div>
+                            <div
+                            class="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                            >
+                            <i
+                                data-lucide="credit-card"
+                                class="h-5 w-5 text-[#70bf22]"
+                                aria-hidden="true"
+                            ></i>
+                            </div>
+
+                            <h2 class="text-base font-['Lora'] font-semibold text-[#0b172a]">
+                            One-Time &amp; Subscriptions
+                            </h2>
+
+                            <p class="mt-1 text-sm font-['Inter'] leading-6 text-slate-500">
+                            Sell individual access or recurring plans
+                            </p>
+                        </div>
+
+                        <!-- Benefit -->
+                        <div>
+                            <div
+                            class="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                            >
+                            <i
+                                data-lucide="shield-check"
+                                class="h-5 w-5 text-[#70bf22]"
+                                aria-hidden="true"
+                            ></i>
+                            </div>
+
+                            <h2 class="text-base font-['Lora'] font-semibold text-[#0b172a]">
+                            Powered by Stripe
+                            </h2>
+
+                            <p class="mt-1 text-sm font-['Inter'] leading-6 text-slate-500">
+                            Secure checkout and payment processing
+                            </p>
+                        </div>
+                        </div>
+
+                        <!-- CTA -->
+                        <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+                        <a
+                            href="https://wordpress.org/plugins/postgate/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+                        >
+                            <i
+                            data-lucide="download"
+                            class="h-5 w-5"
+                            aria-hidden="true"
+                            ></i>
+
+                            Get PostGate Free
+                        </a>
+
+                        <button
+                            type="button"
+                            data-video-open
+                            class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-7 text-base font-semibold text-[#0b172a] shadow-sm transition hover:border-slate-300 hover:bg-slate-50 focus:outline-none focus:ring-4 focus:ring-slate-200"
+                        >
+                            <span
+                            class="flex h-7 w-7 items-center justify-center rounded-full border border-slate-900"
+                            >
+                            <i
+                                data-lucide="play"
+                                class="h-3.5 w-3.5 fill-current"
+                                aria-hidden="true"
+                            ></i>
+                            </span>
+
+                            See How It Works
+                        </button>
+                        </div>
+
+                        <!-- Trust microcopy -->
+                        <div
+                        class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500"
+                        >
+                        <span class="inline-flex items-center gap-2">
+                            <i
+                            data-lucide="circle-check"
+                            class="h-4 w-4 text-[#70bf22]"
+                            aria-hidden="true"
+                            ></i>
+                            Free to install
+                        </span>
+
+                        <span class="inline-flex items-center gap-2">
+                            <i
+                            data-lucide="circle-check"
+                            class="h-4 w-4 text-[#70bf22]"
+                            aria-hidden="true"
+                            ></i>
+                            No license required
+                        </span>
+
+                        <span class="inline-flex items-center gap-2">
+                            <i
+                            data-lucide="circle-check"
+                            class="h-4 w-4 text-[#70bf22]"
+                            aria-hidden="true"
+                            ></i>
+                            Powered by Stripe
+                        </span>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT COLUMN -->
+                    <div class="relative lg:-mr-8 xl:-mr-16">
+
+                        <!-- Browser shell -->
+                        <div
+                        class="relative overflow-hidden rounded-[22px] border border-slate-200 bg-white shadow-[0_30px_90px_rgba(15,23,42,0.13)]"
+                        >
+
+                        <!-- Browser top bar -->
+                        <div
+                            class="flex h-11 items-center gap-2 border-b border-slate-200 bg-slate-50 px-4"
+                        >
+                            <span class="h-3 w-3 rounded-full bg-red-400"></span>
+                            <span class="h-3 w-3 rounded-full bg-amber-400"></span>
+                            <span class="h-3 w-3 rounded-full bg-green-500"></span>
+                        </div>
+
+                        <!-- Dashboard image -->
+                        <button
+                            type="button"
+                            data-video-open
+                            class="group relative block w-full text-left focus:outline-none focus:ring-4 focus:ring-inset focus:ring-[#b1ea03]/30"
+                            aria-label="Play PostGate overview video"
+                        >
+                            <img
+                            src="../../assets/images/postgate-dashboard.png"
+                            alt="PostGate WordPress dashboard showing recurring revenue, subscriptions, one-time purchases and recent payments"
+                            class="block h-auto w-full"
+                            loading="eager"
+                            fetchpriority="high"
+                            />
+
+                            <!-- subtle overlay -->
+                            <span
+                            class="absolute inset-0 bg-white/0 transition group-hover:bg-white/[0.04]"
+                            aria-hidden="true"
+                            ></span>
+
+                            <!-- Play button -->
+                            <span
+                            class="absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 shadow-[0_18px_55px_rgba(15,23,42,0.18)] backdrop-blur-sm transition duration-300 group-hover:scale-105"
+                            aria-hidden="true"
+                            >
+                            <span
+                                class="flex h-14 w-14 items-center justify-center rounded-full bg-[#b1ea03] text-[#002e1e]"
+                            >
+                                <i
+                                data-lucide="play"
+                                class="ml-1 h-7 w-7 fill-current"
+                                ></i>
+                            </span>
+                            </span>
+                        </button>
+                        </div>
+
+                    </div>
+                    </div>
+                </div>
+        </section>
+
+        <!-- VIDEO MODAL -->
+        <div
+            id="postgate-video-modal"
+            class="fixed inset-0 z-[9999] hidden items-center justify-center bg-[#001d14]/80 p-4 backdrop-blur-sm"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="postgate-video-title"
+            >
+            <div class="absolute inset-0" data-video-close></div>
+
+            <div
+                class="relative z-10 w-full max-w-5xl overflow-hidden rounded-2xl bg-black shadow-2xl"
+            >
+                <h2 id="postgate-video-title" class="sr-only">
+                PostGate Overview Video
+                </h2>
+
+                <button
+                type="button"
+                data-video-close
+                class="absolute right-4 top-4 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-black/70 text-white transition hover:bg-black"
+                aria-label="Close video"
+                >
+                <i data-lucide="x" class="h-5 w-5"></i>
+                </button>
+
+                <div class="aspect-video">
+                <iframe
+                    id="postgate-video-frame"
+                    class="h-full w-full"
+                    src=""
+                    title="PostGate overview video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                ></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust / Social Proof Section -->
+        <section
+        class="border-y border-slate-100 bg-white"
+        aria-labelledby="postgate-trust-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 py-16 lg:px-10 lg:py-20 xl:px-12">
+
+            <!-- Section intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.18em] text-[#70bf22]"
+            >
+                Built for WordPress
+            </p>
+
+            <h2
+                id="postgate-trust-heading"
+                class="mt-3 font-['Lora'] text-3xl font-semibold tracking-[-0.025em] text-[#0b172a] sm:text-4xl"
+            >
+                Monetize Content Without Rebuilding Your Website
+            </h2>
+
+            <p
+                class="mx-auto mt-4 max-w-2xl font-['Inter'] text-base leading-7 text-slate-600"
+            >
+                PostGate works inside your existing WordPress publishing workflow,
+                connecting directly with Stripe so you can sell premium content
+                without adding a full e-commerce stack.
+            </p>
+
+            </div>
+
+
+            <!-- Trust items -->
+            <div
+            class="mt-12 grid grid-cols-1 divide-y divide-slate-100 border-y border-slate-100 sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4"
+            >
+
+            <!-- WordPress.org -->
+            <div
+                class="flex items-start gap-4 px-5 py-7 sm:px-6 lg:px-7"
+            >
+                <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                >
+                <i
+                    data-lucide="badge-check"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <div>
+                <h3
+                    class="font-['Lora'] text-base font-semibold text-[#0b172a]"
+                >
+                    Available on WordPress.org
+                </h3>
+
+                <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Official WordPress plugin directory
+                </p>
+                </div>
+            </div>
+
+
+            <!-- Stripe -->
+            <div
+                class="flex items-start gap-4 px-5 py-7 sm:px-6 lg:px-7"
+            >
+                <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                >
+                <i
+                    data-lucide="credit-card"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <div>
+                <h3
+                    class="font-['Lora'] text-base font-semibold text-[#0b172a]"
+                >
+                    Powered by Stripe
+                </h3>
+
+                <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Stripe-hosted secure checkout
+                </p>
+                </div>
+            </div>
+
+
+            <!-- Gutenberg -->
+            <div
+                class="flex items-start gap-4 px-5 py-7 sm:px-6 lg:px-7"
+            >
+                <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                >
+                <i
+                    data-lucide="blocks"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <div>
+                <h3
+                    class="font-['Lora'] text-base font-semibold text-[#0b172a]"
+                >
+                    Built for Gutenberg
+                </h3>
+
+                <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Native editor controls &amp; Lock Block
+                </p>
+                </div>
+            </div>
+
+
+            <!-- No WooCommerce -->
+            <div
+                class="flex items-start gap-4 px-5 py-7 sm:px-6 lg:px-7"
+            >
+                <div
+                class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#b1ea03]/15"
+                >
+                <i
+                    data-lucide="shopping-cart"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <div>
+                <h3
+                    class="font-['Lora'] text-base font-semibold text-[#0b172a]"
+                >
+                    No WooCommerce Required
+                </h3>
+
+                <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Sell content without a shopping cart
+                </p>
+                </div>
+            </div>
+
+            </div>
+
+
+            <!-- WordPress.org secondary link -->
+            <div class="mt-8 text-center">
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 font-['Inter'] text-sm font-semibold text-[#002e1e] transition hover:text-[#70bf22]"
+            >
+                View PostGate on WordPress.org
+
+                <i
+                data-lucide="arrow-up-right"
+                class="h-4 w-4"
+                aria-hidden="true"
+                ></i>
+            </a>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Feature 01 — Content Protection -->
+        <section
+        id="content-protection"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="content-protection-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <div
+            class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32"
+            >
+
+            <!-- COPY -->
+            <div class="max-w-[560px]">
+
+                <!-- Eyebrow -->
+                <div
+                class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                <i
+                    data-lucide="lock-keyhole"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+
+                <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Content Protection
+                </span>
+                </div>
+
+                <!-- Heading -->
+                <h2
+                id="content-protection-heading"
+                class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]"
+                >
+                Protect Any Content,
+                <span class="italic text-[#70bf22]">
+                    at Any Level
+                </span>
+                </h2>
+
+                <!-- Description -->
+                <p
+                class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600"
+                >
+                Control what’s accessible and how users get access. From entire
+                posts to individual blocks — PostGate gives you total flexibility.
+                </p>
+
+                <!-- Feature bullets -->
+                <div class="mt-9 space-y-6">
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Site, category, post or block protection
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Lock content exactly where it matters.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Multiple access methods
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Require payment, login, or inherit global rules.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Public or fully restricted
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Keep content open, gated, or completely private.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Built for Gutenberg
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Lock individual blocks without leaving the editor.
+                    </p>
+                    </div>
+                </div>
+
+                </div>
+
+                <!-- Value card -->
+                <div
+                class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5"
+                >
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="shield-check"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <div>
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Granular protection. Maximum flexibility.
+                    </p>
+
+                    <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                    Give your audience the right access to the right content.
+                    </p>
+                </div>
+                </div>
+
+            </div>
+
+
+            <!-- VISUAL -->
+            <div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+
+                <!-- Soft glow -->
+                <div
+                class="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/[0.07] blur-[80px]"
+                aria-hidden="true"
+                ></div>
+
+                <!-- Decorative dots -->
+                <div
+                class="pointer-events-none absolute -right-7 top-[26%] -z-10 hidden h-40 w-40 opacity-40 lg:block"
+                aria-hidden="true"
+                style="
+                    background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+                    background-size: 14px 14px;
+                "
+                ></div>
+
+                <!-- Main screenshot -->
+                <div
+                class="relative mx-auto w-[62%] min-w-[360px] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.12)] sm:w-[58%] lg:w-[60%]"
+                >
+                <img
+                    src="/assets/postgate-locked-post.png"
+                    alt="PostGate content protection settings in the WordPress editor"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+
+                <!-- Floating card: Lock Entire Content -->
+                <div
+                class="absolute left-0 top-[18%] hidden w-[225px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="lock"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Lock Entire Content
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Protect full posts, pages, or categories.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Block-Level -->
+                <div
+                class="absolute right-0 top-[38%] hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="blocks"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Block-Level Control
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Gate individual Gutenberg blocks.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Flexible Access -->
+                <div
+                class="absolute bottom-[26%] left-0 hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="user-round"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Flexible Access
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Payment, login, or public access.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Assign Products -->
+                <div
+                class="absolute bottom-[8%] right-0 hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="tag"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Assign Products
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Choose which product unlocks the content.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Connector lines -->
+                <div
+                class="pointer-events-none absolute left-[20%] top-[24%] hidden h-px w-[17%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute right-[20%] top-[44%] hidden h-px w-[17%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[32%] left-[20%] hidden h-px w-[17%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[14%] right-[20%] hidden h-px w-[17%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Feature 02 — Payments & Subscriptions -->
+        <section
+        id="payments-subscriptions"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="payments-subscriptions-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <div
+            class="grid items-center gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-24 xl:gap-32"
+            >
+
+            <!-- VISUAL -->
+            <div class="relative mx-auto w-full max-w-[780px] lg:mx-0">
+
+                <!-- Soft glow -->
+                <div
+                class="pointer-events-none absolute left-[42%] top-1/2 -z-10 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/[0.07] blur-[85px]"
+                aria-hidden="true"
+                ></div>
+
+                <!-- Decorative dots -->
+                <div
+                class="pointer-events-none absolute -left-5 bottom-[10%] -z-10 hidden h-36 w-36 opacity-40 lg:block"
+                aria-hidden="true"
+                style="
+                    background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+                    background-size: 14px 14px;
+                "
+                ></div>
+
+                <!-- Main screenshot -->
+                <div
+                class="relative ml-auto w-[76%] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.12)] sm:w-[72%] lg:w-[74%]"
+                >
+                <img
+                    src="/assets/postgate-products-sync.png"
+                    alt="PostGate Stripe product synchronization and pricing options"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+
+                <!-- Floating card: Synced from Stripe -->
+                <div
+                class="absolute right-0 top-[8%] hidden w-[220px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="refresh-cw"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Synced from Stripe
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Keep products and prices up to date.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Product Assignment -->
+                <div
+                class="absolute bottom-[-4%] left-[8%] hidden w-[310px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="mb-3 flex items-center justify-between">
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Product Assignment
+                    </p>
+
+                    <i
+                    data-lucide="chevron-up"
+                    class="h-4 w-4 text-slate-500"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <p
+                    class="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.08em] text-slate-500"
+                >
+                    Select Products
+                </p>
+
+                <div
+                    class="mt-2 flex min-h-10 items-center rounded-md border border-slate-300 bg-white px-3"
+                >
+                    <span
+                    class="rounded bg-slate-100 px-2 py-1 font-['Inter'] text-xs text-slate-700"
+                    >
+                    Pro Creator Insights
+                    </span>
+                </div>
+
+                <p
+                    class="mt-3 font-['Inter'] text-xs leading-5 text-slate-500"
+                >
+                    Assign the right product to the right content.
+                </p>
+                </div>
+
+
+                <!-- Floating Stripe card -->
+                <div
+                class="absolute bottom-[4%] right-0 hidden w-[170px] rounded-2xl border border-slate-200 bg-white p-4 text-center shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <p
+                    class="font-['Inter'] text-xs font-medium text-slate-500"
+                >
+                    Powered by
+                </p>
+
+                <p
+                    class="mt-1 font-['Inter'] text-2xl font-bold tracking-[-0.04em] text-[#635bff]"
+                >
+                    stripe
+                </p>
+
+                <div
+                    class="mt-2 flex items-center justify-center gap-1.5"
+                >
+                    <i
+                    data-lucide="lock"
+                    class="h-3.5 w-3.5 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+
+                    <span
+                    class="font-['Inter'] text-xs font-medium text-slate-600"
+                    >
+                    Secure checkout
+                    </span>
+                </div>
+                </div>
+
+
+                <!-- Connector -->
+                <div
+                class="pointer-events-none absolute right-[18%] top-[18%] hidden h-px w-[15%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[11%] left-[37%] hidden h-px w-[12%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[11%] right-[19%] hidden h-px w-[13%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+            </div>
+
+
+            <!-- COPY -->
+            <div class="max-w-[560px] lg:ml-auto">
+
+                <!-- Eyebrow -->
+                <div
+                class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                <i
+                    data-lucide="circle-dollar-sign"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+
+                <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Payments &amp; Subscriptions
+                </span>
+                </div>
+
+                <!-- Heading -->
+                <h2
+                id="payments-subscriptions-heading"
+                class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]"
+                >
+                Monetize Content
+                <span class="italic text-[#70bf22]">
+                    Your Way
+                </span>
+                </h2>
+
+                <!-- Description -->
+                <p
+                class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600"
+                >
+                Offer one-time purchases or recurring subscriptions with products
+                synced from Stripe and assigned directly to your content.
+                </p>
+
+                <!-- Feature bullets -->
+                <div class="mt-9 space-y-6">
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        One-Time Payments
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Sell individual access with flexible pricing.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Recurring Subscriptions
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Build recurring revenue with monthly or yearly plans.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Stripe-Powered Checkout
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Secure payments handled through Stripe.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Easy Product Assignment
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Choose which product unlocks each piece of content.
+                    </p>
+                    </div>
+                </div>
+
+                </div>
+
+                <!-- Value card -->
+                <div
+                class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5"
+                >
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="badge-dollar-sign"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <div>
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Flexible pricing. Seamless experience.
+                    </p>
+
+                    <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                    Give your audience options — and turn content into revenue.
+                    </p>
+                </div>
+                </div>
+
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Feature 03 — Paywall Experience -->
+        <section
+        id="paywall-experience"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="paywall-experience-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <div
+            class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32"
+            >
+
+            <!-- COPY -->
+            <div class="max-w-[560px]">
+
+                <!-- Eyebrow -->
+                <div
+                class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                <i
+                    data-lucide="lock-keyhole"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+
+                <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Paywall Experience
+                </span>
+                </div>
+
+                <!-- Heading -->
+                <h2
+                id="paywall-experience-heading"
+                class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]"
+                >
+                Turn Locked Content Into a
+                <span class="italic text-[#70bf22]">
+                    Clear Path to Purchase
+                </span>
+                </h2>
+
+                <!-- Description -->
+                <p
+                class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600"
+                >
+                Let visitors preview your content, choose how to access it, and
+                continue without leaving the reading experience.
+                </p>
+
+                <!-- Feature bullets -->
+                <div class="mt-9 space-y-6">
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Content Preview
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Show enough content to build interest.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Clear Purchase Options
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Present one-time or subscription choices clearly.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Returning Customer Access
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Let existing customers log in and continue reading.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Customizable Experience
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Control paywall mode, preview type, and content limit.
+                    </p>
+                    </div>
+                </div>
+
+                </div>
+
+                <!-- Value card -->
+                <div
+                class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5"
+                >
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="shield-check"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <div>
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Smooth access. Less friction.
+                    </p>
+
+                    <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                    Keep the paywall focused on your content and your audience.
+                    </p>
+                </div>
+                </div>
+
+            </div>
+
+
+            <!-- VISUAL -->
+            <div class="relative mx-auto w-full max-w-[780px] lg:mx-0">
+
+                <!-- Soft glow -->
+                <div
+                class="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/[0.07] blur-[85px]"
+                aria-hidden="true"
+                ></div>
+
+                <!-- Decorative dots -->
+                <div
+                class="pointer-events-none absolute -right-5 top-[18%] -z-10 hidden h-36 w-36 opacity-40 lg:block"
+                aria-hidden="true"
+                style="
+                    background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+                    background-size: 14px 14px;
+                "
+                ></div>
+
+                <!-- Article context -->
+                <div
+                class="relative mx-auto w-[72%] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.10)] sm:w-[68%]"
+                >
+                <img
+                    src="/assets/postgate-paywall-frontend.png"
+                    alt="PostGate paywall on a WordPress article showing premium subscription options"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+
+                <!-- Floating settings card -->
+                <div
+                class="absolute right-0 top-[18%] hidden w-[245px] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <img
+                    src="/assets/postgate-paywall-settings.png"
+                    alt="PostGate paywall settings for lock mode and content preview"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+
+                <!-- Floating card: Flexible Paywall -->
+                <div
+                class="absolute right-[2%] top-[2%] hidden w-[220px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] lg:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="sliders-horizontal"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Flexible Paywall Control
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Choose preview mode and content limit.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Seamless Experience -->
+                <div
+                class="absolute bottom-[5%] right-[2%] hidden w-[220px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="unlock"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Seamless Experience
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Preview, subscribe, or log in from one flow.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Connector lines -->
+                <div
+                class="pointer-events-none absolute right-[20%] top-[12%] hidden h-px w-[13%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[13%] right-[19%] hidden h-px w-[14%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Feature 04 — Orders & Revenue -->
+        <section
+        id="orders-revenue"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="orders-revenue-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <div
+            class="grid items-center gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-24 xl:gap-32"
+            >
+
+            <!-- VISUAL -->
+            <div class="relative mx-auto w-full max-w-[780px] lg:mx-0">
+
+                <!-- Soft glow -->
+                <div
+                class="pointer-events-none absolute left-[42%] top-1/2 -z-10 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/[0.07] blur-[85px]"
+                aria-hidden="true"
+                ></div>
+
+                <!-- Decorative dots -->
+                <div
+                class="pointer-events-none absolute -left-5 top-[16%] -z-10 hidden h-36 w-36 opacity-40 lg:block"
+                aria-hidden="true"
+                style="
+                    background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+                    background-size: 14px 14px;
+                "
+                ></div>
+
+                <!-- Main Orders screenshot -->
+                <div
+                class="relative ml-auto w-[78%] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.12)] sm:w-[74%]"
+                >
+                <img
+                    src="/assets/postgate-orders.png"
+                    alt="PostGate orders screen showing customer purchases, payment types, amounts and statuses"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+                <!-- KPI card: Recurring Revenue -->
+                <div
+                class="absolute left-0 top-[10%] hidden w-[210px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="chart-no-axes-combined"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-xs font-medium uppercase tracking-[0.08em] text-slate-400"
+                    >
+                        Recurring Revenue
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xl font-bold text-[#0b172a]"
+                    >
+                        Track MRR
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        See subscription performance at a glance.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- KPI card: Active Subscriptions -->
+                <div
+                class="absolute right-0 top-[28%] hidden w-[205px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="repeat-2"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Active Subscriptions
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Monitor recurring customers in one place.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- KPI card: Failed Payments -->
+                <div
+                class="absolute bottom-[14%] left-[2%] hidden w-[210px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="triangle-alert"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Payment Issues
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Spot failed payments quickly.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- KPI card: Top Content -->
+                <div
+                class="absolute bottom-[2%] right-[3%] hidden w-[210px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="trophy"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Top Paid Content
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Find what generates the most revenue.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Connector lines -->
+                <div
+                class="pointer-events-none absolute left-[22%] top-[19%] hidden h-px w-[15%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute right-[20%] top-[35%] hidden h-px w-[15%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[21%] left-[22%] hidden h-px w-[15%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[9%] right-[21%] hidden h-px w-[15%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+            </div>
+
+
+            <!-- COPY -->
+            <div class="max-w-[560px] lg:ml-auto">
+
+                <!-- Eyebrow -->
+                <div
+                class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                <i
+                    data-lucide="bar-chart-3"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+
+                <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Orders &amp; Revenue
+                </span>
+                </div>
+
+                <!-- Heading -->
+                <h2
+                id="orders-revenue-heading"
+                class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]"
+                >
+                See What’s Selling.
+                <span class="italic text-[#70bf22]">
+                    Know What’s Working.
+                </span>
+                </h2>
+
+                <!-- Description -->
+                <p
+                class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600"
+                >
+                Track purchases, subscriptions, payments, and top-performing premium
+                content from one WordPress dashboard.
+                </p>
+
+                <!-- Feature bullets -->
+                <div class="mt-9 space-y-6">
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Track Every Order
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Keep purchases and payment statuses organized.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Monitor Recurring Revenue
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Follow subscriptions and recurring revenue at a glance.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Spot Payment Issues
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Identify failed or incomplete payments quickly.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Find Your Best Content
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        See which premium content generates revenue.
+                    </p>
+                    </div>
+                </div>
+
+                </div>
+
+                <!-- Value card -->
+                <div
+                class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5"
+                >
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="line-chart"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <div>
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Clear numbers. Better decisions.
+                    </p>
+
+                    <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                    Understand how your premium content is performing.
+                    </p>
+                </div>
+                </div>
+
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Feature 05 — Customer Access -->
+        <section
+        id="customer-access"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="customer-access-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <div
+            class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32"
+            >
+
+            <!-- COPY -->
+            <div class="max-w-[560px]">
+
+                <!-- Eyebrow -->
+                <div
+                class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                <i
+                    data-lucide="users"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+
+                <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Customer Access
+                </span>
+                </div>
+
+                <!-- Heading -->
+                <h2
+                id="customer-access-heading"
+                class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]"
+                >
+                From Payment to Access.
+                <span class="italic text-[#70bf22]">
+                    Automatically.
+                </span>
+                </h2>
+
+                <!-- Description -->
+                <p
+                class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600"
+                >
+                Keep access in sync so customers can purchase, log in, return, and
+                manage their subscription without manual work.
+                </p>
+
+                <!-- Feature bullets -->
+                <div class="mt-9 space-y-6">
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Automatic Access
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Unlock protected content after successful payment.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Returning Customer Login
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Let customers come back and access what they purchased.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Subscription-Aware Access
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Keep premium content available while subscriptions remain active.
+                    </p>
+                    </div>
+                </div>
+
+                <!-- Bullet -->
+                <div class="flex items-start gap-4">
+                    <div
+                    class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                    <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <h3
+                        class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                    >
+                        Self-Service Management
+                    </h3>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                        Let subscribers manage billing and account access themselves.
+                    </p>
+                    </div>
+                </div>
+
+                </div>
+
+                <!-- Value card -->
+                <div
+                class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5"
+                >
+                <div
+                    class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="key-round"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <div>
+                    <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                    Less admin work. Better customer experience.
+                    </p>
+
+                    <p
+                    class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                    >
+                    Keep access aligned with purchases and subscriptions.
+                    </p>
+                </div>
+                </div>
+
+            </div>
+
+
+            <!-- VISUAL -->
+            <div class="relative mx-auto w-full max-w-[780px] lg:mx-0">
+
+                <!-- Soft glow -->
+                <div
+                class="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/[0.07] blur-[85px]"
+                aria-hidden="true"
+                ></div>
+
+                <!-- Decorative dots -->
+                <div
+                class="pointer-events-none absolute -right-5 bottom-[10%] -z-10 hidden h-36 w-36 opacity-40 lg:block"
+                aria-hidden="true"
+                style="
+                    background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+                    background-size: 14px 14px;
+                "
+                ></div>
+
+                <!-- Main screenshot -->
+                <div
+                class="relative mx-auto w-[74%] overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.12)] sm:w-[70%]"
+                >
+                <img
+                    src="/assets/postgate-access-management.png"
+                    alt="PostGate customer access management settings for roles and post-purchase redirects"
+                    class="block h-auto w-full"
+                    loading="lazy"
+                />
+                </div>
+
+
+                <!-- Floating card: Automatic Access -->
+                <div
+                class="absolute left-0 top-[12%] hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="key-round"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Automatic Access
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Grant access after successful payment.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Role-Based Access -->
+                <div
+                class="absolute right-0 top-[26%] hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="user-check"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Role-Based Access
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Control which user roles receive access.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Subscription Sync -->
+                <div
+                class="absolute bottom-[20%] left-[2%] hidden w-[215px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="refresh-cw"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Subscription Sync
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Keep permissions aligned with active plans.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Floating card: Self-Service -->
+                <div
+                class="absolute bottom-[4%] right-[2%] hidden w-[220px] rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_18px_50px_rgba(15,23,42,0.10)] sm:block"
+                >
+                <div class="flex items-start gap-3">
+                    <div
+                    class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="settings-2"
+                        class="h-5 w-5 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+
+                    <div>
+                    <p
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                    >
+                        Self-Service Management
+                    </p>
+
+                    <p
+                        class="mt-1 font-['Inter'] text-xs leading-5 text-slate-500"
+                    >
+                        Let customers manage billing and access.
+                    </p>
+                    </div>
+                </div>
+                </div>
+
+
+                <!-- Connector lines -->
+                <div
+                class="pointer-events-none absolute left-[20%] top-[20%] hidden h-px w-[16%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute right-[20%] top-[34%] hidden h-px w-[16%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[27%] left-[20%] hidden h-px w-[16%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+                <div
+                class="pointer-events-none absolute bottom-[11%] right-[20%] hidden h-px w-[16%] border-t border-dashed border-[#70bf22]/70 lg:block"
+                aria-hidden="true"
+                ></div>
+
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+        <!-- Secondary Features -->
+        <section
+        id="more-features"
+        class="bg-slate-50/60 py-24 sm:py-28 lg:py-32"
+        aria-labelledby="more-features-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                More Built In
+            </p>
+
+            <h2
+                id="more-features-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Everything You Need to
+                <span class="italic text-[#70bf22]">
+                Monetize WordPress Content
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                From previews and payments to customer communication and developer
+                tools, PostGate keeps the paid-content workflow inside WordPress.
+            </p>
+
+            </div>
+
+
+            <!-- Feature grid -->
+            <div
+            class="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+            >
+
+            <!-- SEO-Friendly Previews -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="scan-text"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                SEO-Friendly Previews
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Keep part of your content public using paragraph or word-based
+                previews before the paywall.
+                </p>
+            </article>
+
+
+            <!-- Sandbox Testing -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="flask-conical"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Sandbox Testing
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Test Checkout, subscriptions, webhooks, and content access before
+                accepting live payments.
+                </p>
+            </article>
+
+
+            <!-- Paywall Templates -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="panel-top"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Customizable Paywalls
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Choose Compact or Classic layouts and customize messages, buttons,
+                badges, and surrounding content.
+                </p>
+            </article>
+
+
+            <!-- Emails -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="mail"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Customer Emails
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Send order confirmations and subscriber content updates without
+                adding another plugin.
+                </p>
+            </article>
+
+
+            <!-- Billing Portal -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="wallet-cards"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Stripe Billing Portal
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Let subscribers update billing details, view invoices, and manage
+                subscriptions securely through Stripe.
+                </p>
+            </article>
+
+
+            <!-- Webhooks -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="webhook"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Automatic Payment Events
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Verified Stripe webhooks keep purchases, subscriptions, refunds,
+                and access changes in sync.
+                </p>
+            </article>
+
+
+            <!-- Flexible Content Types -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="layers-3"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Flexible Content Types
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Protect posts, pages, supported custom post types, categories,
+                taxonomies, or your entire website.
+                </p>
+            </article>
+
+
+            <!-- Developer Friendly -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="code-2"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Developer Friendly
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Extend PostGate with template overrides, WordPress hooks, REST API
+                endpoints, roles, and capabilities.
+                </p>
+            </article>
+
+            </div>
+
+
+            <!-- Bottom CTA -->
+            <div class="mt-12 text-center">
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-6 font-['Inter'] text-sm font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+            >
+                Explore PostGate on WordPress.org
+
+                <i
+                data-lucide="arrow-up-right"
+                class="h-4 w-4"
+                aria-hidden="true"
+                ></i>
+            </a>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- How PostGate Works -->
+        <section
+        id="how-it-works"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="how-it-works-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                How It Works
+            </p>
+
+            <h2
+                id="how-it-works-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Start Selling Premium Content in
+                <span class="italic text-[#70bf22]">
+                Three Simple Steps
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                Connect Stripe, choose what to protect, and publish your paywall.
+                PostGate handles the rest of the access flow.
+            </p>
+
+            </div>
+
+
+            <!-- Steps -->
+            <div class="relative mt-16">
+
+            <!-- Connector line -->
+            <div
+                class="pointer-events-none absolute left-[16.5%] right-[16.5%] top-10 hidden border-t border-dashed border-[#70bf22]/40 lg:block"
+                aria-hidden="true"
+            ></div>
+
+            <div class="grid gap-8 lg:grid-cols-3">
+
+                <!-- Step 01 -->
+                <article class="relative text-center">
+
+                <!-- Number -->
+                <div
+                    class="relative z-10 mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-[#b1ea03]/30 bg-white shadow-[0_12px_35px_rgba(15,23,42,0.08)]"
+                >
+                    <div
+                    class="flex h-14 w-14 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="plug-zap"
+                        class="h-7 w-7 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+                </div>
+
+                <p
+                    class="mt-6 font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Step 01
+                </p>
+
+                <h3
+                    class="mt-2 font-['Lora'] text-2xl font-semibold text-[#0b172a]"
+                >
+                    Connect Stripe
+                </h3>
+
+                <p
+                    class="mx-auto mt-3 max-w-sm font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Connect your Stripe account and sync the products and prices
+                    you want to sell.
+                </p>
+
+                </article>
+
+
+                <!-- Step 02 -->
+                <article class="relative text-center">
+
+                <!-- Number -->
+                <div
+                    class="relative z-10 mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-[#b1ea03]/30 bg-white shadow-[0_12px_35px_rgba(15,23,42,0.08)]"
+                >
+                    <div
+                    class="flex h-14 w-14 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="shield-check"
+                        class="h-7 w-7 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+                </div>
+
+                <p
+                    class="mt-6 font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Step 02
+                </p>
+
+                <h3
+                    class="mt-2 font-['Lora'] text-2xl font-semibold text-[#0b172a]"
+                >
+                    Protect Your Content
+                </h3>
+
+                <p
+                    class="mx-auto mt-3 max-w-sm font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Choose the site, category, post, page, or Gutenberg block you
+                    want to protect.
+                </p>
+
+                </article>
+
+
+                <!-- Step 03 -->
+                <article class="relative text-center">
+
+                <!-- Number -->
+                <div
+                    class="relative z-10 mx-auto flex h-20 w-20 items-center justify-center rounded-full border border-[#b1ea03]/30 bg-white shadow-[0_12px_35px_rgba(15,23,42,0.08)]"
+                >
+                    <div
+                    class="flex h-14 w-14 items-center justify-center rounded-full bg-[#b1ea03]/15"
+                    >
+                    <i
+                        data-lucide="badge-dollar-sign"
+                        class="h-7 w-7 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+                    </div>
+                </div>
+
+                <p
+                    class="mt-6 font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]"
+                >
+                    Step 03
+                </p>
+
+                <h3
+                    class="mt-2 font-['Lora'] text-2xl font-semibold text-[#0b172a]"
+                >
+                    Publish &amp; Start Selling
+                </h3>
+
+                <p
+                    class="mx-auto mt-3 max-w-sm font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                    Publish your paywall and let visitors purchase, subscribe, or
+                    log in to access premium content.
+                </p>
+
+                </article>
+
+            </div>
+            </div>
+
+
+            <!-- CTA -->
+            <div class="mt-14 text-center">
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 font-['Inter'] text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+            >
+                Get PostGate Free
+
+                <i
+                data-lucide="arrow-right"
+                class="h-5 w-5"
+                aria-hidden="true"
+                ></i>
+            </a>
+
+            <p
+                class="mt-4 font-['Inter'] text-sm text-slate-500"
+            >
+                Free to install. No license required.
+            </p>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Use Cases -->
+        <section
+        id="use-cases"
+        class="bg-slate-50/60 py-24 sm:py-28 lg:py-32"
+        aria-labelledby="use-cases-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                Built for Different Business Models
+            </p>
+
+            <h2
+                id="use-cases-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Monetize Content
+                <span class="italic text-[#70bf22]">
+                Your Audience Already Values
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                PostGate works for creators and publishers who want to sell premium
+                content without turning WordPress into a complex membership platform.
+            </p>
+
+            </div>
+
+
+            <!-- Use case grid -->
+            <div
+            class="mt-16 grid gap-5 md:grid-cols-2 xl:grid-cols-5"
+            >
+
+            <!-- Publishers -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="newspaper"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Publishers
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Put premium reports, analysis, or selected articles behind a flexible paywall.
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Premium articles
+                </span>
+
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Subscriptions
+                </span>
+                </div>
+            </article>
+
+
+            <!-- Bloggers -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="pen-line"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Bloggers
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Sell in-depth guides, tutorials, research, and exclusive posts directly.
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Paid posts
+                </span>
+
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    One-time access
+                </span>
+                </div>
+            </article>
+
+
+            <!-- Creators -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="sparkles"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Creators
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Create exclusive content tiers without moving your audience to another platform.
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Exclusive content
+                </span>
+
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Recurring revenue
+                </span>
+                </div>
+            </article>
+
+
+            <!-- Courses -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="graduation-cap"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Courses &amp; Education
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Gate lessons, resources, tutorials, or educational series using WordPress content.
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Lessons
+                </span>
+
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Content series
+                </span>
+                </div>
+            </article>
+
+
+            <!-- Niche Sites -->
+            <article
+                class="group rounded-2xl border border-slate-200 bg-white p-7 transition duration-300 hover:-translate-y-1 hover:border-[#b1ea03]/60 hover:shadow-[0_20px_50px_rgba(15,23,42,0.08)]"
+            >
+                <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-[#b1ea03]/12"
+                >
+                <i
+                    data-lucide="layers-3"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <h3
+                class="mt-6 font-['Lora'] text-xl font-semibold text-[#0b172a]"
+                >
+                Niche Websites
+                </h3>
+
+                <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Monetize directories, research libraries, industry insights, or specialized resources.
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Research
+                </span>
+
+                <span
+                    class="rounded-full bg-slate-100 px-3 py-1 font-['Inter'] text-xs font-medium text-slate-600"
+                >
+                    Premium resources
+                </span>
+                </div>
+            </article>
+
+            </div>
+
+
+            <!-- Bottom positioning -->
+            <div
+            class="mx-auto mt-12 flex max-w-3xl items-start gap-4 rounded-2xl border border-[#b1ea03]/20 bg-[#b1ea03]/[0.06] p-6 sm:items-center"
+            >
+            <div
+                class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm"
+            >
+                <i
+                data-lucide="circle-dollar-sign"
+                class="h-6 w-6 text-[#70bf22]"
+                aria-hidden="true"
+                ></i>
+            </div>
+
+            <div>
+                <p
+                class="font-['Inter'] text-base font-semibold text-[#0b172a]"
+                >
+                You decide what stays free — and what becomes premium.
+                </p>
+
+                <p
+                class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500"
+                >
+                Monetize a single block, selected content, an entire category, or your whole website.
+                </p>
+            </div>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Why PostGate -->
+        <section
+        id="why-postgate"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="why-postgate-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                Why PostGate
+            </p>
+
+            <h2
+                id="why-postgate-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Monetize Content Without the
+                <span class="italic text-[#70bf22]">
+                Membership Complexity
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                PostGate is built for selling access to WordPress content directly —
+                without turning your site into a full e-commerce or membership system.
+            </p>
+
+            </div>
+
+
+            <!-- Comparison -->
+            <div
+            class="mx-auto mt-16 max-w-5xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.08)]"
+            >
+
+            <!-- Header -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200 bg-slate-50/70"
+            >
+                <div class="p-5 sm:p-6"></div>
+
+                <div
+                class="border-l border-slate-200 bg-[#b1ea03]/10 p-5 text-center sm:p-6"
+                >
+                <div
+                    class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="lock-keyhole"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <p
+                    class="mt-3 font-['Lora'] text-lg font-semibold text-[#0b172a]"
+                >
+                    PostGate
+                </p>
+                </div>
+
+                <div
+                class="border-l border-slate-200 p-5 text-center sm:p-6"
+                >
+                <div
+                    class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="boxes"
+                    class="h-5 w-5 text-slate-500"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <p
+                    class="mt-3 font-['Lora'] text-lg font-semibold text-[#0b172a]"
+                >
+                    Traditional Stack
+                </p>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    Sell a single article
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <i
+                    data-lucide="check"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-label="Yes"
+                ></i>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Often requires setup
+                </span>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    Protect individual Gutenberg blocks
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <i
+                    data-lucide="check"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-label="Yes"
+                ></i>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Usually page-level
+                </span>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    One-time payments
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <i
+                    data-lucide="check"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-label="Yes"
+                ></i>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Depends on stack
+                </span>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    Recurring subscriptions
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <i
+                    data-lucide="check"
+                    class="h-5 w-5 text-[#70bf22]"
+                    aria-label="Yes"
+                ></i>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Yes
+                </span>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr] border-b border-slate-200"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    WooCommerce required
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm font-semibold text-[#579b18]"
+                >
+                    No
+                </span>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Often
+                </span>
+                </div>
+            </div>
+
+
+            <!-- Row -->
+            <div
+                class="grid grid-cols-[1.25fr_1fr_1fr]"
+            >
+                <div class="p-5 sm:p-6">
+                <p
+                    class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                >
+                    Full membership system required
+                </p>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 bg-[#b1ea03]/[0.04] p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm font-semibold text-[#579b18]"
+                >
+                    No
+                </span>
+                </div>
+
+                <div
+                class="flex items-center justify-center border-l border-slate-200 p-5 sm:p-6"
+                >
+                <span
+                    class="font-['Inter'] text-sm text-slate-500"
+                >
+                    Usually
+                </span>
+                </div>
+            </div>
+
+            </div>
+
+
+            <!-- Positioning statement -->
+            <div
+            class="mx-auto mt-10 max-w-3xl text-center"
+            >
+            <p
+                class="font-['Lora'] text-2xl font-semibold leading-9 text-[#0b172a]"
+            >
+                Use a membership platform when you need a membership platform.
+                <span class="text-[#70bf22]">
+                Use PostGate when you simply want to sell content.
+                </span>
+            </p>
+
+            <p
+                class="mx-auto mt-4 max-w-2xl font-['Inter'] text-sm leading-6 text-slate-500"
+            >
+                PostGate focuses on paywalls, premium content, payments, and access —
+                without requiring you to rebuild the rest of your WordPress workflow.
+            </p>
+            </div>
+
+
+            <!-- CTA -->
+            <div class="mt-10 text-center">
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 font-['Inter'] text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+            >
+                Get PostGate Free
+
+                <i
+                data-lucide="arrow-right"
+                class="h-5 w-5"
+                aria-hidden="true"
+                ></i>
+            </a>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Pricing -->
+        <section
+        id="pricing"
+        class="bg-slate-50/60 py-24 sm:py-28 lg:py-32"
+        aria-labelledby="pricing-heading"
+        >
+        <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                Simple Pricing
+            </p>
+
+            <h2
+                id="pricing-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Start Free.
+                <span class="italic text-[#70bf22]">
+                Pay Only When You Earn.
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                Install PostGate for free and start monetizing without a recurring
+                plugin license.
+            </p>
+
+            </div>
+
+
+            <!-- Pricing card -->
+            <div
+            class="mx-auto mt-16 max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.08)]"
+            >
+
+            <div class="grid lg:grid-cols-[1.05fr_0.95fr]">
+
+                <!-- Main pricing -->
+                <div class="p-8 sm:p-10 lg:p-12">
+
+                <div
+                    class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2"
+                >
+                    <i
+                    data-lucide="sparkles"
+                    class="h-4 w-4 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+
+                    <span
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.12em] text-[#579b18]"
+                    >
+                    PostGate Free
+                    </span>
+                </div>
+
+                <div class="mt-7 flex items-end gap-3">
+                    <span
+                    class="font-['Lora'] text-6xl font-semibold tracking-[-0.05em] text-[#0b172a]"
+                    >
+                    $0
+                    </span>
+
+                    <span
+                    class="pb-2 font-['Inter'] text-sm text-slate-500"
+                    >
+                    to install
+                    </span>
+                </div>
+
+                <p
+                    class="mt-5 max-w-xl font-['Inter'] text-base leading-7 text-slate-600"
+                >
+                    No recurring PostGate license fee. Use the plugin, connect Stripe,
+                    and start selling premium content.
+                </p>
+
+                <!-- Main bullets -->
+                <div class="mt-8 space-y-4">
+
+                    <div class="flex items-start gap-3">
+                    <div
+                        class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                        <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                        ></i>
+                    </div>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        No monthly PostGate subscription
+                    </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                    <div
+                        class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                        <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                        ></i>
+                    </div>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        Full access to PostGate’s core monetization features
+                    </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                    <div
+                        class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                        <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                        ></i>
+                    </div>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        One-time payments and subscriptions
+                    </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                    <div
+                        class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]"
+                    >
+                        <i
+                        data-lucide="check"
+                        class="h-3.5 w-3.5 text-white"
+                        aria-hidden="true"
+                        ></i>
+                    </div>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        Stripe-powered checkout and subscription management
+                    </p>
+                    </div>
+
+                </div>
+
+                <!-- CTA -->
+                <a
+                    href="https://wordpress.org/plugins/postgate/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mt-9 inline-flex min-h-14 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 font-['Inter'] text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+                >
+                    Get PostGate Free
+
+                    <i
+                    data-lucide="arrow-right"
+                    class="h-5 w-5"
+                    aria-hidden="true"
+                    ></i>
+                </a>
+
+                </div>
+
+
+                <!-- Transaction model -->
+                <div
+                class="border-t border-slate-200 bg-[#b1ea03]/[0.05] p-8 sm:p-10 lg:border-l lg:border-t-0 lg:p-12"
+                >
+
+                <div
+                    class="flex h-12 w-12 items-center justify-center rounded-xl bg-white shadow-sm"
+                >
+                    <i
+                    data-lucide="badge-percent"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                    ></i>
+                </div>
+
+                <h3
+                    class="mt-6 font-['Lora'] text-2xl font-semibold text-[#0b172a]"
+                >
+                    5% platform fee
+                </h3>
+
+                <p
+                    class="mt-3 font-['Inter'] text-sm leading-6 text-slate-600"
+                >
+                    PostGate charges a 5% fee only on successful transactions processed
+                    through the plugin.
+                </p>
+
+                <div
+                    class="mt-7 rounded-2xl border border-[#b1ea03]/20 bg-white p-5"
+                >
+                    <p
+                    class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.1em] text-slate-400"
+                    >
+                    Example
+                    </p>
+
+                    <div class="mt-4 space-y-3">
+
+                    <div class="flex items-center justify-between gap-5">
+                        <span
+                        class="font-['Inter'] text-sm text-slate-500"
+                        >
+                        Content sale
+                        </span>
+
+                        <span
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                        >
+                        $20.00
+                        </span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-5">
+                        <span
+                        class="font-['Inter'] text-sm text-slate-500"
+                        >
+                        PostGate fee
+                        </span>
+
+                        <span
+                        class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                        >
+                        $1.00
+                        </span>
+                    </div>
+
+                    <div
+                        class="border-t border-slate-200 pt-3"
+                    >
+                        <div class="flex items-center justify-between gap-5">
+                        <span
+                            class="font-['Inter'] text-sm font-semibold text-[#0b172a]"
+                        >
+                            You keep
+                        </span>
+
+                        <span
+                            class="font-['Inter'] text-lg font-bold text-[#579b18]"
+                        >
+                            $19.00*
+                        </span>
+                        </div>
+                    </div>
+
+                    </div>
+
+                    <p
+                    class="mt-4 font-['Inter'] text-xs leading-5 text-slate-400"
+                    >
+                    *Before Stripe processing fees.
+                    </p>
+                </div>
+
+
+                <!-- Reassurance -->
+                <div class="mt-7 space-y-4">
+
+                    <div class="flex items-start gap-3">
+                    <i
+                        data-lucide="circle-check"
+                        class="mt-0.5 h-5 w-5 shrink-0 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        No PostGate fee when you make no sale
+                    </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                    <i
+                        data-lucide="circle-check"
+                        class="mt-0.5 h-5 w-5 shrink-0 text-[#70bf22]"
+                        aria-hidden="true"
+                    ></i>
+
+                    <p
+                        class="font-['Inter'] text-sm leading-6 text-slate-600"
+                    >
+                        Stripe processing fees apply separately
+                    </p>
+                    </div>
+
+                </div>
+
+                </div>
+
+            </div>
+            </div>
+
+
+            <!-- Bottom message -->
+            <div class="mx-auto mt-10 max-w-2xl text-center">
+            <p
+                class="font-['Lora'] text-xl font-semibold text-[#0b172a]"
+            >
+                PostGate succeeds when your content succeeds.
+            </p>
+
+            <p
+                class="mt-3 font-['Inter'] text-sm leading-6 text-slate-500"
+            >
+                Start experimenting with premium content without committing to another
+                recurring software bill.
+            </p>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- FAQ -->
+        <section
+        id="faq"
+        class="bg-white py-24 sm:py-28 lg:py-32"
+        aria-labelledby="faq-heading"
+        >
+        <div class="mx-auto max-w-[1180px] px-6 lg:px-10 xl:px-12">
+
+            <!-- Intro -->
+            <div class="mx-auto max-w-3xl text-center">
+
+            <p
+                class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]"
+            >
+                Frequently Asked Questions
+            </p>
+
+            <h2
+                id="faq-heading"
+                class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]"
+            >
+                Everything You Need to Know
+                <span class="italic text-[#70bf22]">
+                Before You Start
+                </span>
+            </h2>
+
+            <p
+                class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600"
+            >
+                Quick answers about paywalls, Stripe, subscriptions, access control,
+                and selling premium content with WordPress.
+            </p>
+
+            </div>
+
+
+            <!-- FAQ list -->
+            <div class="mx-auto mt-16 max-w-4xl space-y-4">
+
+            <!-- FAQ 01 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+                open
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    What is a WordPress paywall plugin?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    A WordPress paywall plugin restricts access to selected content
+                    until a visitor meets an access condition, such as purchasing the
+                    content, subscribing, or logging in. PostGate lets you apply those
+                    rules to anything from an entire site to an individual Gutenberg block.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 02 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Can I sell individual articles on WordPress with PostGate?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    Yes. You can assign a one-time Stripe product to a post and let
+                    visitors purchase access to that specific piece of content without
+                    requiring a recurring membership.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 03 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Does PostGate support recurring subscriptions?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    Yes. PostGate supports Stripe subscription products, so you can
+                    offer recurring plans alongside one-time purchases and keep access
+                    synchronized with subscription status.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 04 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Can I protect only part of a WordPress post?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    Yes. PostGate can protect individual Gutenberg blocks, which lets
+                    you keep part of an article public while placing premium sections
+                    behind a paywall or login requirement.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 05 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Does PostGate require WooCommerce?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    No. PostGate connects directly with Stripe, so you can sell access
+                    to premium content without installing WooCommerce or building a
+                    traditional shopping-cart workflow.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 06 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    How does PostGate work with Stripe?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    You connect your Stripe account to PostGate and sync the products
+                    and prices you want to use. Customers complete payment through
+                    Stripe, while PostGate handles the WordPress-side access flow.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 07 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Can visitors preview content before paying?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    Yes. You can expose a preview based on paragraphs or words before
+                    displaying the paywall, allowing visitors and search engines to
+                    access selected public content.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 08 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Can I test PostGate before accepting real payments?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    Yes. PostGate provides a sandbox mode so you can test products,
+                    checkout flows, subscriptions, access rules, and Stripe events
+                    before switching to live payments.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 09 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    How much does PostGate cost?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    PostGate is free to install and does not require a recurring
+                    plugin license. A 5% PostGate platform fee applies to successful
+                    transactions, while Stripe processing fees are charged separately.
+                </p>
+                </div>
+            </details>
+
+
+            <!-- FAQ 10 -->
+            <details
+                class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"
+            >
+                <summary
+                class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"
+                >
+                <span
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl"
+                >
+                    Is PostGate a full membership plugin?
+                </span>
+
+                <span
+                    class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"
+                >
+                    <i
+                    data-lucide="plus"
+                    class="h-4 w-4 text-[#0b172a]"
+                    aria-hidden="true"
+                    ></i>
+                </span>
+                </summary>
+
+                <div class="px-6 pb-6 sm:px-7 sm:pb-7">
+                <p
+                    class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600"
+                >
+                    PostGate is primarily a content monetization and paywall plugin.
+                    It supports recurring subscriptions and customer access, but it is
+                    designed for publishers and creators who want to sell content
+                    without building a larger membership system.
+                </p>
+                </div>
+            </details>
+
+            </div>
+
+
+            <!-- Still have questions -->
+            <div
+            class="mx-auto mt-10 flex max-w-4xl flex-col items-center justify-between gap-5 rounded-2xl border border-[#b1ea03]/20 bg-[#b1ea03]/[0.06] p-6 text-center sm:flex-row sm:text-left"
+            >
+            <div class="flex items-center gap-4">
+                <div
+                class="hidden h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm sm:flex"
+                >
+                <i
+                    data-lucide="messages-square"
+                    class="h-6 w-6 text-[#70bf22]"
+                    aria-hidden="true"
+                ></i>
+                </div>
+
+                <div>
+                <p
+                    class="font-['Lora'] text-lg font-semibold text-[#0b172a]"
+                >
+                    Still have a question?
+                </p>
+
+                <p
+                    class="mt-1 font-['Inter'] text-sm text-slate-500"
+                >
+                    Visit the official plugin page for documentation and support.
+                </p>
+                </div>
+            </div>
+
+            <a
+                href="https://wordpress.org/plugins/postgate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 font-['Inter'] text-sm font-semibold text-[#0b172a] shadow-sm transition hover:border-[#b1ea03] hover:text-[#579b18]"
+            >
+                Visit WordPress.org
+
+                <i
+                data-lucide="arrow-up-right"
+                class="h-4 w-4"
+                aria-hidden="true"
+                ></i>
+            </a>
+            </div>
+
+        </div>
+        </section>
+
+        <!-- Final CTA -->
+<section
+  id="final-cta"
+  class="bg-white py-24 sm:py-28 lg:py-32"
+  aria-labelledby="final-cta-heading"
+>
+  <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+    <div
+      class="relative overflow-hidden rounded-[32px] border border-[#b1ea03]/20 bg-[#002e1e] px-6 py-16 text-center sm:px-10 sm:py-20 lg:px-16 lg:py-24"
+    >
+
+      <!-- Decorative glow -->
+      <div
+        class="pointer-events-none absolute left-1/2 top-1/2 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/10 blur-[100px]"
+        aria-hidden="true"
+      ></div>
+
+      <!-- Decorative dots -->
+      <div
+        class="pointer-events-none absolute -left-8 top-10 h-40 w-40 opacity-20"
+        aria-hidden="true"
+        style="
+          background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+          background-size: 14px 14px;
+        "
+      ></div>
+
+      <div
+        class="pointer-events-none absolute -right-8 bottom-10 h-40 w-40 opacity-20"
+        aria-hidden="true"
+        style="
+          background-image: radial-gradient(#b1ea03 1.4px, transparent 1.4px);
+          background-size: 14px 14px;
+        "
+      ></div>
+
+      <!-- Content -->
+      <div class="relative z-10 mx-auto max-w-3xl">
+
+        <!-- Eyebrow -->
+        <div
+          class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2"
+        >
+          <i
+            data-lucide="sparkles"
+            class="h-4 w-4 text-[#b1ea03]"
+            aria-hidden="true"
+          ></i>
+
+          <span
+            class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#b1ea03]"
+          >
+            Start Monetizing Today
+          </span>
+        </div>
+
+        <!-- Heading -->
+        <h2
+          id="final-cta-heading"
+          class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-white sm:text-5xl lg:text-[58px]"
+        >
+          Your Content Already Has Value.
+          <span class="italic text-[#b1ea03]">
+            Start Selling It.
+          </span>
+        </h2>
+
+        <!-- Copy -->
+        <p
+          class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-white/70"
+        >
+          Install PostGate for free, connect Stripe, and turn premium WordPress
+          content into one-time sales or recurring revenue.
+        </p>
+
+        <!-- CTA -->
+        <div
+          class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
+        >
+          <a
+            href="https://wordpress.org/plugins/postgate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 font-['Inter'] text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30"
+          >
+            Get PostGate Free
+
+            <i
+              data-lucide="arrow-right"
+              class="h-5 w-5"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <a
+            href="https://wordpress.org/plugins/postgate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex min-h-14 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-7 font-['Inter'] text-base font-semibold text-white transition hover:border-white/25 hover:bg-white/10 focus:outline-none focus:ring-4 focus:ring-white/10"
+          >
+            View on WordPress.org
+
+            <i
+              data-lucide="arrow-up-right"
+              class="h-5 w-5"
+              aria-hidden="true"
+            ></i>
+          </a>
+        </div>
+
+        <!-- Trust -->
+        <div
+          class="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-3"
+        >
+          <span
+            class="inline-flex items-center gap-2 font-['Inter'] text-sm text-white/60"
+          >
+            <i
+              data-lucide="circle-check"
+              class="h-4 w-4 text-[#b1ea03]"
+              aria-hidden="true"
+            ></i>
+
+            Free to install
+          </span>
+
+          <span
+            class="inline-flex items-center gap-2 font-['Inter'] text-sm text-white/60"
+          >
+            <i
+              data-lucide="circle-check"
+              class="h-4 w-4 text-[#b1ea03]"
+              aria-hidden="true"
+            ></i>
+
+            No recurring license
+          </span>
+
+          <span
+            class="inline-flex items-center gap-2 font-['Inter'] text-sm text-white/60"
+          >
+            <i
+              data-lucide="circle-check"
+              class="h-4 w-4 text-[#b1ea03]"
+              aria-hidden="true"
+            ></i>
+
+            Powered by Stripe
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+        
+    </main>
+<!-- Footer -->
+<footer
+  class="border-t border-white/10 bg-slate-950"
+  aria-labelledby="footer-heading"
+>
+  <h2 id="footer-heading" class="sr-only">
+    Footer
+  </h2>
+
+  <div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+
+    <!-- Main footer -->
+    <div
+      class="grid gap-12 py-16 sm:py-20 lg:grid-cols-[1.35fr_0.65fr_0.65fr_0.65fr]"
+    >
+
+      <!-- Brand -->
+      <div class="max-w-sm">
+
+        <a
+          href="/"
+          class="inline-flex items-center"
+          aria-label="PostGate home"
+        >
+          <img
+            src="/assets/postgate-logo.svg"
+            alt="PostGate"
+            class="h-10 w-auto"
+          />
+        </a>
+
+        <p
+          class="mt-5 font-['Inter'] text-sm leading-7 text-slate-400"
+        >
+          A flexible WordPress paywall and content monetization plugin for
+          creators, publishers, and businesses selling premium content with Stripe.
+        </p>
+
+        <!-- Social / external -->
+        <div class="mt-6 flex items-center gap-3">
+
+          <!-- WordPress.org -->
+          <a
+            href="https://wordpress.org/plugins/postgate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-400 transition hover:border-[#b1ea03]/50 hover:bg-[#b1ea03]/10 hover:text-[#b1ea03]"
+            aria-label="PostGate on WordPress.org"
+          >
+            <i
+              data-lucide="external-link"
+              class="h-4 w-4"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <!-- X -->
+          <a
+            href="#"
+            class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-400 transition hover:border-[#b1ea03]/50 hover:bg-[#b1ea03]/10 hover:text-[#b1ea03]"
+            aria-label="PostGate on X"
+          >
+            <i
+              data-lucide="twitter"
+              class="h-4 w-4"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            href="#"
+            class="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-slate-400 transition hover:border-[#b1ea03]/50 hover:bg-[#b1ea03]/10 hover:text-[#b1ea03]"
+            aria-label="QodeSphere on LinkedIn"
+          >
+            <i
+              data-lucide="linkedin"
+              class="h-4 w-4"
+              aria-hidden="true"
+            ></i>
+          </a>
+
+        </div>
+      </div>
+
+
+      <!-- Product -->
+      <div>
+        <h3
+          class="font-['Lora'] text-base font-semibold text-white"
+        >
+          Product
+        </h3>
+
+        <nav class="mt-5 flex flex-col gap-3">
+          <a
+            href="#features"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Features
+          </a>
+
+          <a
+            href="#how-it-works"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            How It Works
+          </a>
+
+          <a
+            href="#use-cases"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Use Cases
+          </a>
+
+          <a
+            href="#pricing"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Pricing
+          </a>
+        </nav>
+      </div>
+
+
+      <!-- Resources -->
+      <div>
+        <h3
+          class="font-['Lora'] text-base font-semibold text-white"
+        >
+          Resources
+        </h3>
+
+        <nav class="mt-5 flex flex-col gap-3">
+          <a
+            href="/docs/postgate/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Documentation
+          </a>
+
+          <a
+            href="https://wordpress.org/plugins/postgate/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            WordPress.org
+          </a>
+
+          <a
+            href="/blog/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Blog
+          </a>
+
+          <a
+            href="#faq"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            FAQ
+          </a>
+        </nav>
+      </div>
+
+
+      <!-- Company -->
+      <div>
+        <h3
+          class="font-['Lora'] text-base font-semibold text-white"
+        >
+          Company
+        </h3>
+
+        <nav class="mt-5 flex flex-col gap-3">
+          <a
+            href="/about/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            About QodeSphere
+          </a>
+
+          <a
+            href="/contact/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Contact
+          </a>
+
+          <a
+            href="/privacy-policy/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Privacy Policy
+          </a>
+
+          <a
+            href="/terms/"
+            class="font-['Inter'] text-sm text-slate-400 transition hover:text-[#b1ea03]"
+          >
+            Terms
+          </a>
+        </nav>
+      </div>
+
+    </div>
+
+
+    <!-- Bottom footer -->
+    <div
+      class="flex flex-col gap-4 border-t border-white/10 py-6 sm:flex-row sm:items-center sm:justify-between"
+    >
+
+      <!-- Copyright -->
+      <p
+        class="font-['Inter'] text-xs leading-5 text-slate-500"
+      >
+        © 2026 QodeSphere LLC. All rights reserved.
+      </p>
+
+      <!-- Trust -->
+      <div
+        class="flex flex-wrap items-center gap-x-5 gap-y-2"
+      >
+
+        <span
+          class="inline-flex items-center gap-2 font-['Inter'] text-xs text-slate-500"
+        >
+          <i
+            data-lucide="shield-check"
+            class="h-3.5 w-3.5 text-[#b1ea03]"
+            aria-hidden="true"
+          ></i>
+
+          Built for WordPress
+        </span>
+
+        <span
+          class="inline-flex items-center gap-2 font-['Inter'] text-xs text-slate-500"
+        >
+          <i
+            data-lucide="credit-card"
+            class="h-3.5 w-3.5 text-[#b1ea03]"
+            aria-hidden="true"
+          ></i>
+
+          Powered by Stripe
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+    <script src="../../assets/dist/js/postgate.js" defer></script>
+    <script src="../../assets/dist/js/lucide.min.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('postgate-video-modal');
+            const frame = document.getElementById('postgate-video-frame');
+            const openButtons = document.querySelectorAll('[data-video-open]');
+            const closeButtons = document.querySelectorAll('[data-video-close]');
+
+            const videoUrl =
+            'https://www.youtube.com/embed/wWsmUSYLOZE?autoplay=1&rel=0';
+
+            let lastFocusedElement = null;
+
+            const openModal = () => {
+            lastFocusedElement = document.activeElement;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            document.body.style.overflow = 'hidden';
+            frame.src = videoUrl;
+
+            const closeButton = modal.querySelector('[data-video-close]');
+            closeButton?.focus();
+            };
+
+            const closeModal = () => {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+
+            frame.src = '';
+            document.body.style.overflow = '';
+
+            lastFocusedElement?.focus();
+            };
+
+            openButtons.forEach((button) => {
+            button.addEventListener('click', openModal);
+            });
+
+            closeButtons.forEach((button) => {
+            button.addEventListener('click', closeModal);
+            });
+
+            document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toggle = document.getElementById('postgate-menu-toggle');
+            const menu = document.getElementById('postgate-mobile-menu');
+
+            if (!toggle || !menu) return;
+
+            toggle.addEventListener('click', () => {
+            const isOpen = !menu.classList.contains('hidden');
+
+            menu.classList.toggle('hidden');
+            toggle.setAttribute('aria-expanded', String(!isOpen));
+
+            const icon = toggle.querySelector('[data-lucide]');
+
+            if (icon) {
+                icon.setAttribute('data-lucide', isOpen ? 'menu' : 'x');
+
+                if (window.lucide) {
+                lucide.createIcons();
+                }
+            }
+            });
+
+            menu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                toggle.setAttribute('aria-expanded', 'false');
+
+                const icon = toggle.querySelector('[data-lucide]');
+
+                if (icon) {
+                icon.setAttribute('data-lucide', 'menu');
+
+                if (window.lucide) {
+                    lucide.createIcons();
+                }
+                }
+            });
+            });
+        });
+    </script>
+  </body>
+</html>
