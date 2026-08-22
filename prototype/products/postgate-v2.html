@@ -12,101 +12,126 @@
 	<!-- PostGate Header -->
 	<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
 		<div class="mx-auto flex h-20 max-w-[1440px] items-center justify-between px-6 lg:px-10 xl:px-12">
-			<!-- Logo -->
-			<a href="/" class="flex shrink-0 items-center gap-3" aria-label="PostGate home">
-				<!-- Replace with your real PostGate logo -->
-				<img src="../../assets/images/postgate-logo.png" alt="PostGate" class="h-10 w-auto" />
+
+			<!-- Brand -->
+			<a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="PostGate home">
+				<!-- PostGate icon -->
+				<img src="../../assets/images/postgate-logo.png" alt="" class="h-10 w-auto" aria-hidden="true" />
+
+				<!-- PostGate wordmark -->
+				<span class="font-['Lora'] text-[24px] font-semibold leading-none tracking-[-0.025em] text-[#002e1e]">
+					PostGate
+				</span>
 			</a>
 
-			<!-- Desktop navigation -->
+
+			<!-- Desktop Navigation -->
 			<nav class="hidden items-center gap-8 lg:flex" aria-label="Primary navigation">
-				<a href="#features" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+				<a href="#features"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
 					Features
 				</a>
 
-				<a href="#how-it-works" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+				<a href="#how-it-works"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
 					How It Works
 				</a>
 
-				<a href="#use-cases" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+				<a href="#use-cases"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
 					Use Cases
 				</a>
 
-				<a href="#pricing" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+				<a href="#pricing"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
 					Pricing
 				</a>
 
-				<a href="#faq" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]"> FAQ </a>
+				<a href="#faq"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+					FAQ
+				</a>
 
-				<a href="/docs/postgate/" class="text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
+				<a href="https://qodesphere.tawk.help/category/postgate-documentation" target="_blank"
+					class="font-['Inter'] text-sm font-medium text-slate-700 transition hover:text-[#70bf22]">
 					Docs
 				</a>
 			</nav>
 
-			<!-- Desktop actions -->
+
+			<!-- Desktop Actions -->
 			<div class="hidden items-center gap-3 lg:flex">
 				<a href="https://wordpress.org/plugins/postgate/" target="_blank" rel="noopener noreferrer"
-					class="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#b1ea03] px-5 text-sm font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30">
+					class="inline-flex min-h-11 items-center justify-center rounded-xl bg-[#b1ea03] px-5 font-['Inter'] text-sm font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30">
 					Get PostGate Free
 				</a>
 			</div>
 
-			<!-- Mobile menu button -->
+
+			<!-- Mobile Menu Button -->
 			<button type="button" id="postgate-menu-toggle"
 				class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 bg-white text-[#0b172a] transition hover:bg-slate-50 lg:hidden"
 				aria-label="Open navigation" aria-controls="postgate-mobile-menu" aria-expanded="false">
 				<i data-lucide="menu" class="h-5 w-5" aria-hidden="true"></i>
 			</button>
+
 		</div>
 
-		<!-- Mobile navigation -->
+
+		<!-- Mobile Navigation -->
 		<div id="postgate-mobile-menu" class="hidden border-t border-slate-200 bg-white lg:hidden">
 			<div class="mx-auto max-w-[1440px] px-6 py-5">
+
 				<nav class="flex flex-col gap-1" aria-label="Mobile navigation">
 					<a href="#features"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						Features
 					</a>
 
 					<a href="#how-it-works"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						How It Works
 					</a>
 
 					<a href="#use-cases"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						Use Cases
 					</a>
 
 					<a href="#pricing"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						Pricing
 					</a>
 
 					<a href="#faq"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						FAQ
 					</a>
 
-					<a href="/docs/postgate/"
-						class="rounded-lg px-3 py-3 text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
+					<a href="https://qodesphere.tawk.help/category/postgate-documentation"
+						class="rounded-lg px-3 py-3 font-['Inter'] text-base font-medium text-slate-700 transition hover:bg-slate-50 hover:text-[#70bf22]">
 						Docs
 					</a>
 				</nav>
 
+
+				<!-- Mobile Actions -->
 				<div class="mt-5 grid gap-3">
+
 					<a href="https://wordpress.org/plugins/postgate/" target="_blank" rel="noopener noreferrer"
-						class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 text-sm font-semibold text-[#0b172a]">
+						class="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-5 font-['Inter'] text-sm font-semibold text-[#0b172a]">
 						View on WordPress.org
 
 						<i data-lucide="external-link" class="h-4 w-4" aria-hidden="true"></i>
 					</a>
 
 					<a href="https://wordpress.org/plugins/postgate/" target="_blank" rel="noopener noreferrer"
-						class="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#b1ea03] px-5 text-sm font-semibold text-[#002e1e]">
+						class="inline-flex min-h-12 items-center justify-center rounded-xl bg-[#b1ea03] px-5 font-['Inter'] text-sm font-semibold text-[#002e1e]">
 						Get PostGate Free
 					</a>
+
 				</div>
+
 			</div>
 		</div>
 	</header>
@@ -115,7 +140,7 @@
 		<section class="relative overflow-hidden bg-white pt-10 sm:pt-12 lg:pt-14"
 			aria-labelledby="postgate-hero-heading">
 			<!-- Soft brand glow -->
-			<div class="pointer-events-none absolute left-1/2 top-[460px] -z-0 h-[620px] w-[920px] -translate-x-1/2 rounded-full bg-[#b1ea03]/[0.08] blur-[120px]"
+			<div class="pointer-events-none absolute left-1/2 top-[430px] -z-0 h-[700px] w-[1080px] -translate-x-1/2 rounded-[50%] bg-[#b1ea03]/[0.13] blur-[105px]"
 				aria-hidden="true"></div>
 
 			<div class="relative z-10 mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
@@ -196,7 +221,6 @@
 				</div>
 			</div>
 		</section>
-		<!-- PostGate Hero -->
 
 		<!-- VIDEO MODAL -->
 		<div id="postgate-video-modal"
@@ -228,11 +252,11 @@
 				<!-- Section intro -->
 				<div class="mx-auto max-w-3xl text-center">
 					<p class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.18em] text-[#70bf22]">
-						Built for WordPress
+						Built on Tools You Already Trust
 					</p>
 
 					<h2 id="postgate-trust-heading"
-						class="mt-3 font-['Lora'] text-3xl font-semibold tracking-[-0.025em] text-[#0b172a] sm:text-4xl">
+						class="mt-3 font-['Lora'] text-3xl font-semibold leading-[1.12] tracking-[-0.025em] text-[#0b172a] sm:text-4xl lg:text-[40px]">
 						Monetize Content Without Rebuilding Your Website
 					</h2>
 
@@ -324,691 +348,909 @@
 			</div>
 		</section>
 
-		<!-- Feature 01 — Content Protection -->
-		<section id="content-protection" class="bg-white py-24 sm:py-28 lg:py-32"
-			aria-labelledby="content-protection-heading">
+		<!-- =========================================================
+     	FEATURES
+		========================================================= -->
+		<section id="features" class="bg-white py-24 sm:py-28 lg:py-32" aria-labelledby="features-heading">
 			<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
-				<div class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32">
-					<!-- COPY -->
-					<div class="max-w-[560px]">
-						<!-- Eyebrow -->
-						<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
-							<i data-lucide="lock-keyhole" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
 
-							<span
-								class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
-								Content Protection
-							</span>
-						</div>
+				<!-- =============================================
+        		Section Header
+        		============================================== -->
+				<div class="mx-auto max-w-[900px] text-center">
 
-						<!-- Heading -->
-						<h2 id="content-protection-heading"
-							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]">
-							Protect Any Content,
-							<span class="italic text-[#70bf22]"> at Any Level </span>
-						</h2>
+					<p class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]">
+						Everything You Need to Monetize Content
+					</p>
 
-						<!-- Description -->
-						<p class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600">
-							Control what’s accessible and how users get access. From entire posts to individual
-							blocks — PostGate gives you total flexibility.
-						</p>
+					<h2 id="features-heading"
+						class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">
+						Powerful Tools to Turn WordPress Content Into
+						<span class="italic text-[#70bf22]">
+							Revenue
+						</span>
+					</h2>
 
-						<!-- Feature bullets -->
-						<div class="mt-9 space-y-6">
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
+					<p
+						class="mx-auto mt-6 max-w-[720px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+						Protect premium content, sell one-time access or subscriptions,
+						manage customers, and track revenue — all from the WordPress
+						workflow you already know.
+					</p>
+
+				</div>
+
+
+				<!-- =============================================
+        		Feature List
+        		============================================== -->
+				<div class="mt-20 sm:mt-24 lg:mt-28">
+
+					<!-- =================================================
+                 	FEATURE 01 — Content Protection
+            		================================================== -->
+					<article id="content-protection" class="scroll-mt-28" aria-labelledby="content-protection-heading">
+
+						<div class="grid items-center gap-14 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20 xl:gap-28">
+
+							<!-- COPY -->
+							<div class="max-w-[540px]">
+
+								<!-- Eyebrow -->
+								<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
+									<i data-lucide="lock-keyhole" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
+
+									<span
+										class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
+										Content Protection
+									</span>
 								</div>
 
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Site, category, post or block protection
-									</h3>
 
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Lock content exactly where it matters.
-									</p>
-								</div>
-							</div>
+								<!-- Feature Heading -->
+								<h3 id="content-protection-heading"
+									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
+									Protect Any Content,
+									<span class="italic text-[#70bf22]">
+										at Any Level
+									</span>
+								</h3>
 
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
 
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Multiple access methods
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Require payment, login, or inherit global rules.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Public or fully restricted
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Keep content open, gated, or completely private.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Built for Gutenberg
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Lock individual blocks without leaving the editor.
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Value card -->
-						<div
-							class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
-							<div
-								class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-								<i data-lucide="shield-check" class="h-6 w-6 text-[#70bf22]" aria-hidden="true"></i>
-							</div>
-
-							<div>
-								<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
-									Granular protection. Maximum flexibility.
+								<!-- Description -->
+								<p
+									class="mt-5 max-w-[500px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+									Control what visitors can access — from your entire
+									site to a single Gutenberg block.
 								</p>
 
-								<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-									Give your audience the right access to the right content.
-								</p>
-							</div>
-						</div>
-					</div>
 
-					<!-- SCREENSHOT -->
-					<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
-						<!-- Main screenshot -->
-						<div class="relative min-w-[360px] overflow-hidden">
-							<img src="../../assets/images/feature_01.webp"
-								alt="PostGate content protection settings in the WordPress editor"
-								class="block h-auto w-full" loading="lazy" />
+								<!-- Feature Bullets -->
+								<div class="mt-8 space-y-5">
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Site, category, post or block protection
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Lock content exactly where it matters.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Flexible access rules
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Require payment, login, or inherit broader rules.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Public or fully restricted
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Decide what stays free and what becomes premium.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Built for Gutenberg
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Protect individual blocks without leaving the editor.
+											</p>
+										</div>
+
+									</div>
+
+								</div>
+
+
+								<!-- Value Card -->
+								<div
+									class="mt-9 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
+
+									<div
+										class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+										<i data-lucide="shield-check" class="h-5 w-5 text-[#70bf22]"
+											aria-hidden="true"></i>
+									</div>
+
+									<div>
+										<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
+											Granular protection. Maximum flexibility.
+										</p>
+
+										<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
+											Give the right audience access to the right content.
+										</p>
+									</div>
+
+								</div>
+
+							</div>
+
+
+							<!-- SCREENSHOT -->
+							<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+								<img src="../../assets/images/feature_01.webp"
+									alt="PostGate content protection settings in the WordPress editor"
+									class="block h-auto w-full" loading="lazy" />
+							</div>
+
 						</div>
-					</div>
+
+					</article>
+
+					<!-- =================================================
+     				FEATURE 02 — Payments & Subscriptions
+					================================================== -->
+					<article id="payments-subscriptions"
+						class="mt-20 scroll-mt-28 border-t border-slate-100 pt-20 sm:mt-24 sm:pt-24 lg:mt-28 lg:pt-28"
+						aria-labelledby="payments-subscriptions-heading">
+						<div class="grid items-center gap-14 lg:grid-cols-[1.18fr_0.82fr] lg:gap-20 xl:gap-28">
+
+							<!-- SCREENSHOT -->
+							<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+								<img src="../../assets/images/feature_02.webp"
+									alt="PostGate Stripe product synchronization and pricing options"
+									class="block h-auto w-full" loading="lazy" />
+							</div>
+
+
+							<!-- COPY -->
+							<div class="max-w-[540px] lg:ml-auto">
+
+								<!-- Eyebrow -->
+								<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
+									<i data-lucide="circle-dollar-sign" class="h-4 w-4 text-[#70bf22]"
+										aria-hidden="true"></i>
+
+									<span
+										class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
+										Payments &amp; Subscriptions
+									</span>
+								</div>
+
+
+								<!-- Feature Heading -->
+								<h3 id="payments-subscriptions-heading"
+									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
+									Monetize Content
+									<span class="italic text-[#70bf22]">
+										Your Way
+									</span>
+								</h3>
+
+
+								<!-- Description -->
+								<p
+									class="mt-5 max-w-[500px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+									Offer one-time purchases or recurring subscriptions with Stripe
+									products assigned directly to your premium content.
+								</p>
+
+
+								<!-- Feature Bullets -->
+								<div class="mt-8 space-y-5">
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												One-Time Payments
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Sell individual access with flexible pricing.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Recurring Subscriptions
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Build recurring revenue with subscription plans.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Stripe-Powered Checkout
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Process payments through Stripe-hosted checkout.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Easy Product Assignment
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Choose which product unlocks each piece of content.
+											</p>
+										</div>
+
+									</div>
+
+								</div>
+
+
+								<!-- Value Card -->
+								<div
+									class="mt-9 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
+
+									<div
+										class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+										<i data-lucide="badge-dollar-sign" class="h-5 w-5 text-[#70bf22]"
+											aria-hidden="true"></i>
+									</div>
+
+									<div>
+										<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
+											Flexible pricing. Seamless experience.
+										</p>
+
+										<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
+											Give your audience more ways to pay for premium content.
+										</p>
+									</div>
+
+								</div>
+
+							</div>
+
+						</div>
+					</article>
+
+					<!-- =================================================
+     				FEATURE 03 — Paywall Experience
+					================================================== -->
+					<article id="paywall-experience"
+						class="mt-20 scroll-mt-28 border-t border-slate-100 pt-20 sm:mt-24 sm:pt-24 lg:mt-28 lg:pt-28"
+						aria-labelledby="paywall-experience-heading">
+						<div class="grid items-center gap-14 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20 xl:gap-28">
+
+							<!-- COPY -->
+							<div class="max-w-[540px]">
+
+								<!-- Eyebrow -->
+								<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
+									<i data-lucide="lock-keyhole" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
+
+									<span
+										class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
+										Paywall Experience
+									</span>
+								</div>
+
+
+								<!-- Feature Heading -->
+								<h3 id="paywall-experience-heading"
+									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
+									Turn Locked Content Into a
+									<span class="italic text-[#70bf22]">
+										Clear Path to Purchase
+									</span>
+								</h3>
+
+
+								<!-- Description -->
+								<p
+									class="mt-5 max-w-[500px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+									Let visitors preview premium content, choose how to access it,
+									and continue through a clear purchase or login flow.
+								</p>
+
+
+								<!-- Feature Bullets -->
+								<div class="mt-8 space-y-5">
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Content Preview
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Show enough content to build interest before the paywall.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Clear Purchase Options
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Present one-time purchases and subscriptions clearly.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Returning Customer Access
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Let existing customers log in and continue reading.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Customizable Experience
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Control paywall mode, preview type, and content limit.
+											</p>
+										</div>
+
+									</div>
+
+								</div>
+
+
+								<!-- Value Card -->
+								<div
+									class="mt-9 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
+
+									<div
+										class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+										<i data-lucide="shield-check" class="h-5 w-5 text-[#70bf22]"
+											aria-hidden="true"></i>
+									</div>
+
+									<div>
+										<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
+											Smooth access. Less friction.
+										</p>
+
+										<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
+											Keep the purchase experience focused on your content.
+										</p>
+									</div>
+
+								</div>
+
+							</div>
+
+
+							<!-- SCREENSHOT -->
+							<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+								<img src="../../assets/images/feature_03.webp"
+									alt="PostGate paywall on a WordPress article showing premium subscription options"
+									class="block h-auto w-full" loading="lazy" />
+							</div>
+
+						</div>
+					</article>
+
+					<!-- =================================================
+     				FEATURE 04 — Orders & Revenue
+					================================================== -->
+					<article id="orders-revenue"
+						class="mt-20 scroll-mt-28 border-t border-slate-100 pt-20 sm:mt-24 sm:pt-24 lg:mt-28 lg:pt-28"
+						aria-labelledby="orders-revenue-heading">
+						<div class="grid items-center gap-14 lg:grid-cols-[1.18fr_0.82fr] lg:gap-20 xl:gap-28">
+
+							<!-- SCREENSHOT -->
+							<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+								<img src="../../assets/images/feature_04.webp"
+									alt="PostGate orders screen showing customer purchases, payment types, amounts and statuses"
+									class="block h-auto w-full" loading="lazy" />
+							</div>
+
+
+							<!-- COPY -->
+							<div class="max-w-[540px] lg:ml-auto">
+
+								<!-- Eyebrow -->
+								<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
+									<i data-lucide="bar-chart-3" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
+
+									<span
+										class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
+										Orders &amp; Revenue
+									</span>
+								</div>
+
+
+								<!-- Feature Heading -->
+								<h3 id="orders-revenue-heading"
+									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
+									See What’s Selling.
+									<span class="italic text-[#70bf22]">
+										Know What’s Working.
+									</span>
+								</h3>
+
+
+								<!-- Description -->
+								<p
+									class="mt-5 max-w-[500px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+									Track orders, subscriptions, payment status, and your
+									best-performing premium content from one WordPress dashboard.
+								</p>
+
+
+								<!-- Feature Bullets -->
+								<div class="mt-8 space-y-5">
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Track Every Order
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Keep purchases and payment statuses organized.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Monitor Recurring Revenue
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Follow subscriptions and recurring revenue at a glance.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Spot Payment Issues
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Identify failed or incomplete payments quickly.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Find Your Best Content
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												See which premium content generates the most revenue.
+											</p>
+										</div>
+
+									</div>
+
+								</div>
+
+
+								<!-- Value Card -->
+								<div
+									class="mt-9 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
+
+									<div
+										class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+										<i data-lucide="line-chart" class="h-5 w-5 text-[#70bf22]"
+											aria-hidden="true"></i>
+									</div>
+
+									<div>
+										<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
+											Clear numbers. Better decisions.
+										</p>
+
+										<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
+											Understand how your premium content is performing.
+										</p>
+									</div>
+
+								</div>
+
+							</div>
+
+						</div>
+					</article>
+
+					<!-- =================================================
+     				FEATURE 05 — Customer Access
+					================================================== -->
+					<article id="customer-access"
+						class="mt-20 scroll-mt-28 border-t border-slate-100 pt-20 sm:mt-24 sm:pt-24 lg:mt-28 lg:pt-28"
+						aria-labelledby="customer-access-heading">
+						<div class="grid items-center gap-14 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20 xl:gap-28">
+
+							<!-- COPY -->
+							<div class="max-w-[540px]">
+
+								<!-- Eyebrow -->
+								<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
+									<i data-lucide="users" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
+
+									<span
+										class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
+										Customer Access
+									</span>
+								</div>
+
+
+								<!-- Feature Heading -->
+								<h3 id="customer-access-heading"
+									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
+									From Payment to Access.
+									<span class="italic text-[#70bf22]">
+										Automatically.
+									</span>
+								</h3>
+
+
+								<!-- Description -->
+								<p
+									class="mt-5 max-w-[500px] font-['Inter'] text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
+									Keep access synchronized with purchases and subscriptions so
+									customers can pay, return, and manage their access with less
+									manual work.
+								</p>
+
+
+								<!-- Feature Bullets -->
+								<div class="mt-8 space-y-5">
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Automatic Access
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Unlock protected content after successful payment.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Returning Customer Login
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Let customers return and access what they purchased.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Subscription-Aware Access
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Keep premium content available while subscriptions remain active.
+											</p>
+										</div>
+
+									</div>
+
+
+									<!-- Bullet -->
+									<div class="flex items-start gap-3.5">
+
+										<div
+											class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
+											<i data-lucide="check" class="h-3.5 w-3.5 text-white"
+												aria-hidden="true"></i>
+										</div>
+
+										<div>
+											<p
+												class="font-['Inter'] text-[15px] font-semibold leading-6 text-[#0b172a]">
+												Self-Service Management
+											</p>
+
+											<p class="mt-0.5 font-['Inter'] text-sm leading-6 text-slate-500">
+												Let subscribers manage their billing and subscription.
+											</p>
+										</div>
+
+									</div>
+
+								</div>
+
+
+								<!-- Value Card -->
+								<div
+									class="mt-9 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
+
+									<div
+										class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
+										<i data-lucide="key-round" class="h-5 w-5 text-[#70bf22]"
+											aria-hidden="true"></i>
+									</div>
+
+									<div>
+										<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
+											Less admin work. Better customer experience.
+										</p>
+
+										<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
+											Keep access aligned with purchases and subscriptions.
+										</p>
+									</div>
+
+								</div>
+
+							</div>
+
+
+							<!-- SCREENSHOT -->
+							<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
+								<img src="../../assets/images/feature_05.webp"
+									alt="PostGate customer access management settings for roles and post-purchase redirects"
+									class="block h-auto w-full" loading="lazy" />
+							</div>
+
+						</div>
+					</article>
 				</div>
 			</div>
 		</section>
 
-		<!-- Feature 02 — Payments & Subscriptions -->
-		<section id="payments-subscriptions" class="bg-white py-24 sm:py-28 lg:py-32"
-			aria-labelledby="payments-subscriptions-heading">
-			<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
-				<div class="grid items-center gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-24 xl:gap-32">
-					<!-- SCREENSHOT -->
-					<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
-						<div class="relative min-w-[360px] overflow-hidden">
-							<img src="../../assets/images/feature_02.webp"
-								alt="PostGate Stripe product synchronization and pricing options"
-								class="block h-auto w-full" loading="lazy" />
-						</div>
-					</div>
-
-					<!-- COPY -->
-					<div class="max-w-[560px] lg:ml-auto">
-						<!-- Eyebrow -->
-						<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
-							<i data-lucide="circle-dollar-sign" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
-
-							<span
-								class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
-								Payments &amp; Subscriptions
-							</span>
-						</div>
-
-						<!-- Heading -->
-						<h2 id="payments-subscriptions-heading"
-							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]">
-							Monetize Content
-							<span class="italic text-[#70bf22]"> Your Way </span>
-						</h2>
-
-						<!-- Description -->
-						<p class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600">
-							Offer one-time purchases or recurring subscriptions with products synced from Stripe and
-							assigned directly to your content.
-						</p>
-
-						<!-- Feature bullets -->
-						<div class="mt-9 space-y-6">
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										One-Time Payments
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Sell individual access with flexible pricing.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Recurring Subscriptions
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Build recurring revenue with monthly or yearly plans.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Stripe-Powered Checkout
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Secure payments handled through Stripe.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Easy Product Assignment
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Choose which product unlocks each piece of content.
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Value card -->
-						<div
-							class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
-							<div
-								class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-								<i data-lucide="badge-dollar-sign" class="h-6 w-6 text-[#70bf22]"
-									aria-hidden="true"></i>
-							</div>
-
-							<div>
-								<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
-									Flexible pricing. Seamless experience.
-								</p>
-
-								<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-									Give your audience options — and turn content into revenue.
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Feature 03 — Paywall Experience -->
-		<section id="paywall-experience" class="bg-white py-24 sm:py-28 lg:py-32"
-			aria-labelledby="paywall-experience-heading">
-			<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
-				<div class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32">
-					<!-- COPY -->
-					<div class="max-w-[560px]">
-						<!-- Eyebrow -->
-						<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
-							<i data-lucide="lock-keyhole" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
-
-							<span
-								class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
-								Paywall Experience
-							</span>
-						</div>
-
-						<!-- Heading -->
-						<h2 id="paywall-experience-heading"
-							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]">
-							Turn Locked Content Into a
-							<span class="italic text-[#70bf22]"> Clear Path to Purchase </span>
-						</h2>
-
-						<!-- Description -->
-						<p class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600">
-							Let visitors preview your content, choose how to access it, and continue without leaving
-							the reading experience.
-						</p>
-
-						<!-- Feature bullets -->
-						<div class="mt-9 space-y-6">
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Content Preview
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Show enough content to build interest.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Clear Purchase Options
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Present one-time or subscription choices clearly.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Returning Customer Access
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Let existing customers log in and continue reading.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Customizable Experience
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Control paywall mode, preview type, and content limit.
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Value card -->
-						<div
-							class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
-							<div
-								class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-								<i data-lucide="shield-check" class="h-6 w-6 text-[#70bf22]" aria-hidden="true"></i>
-							</div>
-
-							<div>
-								<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
-									Smooth access. Less friction.
-								</p>
-
-								<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-									Keep the paywall focused on your content and your audience.
-								</p>
-							</div>
-						</div>
-					</div>
-
-					<!-- SCREENSHOT -->
-					<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
-						<div class="relative min-w-[360px] overflow-hidden">
-							<img src="../../assets/images/feature_03.webp"
-								alt="PostGate paywall on a WordPress article showing premium subscription options"
-								class="block h-auto w-full" loading="lazy" />
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Feature 04 — Orders & Revenue -->
-		<section id="orders-revenue" class="bg-white py-24 sm:py-28 lg:py-32" aria-labelledby="orders-revenue-heading">
-			<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
-				<div class="grid items-center gap-16 lg:grid-cols-[1.2fr_0.8fr] lg:gap-24 xl:gap-32">
-					<!-- SCREENSHOT -->
-					<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
-						<div class="relative min-w-[360px] overflow-hidden">
-							<img src="../../assets/images/feature_04.webp"
-								alt="PostGate orders screen showing customer purchases, payment types, amounts and statuses"
-								class="block h-auto w-full" loading="lazy" />
-						</div>
-					</div>
-
-					<!-- COPY -->
-					<div class="max-w-[560px] lg:ml-auto">
-						<!-- Eyebrow -->
-						<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
-							<i data-lucide="bar-chart-3" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
-
-							<span
-								class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
-								Orders &amp; Revenue
-							</span>
-						</div>
-
-						<!-- Heading -->
-						<h2 id="orders-revenue-heading"
-							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]">
-							See What’s Selling.
-							<span class="italic text-[#70bf22]"> Know What’s Working. </span>
-						</h2>
-
-						<!-- Description -->
-						<p class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600">
-							Track purchases, subscriptions, payments, and top-performing premium content from one
-							WordPress dashboard.
-						</p>
-
-						<!-- Feature bullets -->
-						<div class="mt-9 space-y-6">
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Track Every Order
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Keep purchases and payment statuses organized.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Monitor Recurring Revenue
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Follow subscriptions and recurring revenue at a glance.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Spot Payment Issues
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Identify failed or incomplete payments quickly.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Find Your Best Content
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										See which premium content generates revenue.
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Value card -->
-						<div
-							class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
-							<div
-								class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-								<i data-lucide="line-chart" class="h-6 w-6 text-[#70bf22]" aria-hidden="true"></i>
-							</div>
-
-							<div>
-								<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
-									Clear numbers. Better decisions.
-								</p>
-
-								<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-									Understand how your premium content is performing.
-								</p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
-		<!-- Feature 05 — Customer Access -->
-		<section id="customer-access" class="bg-white py-24 sm:py-28 lg:py-32"
-			aria-labelledby="customer-access-heading">
-			<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
-				<div class="grid items-center gap-16 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24 xl:gap-32">
-					<!-- COPY -->
-					<div class="max-w-[560px]">
-						<!-- Eyebrow -->
-						<div class="inline-flex items-center gap-2 rounded-full bg-[#b1ea03]/10 px-4 py-2">
-							<i data-lucide="users" class="h-4 w-4 text-[#70bf22]" aria-hidden="true"></i>
-
-							<span
-								class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#579b18]">
-								Customer Access
-							</span>
-						</div>
-
-						<!-- Heading -->
-						<h2 id="customer-access-heading"
-							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl xl:text-[58px]">
-							From Payment to Access.
-							<span class="italic text-[#70bf22]"> Automatically. </span>
-						</h2>
-
-						<!-- Description -->
-						<p class="mt-6 max-w-[520px] font-['Inter'] text-lg leading-8 text-slate-600">
-							Keep access in sync so customers can purchase, log in, return, and manage their
-							subscription without manual work.
-						</p>
-
-						<!-- Feature bullets -->
-						<div class="mt-9 space-y-6">
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Automatic Access
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Unlock protected content after successful payment.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Returning Customer Login
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Let customers come back and access what they purchased.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Subscription-Aware Access
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Keep premium content available while subscriptions remain active.
-									</p>
-								</div>
-							</div>
-
-							<!-- Bullet -->
-							<div class="flex items-start gap-4">
-								<div
-									class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#70bf22]">
-									<i data-lucide="check" class="h-3.5 w-3.5 text-white" aria-hidden="true"></i>
-								</div>
-
-								<div>
-									<h3 class="font-['Inter'] text-base font-semibold text-[#0b172a]">
-										Self-Service Management
-									</h3>
-
-									<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-										Let subscribers manage billing and account access themselves.
-									</p>
-								</div>
-							</div>
-						</div>
-
-						<!-- Value card -->
-						<div
-							class="mt-10 flex items-center gap-4 rounded-2xl border border-[#b1ea03]/15 bg-[#b1ea03]/[0.06] p-5">
-							<div
-								class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white shadow-sm">
-								<i data-lucide="key-round" class="h-6 w-6 text-[#70bf22]" aria-hidden="true"></i>
-							</div>
-
-							<div>
-								<p class="font-['Inter'] text-sm font-semibold text-[#0b172a]">
-									Less admin work. Better customer experience.
-								</p>
-
-								<p class="mt-1 font-['Inter'] text-sm leading-6 text-slate-500">
-									Keep access aligned with purchases and subscriptions.
-								</p>
-							</div>
-						</div>
-					</div>
-
-					<!-- SCREENSHOT -->
-					<div class="relative mx-auto w-full max-w-[760px] lg:mx-0">
-						<div class="relative min-w-[360px] overflow-hidden">
-							<img src="../../assets/images/feature_05.webp"
-								alt="PostGate customer access management settings for roles and post-purchase redirects"
-								class="block h-auto w-full" loading="lazy" />
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
 
 		<!-- Secondary Features -->
 		<section id="more-features" class="bg-slate-50/60 py-24 sm:py-28 lg:py-32"
