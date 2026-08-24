@@ -9,120 +9,20 @@
  */
 ?>
 <!-- wp:html -->
-
-      <!-- FAQ Section -->
-      <section
-        id="faq"
-        class="relative overflow-hidden bg-[#f8faf9] py-20 sm:py-24"
-      >
-        <div class="relative mx-auto max-w-4xl px-6 lg:px-8">
-          <div class="text-center">
-            <span
-              class="inline-flex rounded-full border border-[#b1ea03]/30 bg-[#b1ea03]/10 px-4 py-2 font-['Inter'] text-sm font-bold uppercase tracking-[0.18em] text-[#002e1e]"
-            >
-              FAQ
-            </span>
-
-            <h2
-              class="mt-6 font-['Lora'] text-4xl font-bold tracking-tight text-[#002e1e] sm:text-5xl"
-            >
-              Questions before you start?
-            </h2>
-
-            <p class="mt-6 font-['Inter'] text-lg leading-8 text-[#5F6B66]">
-              Here are the most common questions about using PostGate to
-              monetize WordPress content.
-            </p>
-          </div>
-
-          <div class="mt-14 space-y-4">
-            <details
-              class="group rounded-3xl border border-gray-200 bg-white p-6 shadow-sm"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-6 font-['Lora'] text-xl font-bold text-[#002e1e]"
-              >
-                Can I sell individual posts?
-                <span class="text-[#b1ea03] transition group-open:rotate-45"
-                  >+</span
-                >
-              </summary>
-              <p class="mt-4 font-['Inter'] leading-7 text-[#5F6B66]">
-                Yes. PostGate lets you protect and sell individual posts, pages,
-                categories, taxonomies, your entire site, or specific Gutenberg
-                blocks.
-              </p>
-            </details>
-
-            <details
-              class="group rounded-3xl border border-gray-200 bg-white p-6 shadow-sm"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-6 font-['Lora'] text-xl font-bold text-[#002e1e]"
-              >
-                Do I need a membership plugin?
-                <span class="text-[#b1ea03] transition group-open:rotate-45"
-                  >+</span
-                >
-              </summary>
-              <p class="mt-4 font-['Inter'] leading-7 text-[#5F6B66]">
-                No. PostGate is built for content monetization without forcing
-                you to turn your website into a full membership platform.
-              </p>
-            </details>
-
-            <details
-              class="group rounded-3xl border border-gray-200 bg-white p-6 shadow-sm"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-6 font-['Lora'] text-xl font-bold text-[#002e1e]"
-              >
-                Does PostGate support subscriptions?
-                <span class="text-[#b1ea03] transition group-open:rotate-45"
-                  >+</span
-                >
-              </summary>
-              <p class="mt-4 font-['Inter'] leading-7 text-[#5F6B66]">
-                Yes. You can sell one-time access, subscriptions, or offer both
-                models depending on your content strategy.
-              </p>
-            </details>
-
-            <details
-              class="group rounded-3xl border border-gray-200 bg-white p-6 shadow-sm"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-6 font-['Lora'] text-xl font-bold text-[#002e1e]"
-              >
-                How are payments processed?
-                <span class="text-[#b1ea03] transition group-open:rotate-45"
-                  >+</span
-                >
-              </summary>
-              <p class="mt-4 font-['Inter'] leading-7 text-[#5F6B66]">
-                Payments are handled through Stripe Checkout. After payment
-                confirmation, PostGate automatically unlocks the protected
-                content.
-              </p>
-            </details>
-
-            <details
-              class="group rounded-3xl border border-gray-200 bg-white p-6 shadow-sm"
-            >
-              <summary
-                class="flex cursor-pointer list-none items-center justify-between gap-6 font-['Lora'] text-xl font-bold text-[#002e1e]"
-              >
-                Can I keep part of the content free for SEO?
-                <span class="text-[#b1ea03] transition group-open:rotate-45"
-                  >+</span
-                >
-              </summary>
-              <p class="mt-4 font-['Inter'] leading-7 text-[#5F6B66]">
-                Yes. You can show previews before the paywall, helping visitors
-                and search engines understand the value of your content.
-              </p>
-            </details>
-          </div>
-        </div>
-      </section>
+<section id="postgate-faq" class="bg-white py-24 sm:py-28 lg:py-32" aria-labelledby="postgate-faq-heading">
+	<div class="mx-auto max-w-[1180px] px-6 lg:px-10 xl:px-12">
+		<div class="mx-auto max-w-3xl text-center">
+			<p class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]">Frequently Asked Questions</p>
+			<h2 id="postgate-faq-heading" class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">Everything You Need to Know <span class="italic text-[#70bf22]">Before You Start</span></h2>
+			<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">Quick answers about paywalls, Stripe, subscriptions, access control, and selling premium content with WordPress.</p>
+		</div>
+		<div class="mx-auto mt-16 max-w-4xl space-y-4">
+			<details class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60" open><summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"><span class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl">What is a WordPress paywall plugin?</span><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"><i data-lucide="plus" class="h-4 w-4 text-[#0b172a]" aria-hidden="true"></i></span></summary><div class="px-6 pb-6 sm:px-7 sm:pb-7"><p class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600">A WordPress paywall plugin restricts access to selected content until a visitor meets an access condition, such as purchasing the content, subscribing, or logging in.</p></div></details>
+			<details class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"><span class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl">Can I sell individual articles on WordPress with PostGate?</span><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"><i data-lucide="plus" class="h-4 w-4 text-[#0b172a]" aria-hidden="true"></i></span></summary><div class="px-6 pb-6 sm:px-7 sm:pb-7"><p class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600">Yes. You can assign a one-time Stripe product to a post and let visitors purchase access to that specific piece of content.</p></div></details>
+			<details class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"><span class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl">Does PostGate support recurring subscriptions?</span><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"><i data-lucide="plus" class="h-4 w-4 text-[#0b172a]" aria-hidden="true"></i></span></summary><div class="px-6 pb-6 sm:px-7 sm:pb-7"><p class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600">Yes. PostGate supports Stripe subscription products, so you can offer recurring plans alongside one-time purchases.</p></div></details>
+			<details class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"><span class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl">Does PostGate require WooCommerce?</span><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"><i data-lucide="plus" class="h-4 w-4 text-[#0b172a]" aria-hidden="true"></i></span></summary><div class="px-6 pb-6 sm:px-7 sm:pb-7"><p class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600">No. PostGate connects directly with Stripe, so you can sell premium content without installing WooCommerce.</p></div></details>
+			<details class="group rounded-2xl border border-slate-200 bg-white transition hover:border-[#b1ea03]/60"><summary class="flex cursor-pointer list-none items-center justify-between gap-6 p-6 sm:p-7"><span class="font-['Lora'] text-lg font-semibold text-[#0b172a] sm:text-xl">How much does PostGate cost?</span><span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-100 transition group-open:rotate-45 group-open:bg-[#b1ea03]/15"><i data-lucide="plus" class="h-4 w-4 text-[#0b172a]" aria-hidden="true"></i></span></summary><div class="px-6 pb-6 sm:px-7 sm:pb-7"><p class="max-w-3xl font-['Inter'] text-sm leading-7 text-slate-600">PostGate is free to install and has no recurring license. A 5% platform fee applies only to successful transactions.</p></div></details>
+		</div>
+	</div>
+</section>
 <!-- /wp:html -->

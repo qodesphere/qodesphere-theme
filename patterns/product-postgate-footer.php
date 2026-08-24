@@ -9,101 +9,95 @@
  */
 ?>
 <!-- wp:html -->
-<footer class="relative overflow-hidden bg-[#001f15] py-16 text-white">
-	<div class="mx-auto max-w-7xl px-6 lg:px-8">
-		<div class="grid gap-12 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
-			<div>
-				<a href="#" class="flex items-center gap-3 no-underline hover:no-underline">
-					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/postgate-logo.png' ) ); ?>" alt="PostGate"
-						class="h-11 w-11 rounded-xl" />
-					<div>
-						<span class="block font-['Lora'] text-xl font-bold leading-none text-white">
-							PostGate
-						</span>
-						<span class="font-['Inter'] text-xs text-white/55">
-							WordPress Content Monetization Plugin
-						</span>
-					</div>
+<footer class="border-t border-slate-200 bg-slate-100/70" aria-labelledby="footer-heading">
+	<h2 id="footer-heading" class="sr-only">Footer</h2>
+	<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+		<div class="grid gap-12 py-16 sm:py-20 lg:grid-cols-[1.35fr_0.65fr_0.65fr_0.65fr]">
+			<div class="max-w-sm">
+				<a href="/" class="inline-flex items-center gap-2.5" aria-label="PostGate home">
+					<img src="<?php echo esc_url( get_theme_file_uri( 'assets/images/postgate-logo.png' ) ); ?>" alt="" class="h-10 w-auto" aria-hidden="true" />
+					<span class="font-['Lora'] text-[24px] font-semibold leading-none tracking-[-0.025em] text-[#002e1e]">PostGate</span>
 				</a>
-
-				<p class="mt-6 max-w-sm font-['Inter'] text-sm leading-7 text-white/60">
-					The most flexible content monetization plugin for WordPress.
-					Protect sites, categories, posts, pages, or blocks — and sell
-					access with Stripe.
-				</p>
+				<p class="mt-5 font-['Inter'] text-sm leading-7 text-slate-600">A flexible WordPress paywall and content monetization plugin for creators, publishers, and businesses selling premium content with Stripe.</p>
 			</div>
-
 			<div>
-				<h3 class="font-['Inter'] text-sm font-bold uppercase tracking-[0.18em] text-[#b1ea03]">
-					Product
-				</h3>
-				<ul class="mt-5 space-y-3 font-['Inter'] text-sm text-white/60">
-					<li>
-						<a href="#features" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Features</a>
-					</li>
-					<li>
-						<a href="#how-it-works" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">How It
-							Works</a>
-					</li>
-					<li>
-						<a href="#use-cases" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Use Cases</a>
-					</li>
-					<li>
-						<a href="#faq" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">FAQ</a>
-					</li>
-				</ul>
+				<h3 class="font-['Lora'] text-base font-semibold text-[#0b172a]">Product</h3>
+				<nav class="mt-5 flex flex-col gap-3"><a href="#postgate-features" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Features</a><a href="#postgate-how-it-works" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">How It Works</a><a href="#postgate-use-cases" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Use Cases</a><a href="#postgate-pricing" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Pricing</a></nav>
 			</div>
-
 			<div>
-				<h3 class="font-['Inter'] text-sm font-bold uppercase tracking-[0.18em] text-[#b1ea03]">
-					Resources
-				</h3>
-				<ul class="mt-5 space-y-3 font-['Inter'] text-sm text-white/60">
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Documentation</a>
-					</li>
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Support</a>
-					</li>
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Changelog</a>
-					</li>
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">WordPress.org</a>
-					</li>
-				</ul>
+				<h3 class="font-['Lora'] text-base font-semibold text-[#0b172a]">Resources</h3>
+				<nav class="mt-5 flex flex-col gap-3"><a href="https://qodesphere.tawk.help/category/postgate-documentation" target="_blank" rel="noopener noreferrer" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Documentation</a><a href="https://wordpress.org/plugins/postgate/" target="_blank" rel="noopener noreferrer" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">WordPress.org</a><a href="/blog/" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Blog</a><a href="#postgate-faq" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">FAQ</a></nav>
 			</div>
-
 			<div>
-				<h3 class="font-['Inter'] text-sm font-bold uppercase tracking-[0.18em] text-[#b1ea03]">
-					Legal
-				</h3>
-				<ul class="mt-5 space-y-3 font-['Inter'] text-sm text-white/60">
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Privacy Policy</a>
-					</li>
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Terms</a>
-					</li>
-					<li>
-						<a href="#" class="transition hover:text-[#b1ea03] no-underline hover:no-underline">Contact</a>
-					</li>
-				</ul>
+				<h3 class="font-['Lora'] text-base font-semibold text-[#0b172a]">Company</h3>
+				<nav class="mt-5 flex flex-col gap-3"><a href="/about/" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">About QodeSphere</a><a href="/contact/" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Contact</a><a href="/privacy-policy/" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Privacy Policy</a><a href="/terms/" class="font-['Inter'] text-sm text-slate-600 transition hover:text-[#579b18]">Terms</a></nav>
 			</div>
 		</div>
-
-		<div class="mt-14 flex flex-col gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:justify-between">
-			<p class="font-['Inter'] text-sm text-white/50">
-				© 2026 PostGate. Built for WordPress creators.
-			</p>
-
-			<div class="flex items-center gap-4 text-white/55">
-				<a href="/" aria-label="QodeSphere Home"
-					class="transition hover:text-[#b1ea03] no-underline hover:no-underline">
-					<i data-lucide="house" class="h-5 w-5"></i>
-				</a>
-			</div>
-		</div>
+		<div class="flex flex-col gap-4 border-t border-slate-200 py-6 sm:flex-row sm:items-center sm:justify-between"><p class="font-['Inter'] text-xs leading-5 text-slate-500">© 2026 QodeSphere LLC. All rights reserved.</p><div class="flex flex-wrap items-center gap-x-5 gap-y-2"><span class="inline-flex items-center gap-2 font-['Inter'] text-xs text-slate-500"><i data-lucide="shield-check" class="h-3.5 w-3.5 text-[#70bf22]" aria-hidden="true"></i>Built for WordPress</span><span class="inline-flex items-center gap-2 font-['Inter'] text-xs text-slate-500"><i data-lucide="credit-card" class="h-3.5 w-3.5 text-[#70bf22]" aria-hidden="true"></i>Powered by Stripe</span></div></div>
 	</div>
 </footer>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+	const modal = document.getElementById("postgate-video-modal");
+	const frame = document.getElementById("postgate-video-frame");
+	const openButtons = document.querySelectorAll("[data-video-open]");
+	const closeButtons = document.querySelectorAll("[data-video-close]");
+	const videoUrl = "https://www.youtube.com/embed/wWsmUSYLOZE?autoplay=1&rel=0";
+	let lastFocusedElement = null;
+	if (modal && frame) {
+		const openModal = () => {
+			lastFocusedElement = document.activeElement;
+			modal.classList.remove("hidden");
+			modal.classList.add("flex");
+			document.body.style.overflow = "hidden";
+			frame.src = videoUrl;
+		};
+		const closeModal = () => {
+			modal.classList.add("hidden");
+			modal.classList.remove("flex");
+			frame.src = "";
+			document.body.style.overflow = "";
+			if (lastFocusedElement) {
+				lastFocusedElement.focus();
+			}
+		};
+		openButtons.forEach((button) => button.addEventListener("click", openModal));
+		closeButtons.forEach((button) => button.addEventListener("click", closeModal));
+		document.addEventListener("keydown", (event) => {
+			if (event.key === "Escape" && !modal.classList.contains("hidden")) {
+				closeModal();
+			}
+		});
+	}
+	const toggle = document.getElementById("postgate-menu-toggle");
+	const menu = document.getElementById("postgate-mobile-menu");
+	if (toggle && menu) {
+		toggle.addEventListener("click", () => {
+			const isOpen = !menu.classList.contains("hidden");
+			menu.classList.toggle("hidden");
+			toggle.setAttribute("aria-expanded", String(!isOpen));
+			const icon = toggle.querySelector("[data-lucide]");
+			if (icon) {
+				icon.setAttribute("data-lucide", isOpen ? "menu" : "x");
+				if (window.lucide) {
+					window.lucide.createIcons();
+				}
+			}
+		});
+		menu.querySelectorAll("a").forEach((link) => {
+			link.addEventListener("click", () => {
+				menu.classList.add("hidden");
+				toggle.setAttribute("aria-expanded", "false");
+				const icon = toggle.querySelector("[data-lucide]");
+				if (icon) {
+					icon.setAttribute("data-lucide", "menu");
+					if (window.lucide) {
+						window.lucide.createIcons();
+					}
+				}
+			});
+		});
+	}
+});
+</script>
 <!-- /wp:html -->

@@ -1,0 +1,25 @@
+<?php
+/**
+ * Title: Product PostGate Final CTA
+ * Slug: qodesphere/product-postgate-final-cta
+ * Description: PostGate landing final call-to-action.
+ * Categories: qodesphere-products
+ * Keywords: postgate, product, landing, cta
+ * Inserter: true
+ */
+?>
+<!-- wp:html -->
+<section id="postgate-final-cta" class="bg-white pb-24 sm:pb-28 lg:pb-32" aria-labelledby="postgate-final-cta-heading">
+	<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
+		<div class="relative overflow-hidden rounded-[32px] border border-[#b1ea03]/20 bg-[#002e1e] px-6 py-16 text-center sm:px-10 sm:py-20 lg:px-16 lg:py-24">
+			<div class="pointer-events-none absolute left-1/2 top-1/2 h-[520px] w-[520px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#b1ea03]/10 blur-[100px]" aria-hidden="true"></div>
+			<div class="relative z-10 mx-auto max-w-3xl">
+				<div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2"><span class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.14em] text-[#b1ea03]">Start Monetizing Today</span></div>
+				<h2 id="postgate-final-cta-heading" class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-white sm:text-5xl lg:text-[58px]">Your Content Already Has Value. <span class="italic text-[#b1ea03]">Start Selling It.</span></h2>
+				<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-white/70">Install PostGate for free, connect Stripe, and turn premium WordPress content into one-time sales or recurring revenue.</p>
+				<div class="mt-10 flex justify-center"><a href="https://wordpress.org/plugins/postgate/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-[#b1ea03] px-7 font-['Inter'] text-base font-semibold text-[#002e1e] transition hover:bg-[#9fd800] focus:outline-none focus:ring-4 focus:ring-[#b1ea03]/30 sm:w-auto" data-analytics-event="click" data-analytics-location="final-cta" data-analytics-name="Get PostGate Free">Get PostGate Free<i data-lucide="arrow-right" class="h-5 w-5" aria-hidden="true"></i></a></div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- /wp:html -->

@@ -15,13 +15,15 @@
 <!-- /wp:html -->
 
 <!-- wp:pattern {"slug":"qodesphere/product-postgate-hero"} /-->
-<!-- wp:pattern {"slug":"qodesphere/product-postgate-problem"} /-->
-<!-- wp:pattern {"slug":"qodesphere/product-postgate-solution"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-trust"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-core-features"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-more-features"} /-->
 <!-- wp:pattern {"slug":"qodesphere/product-postgate-how-it-works"} /-->
-<!-- wp:pattern {"slug":"qodesphere/product-postgate-features"} /-->
 <!-- wp:pattern {"slug":"qodesphere/product-postgate-use-cases"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-why-postgate"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-pricing"} /-->
 <!-- wp:pattern {"slug":"qodesphere/product-postgate-faq"} /-->
-<!-- wp:pattern {"slug":"qodesphere/product-postgate-download"} /-->
+<!-- wp:pattern {"slug":"qodesphere/product-postgate-final-cta"} /-->
 
 <!-- wp:html -->
 </main>
