@@ -8,7 +8,7 @@
 		"dev:postgate": "tailwindcss -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --watch",
 		"build:css": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/dist/css/theme.css --minify",
 		"build:css:postgate": "tailwindcss -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --minify",
-		"build:js": "mkdir -p ./assets/dist/js && terser ./assets/src/js/navigation.js --compress --mangle --output ./assets/dist/js/navigation.js",
+		"build:js": "mkdir -p ./assets/dist/js && terser ./assets/src/js/theme.js --compress --mangle --output ./assets/dist/js/theme.js",
 		"build:js:postgate": "mkdir -p ./assets/dist/js && terser ./assets/src/js/postgate.js --compress --mangle --output ./assets/dist/js/postgate.js",
 		"build:fonts": "mkdir -p ./assets/dist/fonts && cp ./assets/src/fonts/*.woff2 ./assets/dist/fonts/",
 		"build:icons": "mkdir -p ./assets/dist/icons && cp ./assets/src/icons/lucide-sprite.svg ./assets/dist/icons/lucide-sprite.svg",

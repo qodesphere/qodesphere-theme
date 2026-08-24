@@ -84,22 +84,16 @@ function qodesphere_enqueue_scripts() {
 			true
 		);
 
-		wp_add_inline_script(
-			'qodesphere-lucide',
-			'if (window.lucide) { if (document.readyState === "loading") { document.addEventListener("DOMContentLoaded", function () { window.lucide.createIcons(); }); } else { window.lucide.createIcons(); } }',
-			'after'
-		);
-
 		$lucide_deps[] = 'qodesphere-lucide';
 	}
 
-	$script_path = 'assets/dist/js/navigation.js';
+	$script_path = 'assets/dist/js/theme.js';
 
 	if ( file_exists( get_theme_file_path( $script_path ) ) ) {
 		wp_enqueue_script(
-			'qodesphere-navigation',
+			'qodesphere-theme-js',
 			get_theme_file_uri( $script_path ),
-			array(),
+			$lucide_deps,
 			qodesphere_asset_version( $script_path ),
 			true
 		);
