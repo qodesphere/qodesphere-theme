@@ -30,10 +30,9 @@
 				class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
 				<summary class="font-semibold text-navy flex items-center justify-between select-none">
 					Is PostGate really free?
-					<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
-						aria-hidden="true">
-						<use href="#qs-icon-chevron-down"></use>
-					</svg>
+					<i data-lucide="chevron-down"
+						class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
+						aria-hidden="true"></i>
 				</summary>
 				<p class="text-text-secondary text-sm mt-4">Yes. PostGate is 100% free to download and use from
 					WordPress.org. You only pay standard Stripe payment processing fees (2.9% + $0.30 per transaction).
@@ -46,10 +45,9 @@
 				class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
 				<summary class="font-semibold text-navy flex items-center justify-between select-none">
 					Can I use both one-time purchases and subscriptions?
-					<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
-						aria-hidden="true">
-						<use href="#qs-icon-chevron-down"></use>
-					</svg>
+					<i data-lucide="chevron-down"
+						class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
+						aria-hidden="true"></i>
 				</summary>
 				<p class="text-text-secondary text-sm mt-4">Absolutely. PostGate supports both one-time purchases and
 					recurring subscriptions on the same site. You can offer premium articles, courses, and
@@ -62,10 +60,9 @@
 				class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
 				<summary class="font-semibold text-navy flex items-center justify-between select-none">
 					Will it hurt my SEO?
-					<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
-						aria-hidden="true">
-						<use href="#qs-icon-chevron-down"></use>
-					</svg>
+					<i data-lucide="chevron-down"
+						class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
+						aria-hidden="true"></i>
 				</summary>
 				<p class="text-text-secondary text-sm mt-4">No. PostGate includes SEO-friendly preview modes. You can
 					show teasers or paragraph previews to search engines and social media while protecting premium
@@ -78,10 +75,9 @@
 				class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
 				<summary class="font-semibold text-navy flex items-center justify-between select-none">
 					Is my customer data secure?
-					<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
-						aria-hidden="true">
-						<use href="#qs-icon-chevron-down"></use>
-					</svg>
+					<i data-lucide="chevron-down"
+						class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
+						aria-hidden="true"></i>
 				</summary>
 				<p class="text-text-secondary text-sm mt-4">Yes. Stripe handles all payment processing with PCI
 					compliance. Your customer data stays in your WordPress database. No third-party storage, no data
@@ -94,10 +90,9 @@
 				class="border border-border-light rounded-lg p-6 cursor-pointer group open:bg-background transition-colors">
 				<summary class="font-semibold text-navy flex items-center justify-between select-none">
 					Can I customize the paywall design?
-					<svg class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
-						aria-hidden="true">
-						<use href="#qs-icon-chevron-down"></use>
-					</svg>
+					<i data-lucide="chevron-down"
+						class="qs-icon h-5 w-5 text-text-secondary group-open:rotate-180 transition-transform"
+						aria-hidden="true"></i>
 				</summary>
 				<p class="text-text-secondary text-sm mt-4">Yes. PostGate includes customizable paywall templates and
 					full template override support. Match your brand colors, typography, and messaging perfectly.</p>

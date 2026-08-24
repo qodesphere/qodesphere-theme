@@ -76,27 +76,27 @@ What it does:
 ## Conventions
 
 - Class naming:
-  - Custom component classes are prefixed with `.qs-`.
-  - Utility-first classes are used in markup when block controls are insufficient.
+    - Custom component classes are prefixed with `.qs-`.
+    - Utility-first classes are used in markup when block controls are insufficient.
 - Token source of truth:
-  - `theme.json` is canonical for design tokens (colors, typography, spacing, radius, shadows).
-  - Tailwind mirrors these tokens for developer ergonomics.
+    - `theme.json` is canonical for design tokens (colors, typography, spacing, radius, shadows).
+    - Tailwind mirrors these tokens for developer ergonomics.
 - Conflict prevention:
-  - Prefer native block supports first (spacing, color, typography, radius).
-  - Use Tailwind utilities only for patterns/components that cannot be expressed cleanly via block supports.
-  - Keep component-level CSS in `@layer components`; keep helper utilities in `@layer utilities`.
+    - Prefer native block supports first (spacing, color, typography, radius).
+    - Use Tailwind utilities only for patterns/components that cannot be expressed cleanly via block supports.
+    - Keep component-level CSS in `@layer components`; keep helper utilities in `@layer utilities`.
 - Visual consistency:
-  - Headings use `Lora`; body/UI uses `Inter`.
-  - Primary CTA copy baseline is `Contact Us`.
-  - Reuse preset tokens from `theme.json` before introducing new values.
+    - Headings use `Lora`; body/UI uses `Inter`.
+    - Primary CTA copy baseline is `Contact Us`.
+    - Reuse preset tokens from `theme.json` before introducing new values.
 - Icons:
-  - Lucide uses an SVG sprite at `assets/src/icons/lucide-sprite.svg`, copied to `assets/dist/icons/`.
-  - Use with `<svg class="qs-icon"><use href="#qs-icon-arrow-right"></use></svg>`.
+    - Lucide uses `data-lucide` placeholders rendered by `window.lucide.createIcons()`.
+    - Use with `<i data-lucide="arrow-right" class="qs-icon" aria-hidden="true"></i>`.
 
-  ## References:
-  - https://www.greenhouse.com/
+    ## References:
+    - https://www.greenhouse.com/
 
-  <!-- Begin Brevo Form -->
+    <!-- Begin Brevo Form -->
 
 <!-- START - We recommend to place the below code in head tag of your website html  -->
 

@@ -37,13 +37,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><svg
-								class="qs-icon h-5 w-5 text-red-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M18 6 6 18"></path>
-								<path d="m6 6 12 12"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><i
+								data-lucide="x" class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 
@@ -64,13 +59,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><svg
-								class="qs-icon h-5 w-5 text-red-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M18 6 6 18"></path>
-								<path d="m6 6 12 12"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><i
+								data-lucide="x" class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 
@@ -91,13 +81,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><svg
-								class="qs-icon h-5 w-5 text-red-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M18 6 6 18"></path>
-								<path d="m6 6 12 12"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-100"><i
+								data-lucide="x" class="qs-icon h-5 w-5 text-red-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 
@@ -122,12 +107,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><svg
-								class="qs-icon h-5 w-5 text-green-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M20 6 9 17l-5-5"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><i
+								data-lucide="check" class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 
@@ -148,12 +129,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><svg
-								class="qs-icon h-5 w-5 text-green-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M20 6 9 17l-5-5"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><i
+								data-lucide="check" class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 
@@ -174,12 +151,8 @@
 				<!-- wp:group {"className":"flex gap-4","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group flex gap-4"><!-- wp:html -->
 					<div class="flex-shrink-0">
-						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><svg
-								class="qs-icon h-5 w-5 text-green-600" aria-hidden="true" fill="none"
-								stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-								viewBox="0 0 24 24">
-								<path d="M20 6 9 17l-5-5"></path>
-							</svg></div>
+						<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-100"><i
+								data-lucide="check" class="qs-icon h-5 w-5 text-green-600" aria-hidden="true"></i></div>
 					</div>
 					<!-- /wp:html -->
 

@@ -195,59 +195,6 @@ function qodesphere_enqueue_editor_styles() {
 add_action( 'enqueue_block_assets', 'qodesphere_enqueue_editor_styles' );
 
 /**
- * Returns the Lucide SVG sprite markup.
- */
-function qodesphere_get_lucide_sprite() {
-	static $sprite = null;
-
-	if ( null !== $sprite ) {
-		return $sprite;
-	}
-
-	$sprite_path = get_theme_file_path( 'assets/dist/icons/lucide-sprite.svg' );
-
-	if ( ! file_exists( $sprite_path ) ) {
-		$sprite = '';
-		return $sprite;
-	}
-
-	$contents = file_get_contents( $sprite_path ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents
-	$sprite = false !== $contents ? trim( $contents ) : '';
-
-	return $sprite;
-}
-
-/**
- * Prints the Lucide sprite once in document body.
- */
-function qodesphere_print_lucide_sprite() {
-	$sprite = qodesphere_get_lucide_sprite();
-
-	if ( '' === $sprite ) {
-		return;
-	}
-
-	echo '<div class="qs-lucide-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;">';
-	echo $sprite; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
-	echo '</div>';
-}
-add_action( 'wp_body_open', 'qodesphere_print_lucide_sprite' );
-
-/**
- * Prints the Lucide sprite in the block editor footer.
- */
-function qodesphere_print_lucide_sprite_in_editor() {
-	$screen = get_current_screen();
-
-	if ( ! $screen || ! method_exists( $screen, 'is_block_editor' ) || ! $screen->is_block_editor() ) {
-		return;
-	}
-
-	qodesphere_print_lucide_sprite();
-}
-add_action( 'admin_footer', 'qodesphere_print_lucide_sprite_in_editor' );
-
-/**
  * Registers theme pattern categories for inserter organization.
  */
 function qodesphere_register_pattern_categories() {

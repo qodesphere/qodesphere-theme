@@ -31,10 +31,8 @@
 					<!-- wp:group {"className":"mb-3 flex items-center gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 					<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 						<span
-							class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-								class="qs-icon h-5 w-5" aria-hidden="true">
-								<use href="#qs-icon-clock"></use>
-							</svg></span>
+							class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+								data-lucide="clock" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 						<!-- /wp:html -->
 
 						<!-- wp:heading {"className":"text-xl font-semibold text-navy"} -->
@@ -65,10 +63,8 @@
 					<!-- wp:group {"className":"mb-3 flex items-center gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 					<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 						<span
-							class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-								class="qs-icon h-5 w-5" aria-hidden="true">
-								<use href="#qs-icon-map-pin"></use>
-							</svg></span>
+							class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+								data-lucide="map-pin" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 						<!-- /wp:html -->
 
 						<!-- wp:heading {"className":"text-xl font-semibold text-navy"} -->

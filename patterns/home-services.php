@@ -36,10 +36,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-wrench"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="wrench" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
@@ -61,10 +59,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-layout-template"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="layout-template" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
@@ -85,10 +81,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-gauge"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="gauge" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
@@ -109,10 +103,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-shopping-cart"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="shopping-cart" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
@@ -133,10 +125,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-life-buoy"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="life-buoy" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->
@@ -157,10 +147,8 @@
 				<!-- wp:group {"className":"mb-3 flex items-center gap-3","layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-3 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-compass"></use>
-						</svg></span>
+						class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="compass" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"level":3,"className":"qs-h3 text-xl"} -->

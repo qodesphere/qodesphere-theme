@@ -20,10 +20,8 @@
 				<!-- wp:group {"className":"mb-4 flex items-center gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-4 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-phone"></use>
-						</svg></span>
+						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="phone" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"className":"qs-h3 text-xl"} -->
@@ -48,10 +46,8 @@
 				<!-- wp:group {"className":"mb-4 flex items-center gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-4 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-life-buoy"></use>
-						</svg></span>
+						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="life-buoy" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"className":"qs-h3 text-xl"} -->
@@ -76,10 +72,8 @@
 				<!-- wp:group {"className":"mb-4 flex items-center gap-3","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 				<div class="wp-block-group mb-4 flex items-center gap-3"><!-- wp:html -->
 					<span
-						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><svg
-							class="qs-icon h-5 w-5" aria-hidden="true">
-							<use href="#qs-icon-handshake"></use>
-						</svg></span>
+						class="inline-flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i
+							data-lucide="handshake" class="qs-icon h-5 w-5" aria-hidden="true"></i></span>
 					<!-- /wp:html -->
 
 					<!-- wp:heading {"className":"qs-h3 text-xl"} -->

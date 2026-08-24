@@ -28,10 +28,7 @@
 		<div class="wp-block-group grid gap-6 md:grid-cols-2 lg:grid-cols-4">
 			<!-- wp:group {"tagName":"article","className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 			<article class="wp-block-group qs-card"><!-- wp:html -->
-				<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true" fill="none" stroke="currentColor"
-					stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-					<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-				</svg>
+				<i data-lucide="book-open" class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"></i>
 				<!-- /wp:html -->
 
 				<!-- wp:heading {"level":3,"className":"text-lg font-semibold text-navy"} -->
@@ -47,12 +44,7 @@
 
 			<!-- wp:group {"tagName":"article","className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 			<article class="wp-block-group qs-card"><!-- wp:html -->
-				<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true" fill="none" stroke="currentColor"
-					stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-					<circle cx="12" cy="12" r="10"></circle>
-					<circle cx="12" cy="12" r="6"></circle>
-					<circle cx="12" cy="12" r="2"></circle>
-				</svg>
+				<i data-lucide="target" class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"></i>
 				<!-- /wp:html -->
 
 				<!-- wp:heading {"level":3,"className":"text-lg font-semibold text-navy"} -->
@@ -68,13 +60,7 @@
 
 			<!-- wp:group {"tagName":"article","className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 			<article class="wp-block-group qs-card"><!-- wp:html -->
-				<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true" fill="none" stroke="currentColor"
-					stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-					<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-					<circle cx="9" cy="7" r="4"></circle>
-					<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-					<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-				</svg>
+				<i data-lucide="users" class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"></i>
 				<!-- /wp:html -->
 
 				<!-- wp:heading {"level":3,"className":"text-lg font-semibold text-navy"} -->
@@ -90,11 +76,7 @@
 
 			<!-- wp:group {"tagName":"article","className":"qs-card","style":{"spacing":{"blockGap":"var:preset|spacing|0"}},"layout":{"type":"default"}} -->
 			<article class="wp-block-group qs-card"><!-- wp:html -->
-				<svg class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true" fill="none" stroke="currentColor"
-					stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-					<circle cx="12" cy="8" r="7"></circle>
-					<polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
-				</svg>
+				<i data-lucide="badge-check" class="qs-icon h-8 w-8 text-primary mb-4" aria-hidden="true"></i>
 				<!-- /wp:html -->
 
 				<!-- wp:heading {"level":3,"className":"text-lg font-semibold text-navy"} -->
