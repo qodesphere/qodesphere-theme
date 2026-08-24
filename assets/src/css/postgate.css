@@ -3,59 +3,59 @@
 @tailwind utilities;
 
 @font-face {
-	font-family: 'Inter';
+	font-family: "Inter";
 	font-style: normal;
 	font-weight: 400;
 	font-display: swap;
-	src: url('../fonts/inter-latin.woff2') format('woff2');
+	src: url("../fonts/inter-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Inter';
+	font-family: "Inter";
 	font-style: normal;
 	font-weight: 500;
 	font-display: swap;
-	src: url('../fonts/inter-latin.woff2') format('woff2');
+	src: url("../fonts/inter-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Inter';
+	font-family: "Inter";
 	font-style: normal;
 	font-weight: 600;
 	font-display: swap;
-	src: url('../fonts/inter-latin.woff2') format('woff2');
+	src: url("../fonts/inter-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Inter';
+	font-family: "Inter";
 	font-style: normal;
 	font-weight: 700;
 	font-display: swap;
-	src: url('../fonts/inter-latin.woff2') format('woff2');
+	src: url("../fonts/inter-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Lora';
+	font-family: "Lora";
 	font-style: normal;
 	font-weight: 500;
 	font-display: swap;
-	src: url('../fonts/lora-latin.woff2') format('woff2');
+	src: url("../fonts/lora-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Lora';
+	font-family: "Lora";
 	font-style: normal;
 	font-weight: 600;
 	font-display: swap;
-	src: url('../fonts/lora-latin.woff2') format('woff2');
+	src: url("../fonts/lora-latin.woff2") format("woff2");
 }
 
 @font-face {
-	font-family: 'Lora';
+	font-family: "Lora";
 	font-style: normal;
 	font-weight: 700;
 	font-display: swap;
-	src: url('../fonts/lora-latin.woff2') format('woff2');
+	src: url("../fonts/lora-latin.woff2") format("woff2");
 }
 
 @layer base {
@@ -64,7 +64,7 @@
 	}
 
 	body {
-		font-family: 'Inter', sans-serif;
+		font-family: "Inter", sans-serif;
 	}
 
 	a,
@@ -86,8 +86,8 @@ body.admin-bar header.sticky.top-0 {
 }
 
 :root :where(.is-layout-flow) > * {
-    margin-block-start: 0;
-    margin-block-end: 0;
+	margin-block-start: 0;
+	margin-block-end: 0;
 }
 
 @layer base {
@@ -104,21 +104,21 @@ body.admin-bar header.sticky.top-0 {
 		width: 20px;
 	}
 
-	#download :where(input:not([type='checkbox']):not([type='radio']), textarea, select) {
+	#download :where(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
 		appearance: none;
 		background-color: rgb(255 255 255 / 0.1);
 		background-image: none;
 		border: 1px solid rgb(255 255 255 / 0.15);
 		border-radius: 1rem;
 		color: rgb(255 255 255 / 1);
-		font-family: 'Inter', sans-serif;
+		font-family: "Inter", sans-serif;
 		font-size: 1rem;
 		line-height: 1.5;
 		padding: 0.75rem 1rem;
 		width: 100%;
 	}
 
-	#download :where(input:not([type='checkbox']):not([type='radio']), textarea, select)::placeholder {
+	#download :where(input:not([type="checkbox"]):not([type="radio"]), textarea, select)::placeholder {
 		color: rgb(255 255 255 / 0.4);
 	}
 
@@ -127,13 +127,13 @@ body.admin-bar header.sticky.top-0 {
 		box-shadow: none;
 	}
 
-	#download :where(input:not([type='checkbox']):not([type='radio']), textarea, select):focus {
+	#download :where(input:not([type="checkbox"]):not([type="radio"]), textarea, select):focus {
 		border-color: rgb(177 234 3 / 1);
 	}
 
 	#download .entry__label:not(.entry__label_optin) {
 		color: rgb(255 255 255 / 1);
-		font-family: 'Inter', sans-serif;
+		font-family: "Inter", sans-serif;
 		font-size: 0.875rem;
 		font-weight: 600;
 		line-height: 1.35;
@@ -141,7 +141,7 @@ body.admin-bar header.sticky.top-0 {
 
 	#download .sib-optin label {
 		color: rgb(255 255 255 / 0.65);
-		font-family: 'Inter', sans-serif;
+		font-family: "Inter", sans-serif;
 		font-size: 0.875rem;
 		font-weight: 400;
 		line-height: 1.5rem;
@@ -149,7 +149,7 @@ body.admin-bar header.sticky.top-0 {
 
 	#download .entry__error {
 		color: rgb(254 202 202 / 1);
-		font-family: 'Inter', sans-serif;
+		font-family: "Inter", sans-serif;
 		font-size: 0.875rem;
 		font-weight: 400;
 		line-height: 1.35;
