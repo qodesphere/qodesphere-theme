@@ -5,13 +5,14 @@
 	"description": "Build pipeline for the QodeSphere WordPress block theme.",
 	"scripts": {
 		"dev": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/dist/css/theme.css --watch",
-		"dev:postgate": "tailwindcss -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --watch",
+		"dev:postgate": "tailwindcss -c ./tailwind.postgate.config.js -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --watch",
 		"build:css": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/dist/css/theme.css --minify",
-		"build:css:postgate": "tailwindcss -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --minify",
+		"build:css:postgate": "tailwindcss -c ./tailwind.postgate.config.js -i ./assets/src/css/postgate.css -o ./assets/dist/css/postgate.css --minify",
 		"build:js": "mkdir -p ./assets/dist/js && terser ./assets/src/js/theme.js --compress --mangle --output ./assets/dist/js/theme.js",
 		"build:js:postgate": "mkdir -p ./assets/dist/js && terser ./assets/src/js/postgate.js --compress --mangle --output ./assets/dist/js/postgate.js",
 		"build:fonts": "mkdir -p ./assets/dist/fonts && cp ./assets/src/fonts/*.woff2 ./assets/dist/fonts/",
 		"build:icons": "mkdir -p ./assets/dist/icons && cp ./assets/src/icons/lucide-sprite.svg ./assets/dist/icons/lucide-sprite.svg",
+		"check:css-scope": "npm run build:css && npm run build:css:postgate && node ./scripts/check-css-scope.js",
 		"build": "npm run build:css && npm run build:css:postgate && npm run build:js && npm run build:js:postgate && npm run build:fonts && npm run build:icons",
 		"package:theme": "sh ./scripts/package-theme.sh",
 		"dist": "npm run build && npm run package:theme"
