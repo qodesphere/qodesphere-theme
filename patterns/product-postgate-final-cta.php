@@ -44,8 +44,7 @@
 						<!-- Heading -->
 						<h2 id="final-cta-heading"
 							class="mt-6 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-white sm:text-5xl lg:text-[58px]">
-							Your Content Already Has Value.
-							<span class="italic text-[#b1ea03]"> Start Selling It. </span>
+							Your Content Already Has Value. <span class="text-[#b1ea03]"> Start Selling It. </span> 
 						</h2>
 
 						<!-- Copy -->

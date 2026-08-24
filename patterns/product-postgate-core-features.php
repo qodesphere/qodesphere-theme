@@ -23,10 +23,8 @@
 
 					<h2 id="features-heading"
 						class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">
-						Powerful Tools to Turn WordPress Content Into
-						<span class="italic text-[#70bf22]">
-							Revenue
-						</span>
+						Powerful Tools to Turn WordPress Content Into <span class="text-[#70bf22]"> Revenue </span>
+						
 					</h2>
 
 					<p
@@ -68,10 +66,8 @@
 								<!-- Feature Heading -->
 								<h3 id="content-protection-heading"
 									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
-									Protect Any Content,
-									<span class="italic text-[#70bf22]">
-										at Any Level
-									</span>
+									Protect Any Content, <span class="text-[#70bf22]"> at Any Level </span>
+									
 								</h3>
 
 
@@ -250,10 +246,8 @@
 								<!-- Feature Heading -->
 								<h3 id="payments-subscriptions-heading"
 									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
-									Monetize Content
-									<span class="italic text-[#70bf22]">
-										Your Way
-									</span>
+									Monetize Content <span class="text-[#70bf22]"> Your Way </span>
+									
 								</h3>
 
 
@@ -414,10 +408,8 @@
 								<!-- Feature Heading -->
 								<h3 id="paywall-experience-heading"
 									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
-									Turn Locked Content Into a
-									<span class="italic text-[#70bf22]">
-										Clear Path to Purchase
-									</span>
+									Turn Locked Content Into a <span class="text-[#70bf22]"> Clear Path to Purchase </span>
+									
 								</h3>
 
 
@@ -594,10 +586,8 @@
 								<!-- Feature Heading -->
 								<h3 id="orders-revenue-heading"
 									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
-									See What’s Selling.
-									<span class="italic text-[#70bf22]">
-										Know What’s Working.
-									</span>
+									See What’s Selling. <span class="text-[#70bf22]"> Know What’s Working. </span>
+									
 								</h3>
 
 
@@ -758,10 +748,8 @@
 								<!-- Feature Heading -->
 								<h3 id="customer-access-heading"
 									class="mt-5 font-['Lora'] text-3xl font-semibold leading-[1.1] tracking-[-0.03em] text-[#0b172a] sm:text-4xl lg:text-[46px]">
-									From Payment to Access.
-									<span class="italic text-[#70bf22]">
-										Automatically.
-									</span>
+									From Payment to Access. <span class="text-[#70bf22]"> Automatically. </span>
+									
 								</h3>
 
 

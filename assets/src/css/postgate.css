@@ -66,14 +66,21 @@
 	body {
 		font-family: 'Inter', sans-serif;
 	}
+
+	a,
+	a:hover,
+	a:focus,
+	a:active {
+		text-decoration: none !important;
+	}
 }
 
-body.admin-bar #site-header {
+body.admin-bar header.sticky.top-0 {
 	top: 32px;
 }
 
 @media screen and (max-width: 782px) {
-	body.admin-bar #site-header {
+	body.admin-bar header.sticky.top-0 {
 		top: 46px;
 	}
 }

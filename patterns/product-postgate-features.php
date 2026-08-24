@@ -13,7 +13,7 @@
 	<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
 		<div class="mx-auto max-w-3xl text-center">
 			<p class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]">More Built In</p>
-			<h2 id="more-features-heading" class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">Everything You Need to <span class="italic text-[#70bf22]">Monetize WordPress Content</span></h2>
+			<h2 id="more-features-heading" class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">Everything You Need to <span class="text-[#70bf22]"> Monetize WordPress Content </span></h2>
 			<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">From previews and payments to customer communication and developer tools, PostGate keeps the paid-content workflow inside WordPress.</p>
 		</div>
 

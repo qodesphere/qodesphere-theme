@@ -13,7 +13,7 @@
 	<div class="mx-auto max-w-[1440px] px-6 lg:px-10 xl:px-12">
 		<div class="mx-auto max-w-3xl text-center">
 			<p class="font-['Inter'] text-xs font-semibold uppercase tracking-[0.16em] text-[#579b18]">Simple Pricing</p>
-			<h2 id="pricing-heading" class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">Start Free. <span class="italic text-[#70bf22]">Pay Only When You Earn.</span></h2>
+			<h2 id="pricing-heading" class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">Start Free. <span class="text-[#70bf22]"> Pay Only When You Earn. </span></h2>
 			<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">Install PostGate for free and start monetizing without a recurring plugin license.</p>
 		</div>
 		<div class="mx-auto mt-16 max-w-4xl overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_25px_80px_rgba(15,23,42,0.08)]">

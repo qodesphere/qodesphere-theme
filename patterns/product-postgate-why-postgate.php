@@ -19,8 +19,7 @@
 
 					<h2 id="why-postgate-heading"
 						class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">
-						Monetize Content Without the
-						<span class="italic text-[#70bf22]"> Membership Complexity </span>
+						Monetize Content Without the <span class="text-[#70bf22]"> Membership Complexity </span> 
 					</h2>
 
 					<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">

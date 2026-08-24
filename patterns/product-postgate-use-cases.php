@@ -19,8 +19,7 @@
 
 					<h2 id="use-cases-heading"
 						class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">
-						Monetize Content
-						<span class="italic text-[#70bf22]"> Your Audience Already Values </span>
+						Monetize Content <span class="text-[#70bf22]"> Your Audience Already Values </span> 
 					</h2>
 
 					<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">

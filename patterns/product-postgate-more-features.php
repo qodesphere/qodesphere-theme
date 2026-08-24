@@ -20,8 +20,7 @@
 
 					<h2 id="more-features-heading"
 						class="mt-4 font-['Lora'] text-4xl font-semibold leading-[1.1] tracking-[-0.035em] text-[#0b172a] sm:text-5xl lg:text-[56px]">
-						Everything You Need to
-						<span class="italic text-[#70bf22]"> Monetize WordPress Content </span>
+						Everything You Need to <span class="text-[#70bf22]"> Monetize WordPress Content </span> 
 					</h2>
 
 					<p class="mx-auto mt-6 max-w-2xl font-['Inter'] text-lg leading-8 text-slate-600">

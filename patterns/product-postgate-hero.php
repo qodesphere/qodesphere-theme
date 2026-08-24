@@ -28,8 +28,7 @@
 					<!-- Heading -->
 					<h1 id="postgate-hero-heading"
 						class="mx-auto mt-5 max-w-[950px] font-['Lora'] text-[42px] font-semibold leading-[1.03] tracking-[-0.045em] text-[#0b172a] sm:text-[52px] lg:text-[64px] xl:text-[68px]">
-						Turn Your WordPress Content Into
-						<span class="italic text-[#70bf22]"> Revenue </span>
+						Turn Your WordPress Content Into <span class="text-[#70bf22]"> Revenue </span> 
 					</h1>
 
 					<!-- Supporting copy -->
