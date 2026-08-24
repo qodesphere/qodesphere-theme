@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress Technical Support &amp; Troubleshooting | QodeSphere</title>
+    <meta name="description"
+        content="Senior WordPress technical support for plugin conflicts, WooCommerce issues, performance, migrations and complex troubleshooting. Available for agencies and businesses worldwide.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/dist/css/theme.css">
+</head>
+
+<body>
+    <header id="site-header"
+        class="fixed inset-x-0 top-0 z-50 border-b border-transparent bg-transparent transition-colors duration-300">
+        <div class="qs-container">
+            <div class="flex h-20 items-center justify-between gap-6">
+                <a href="#" class="inline-flex items-center gap-3 text-navy" aria-label="QodeSphere home">
+                    <span
+                        class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-text-inverse shadow-xs">
+                        <i data-lucide="sparkles" class="qs-icon h-5 w-5" aria-hidden="true"></i>
+                    </span>
+                    <span class="text-lg font-semibold tracking-tight">QodeSphere</span>
+                </a>
+
+                <div class="hidden items-center gap-6 lg:flex">
+                    <nav class="qs-nav" aria-label="Primary">
+                        <a href="#" class="hover:text-text-primary">Themes</a>
+
+                        <div class="qs-dropdown" data-dropdown>
+                            <button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary"
+                                data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-products">
+                                Plugins
+                                <i data-lucide="chevron-down" class="qs-icon h-4 w-4" aria-hidden="true"></i>
+                            </button>
+                            <div id="dropdown-products"
+                                class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[46rem]"
+                                data-dropdown-panel>
+                                <div class="qs-dropdown-grid">
+                                    <div class="qs-dropdown-main">
+                                        <div>
+                                            <p class="qs-dropdown-group-title">Plugins</p>
+                                            <ul class="qs-dropdown-list mt-3">
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode Forms Pro</span><span
+                                                            class="qs-dropdown-desc">Multi-step forms with routing and
+                                                            analytics.</span></a></li>
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode Analytics Hub</span><span
+                                                            class="qs-dropdown-desc">Unified reporting across SEO,
+                                                            content, and revenue.</span></a></li>
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode Schema Engine</span><span
+                                                            class="qs-dropdown-desc">Template-driven structured data at
+                                                            enterprise scale.</span></a></li>
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode A/B Optimizer</span><span
+                                                            class="qs-dropdown-desc">Editorial experiments with built-in
+                                                            conversion tracking.</span></a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <p class="qs-dropdown-group-title">Themes</p>
+                                            <ul class="qs-dropdown-list mt-3">
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">QodeSphere Core</span><span
+                                                            class="qs-dropdown-desc">Block-first enterprise theme
+                                                            foundation.</span></a></li>
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode SaaS Kit</span><span
+                                                            class="qs-dropdown-desc">Landing and product pages for
+                                                            modern SaaS teams.</span></a></li>
+                                                <li><a href="#" class="qs-dropdown-link"><span
+                                                            class="qs-dropdown-title">Qode Commerce Plus</span><span
+                                                            class="qs-dropdown-desc">Performance-ready WooCommerce
+                                                            experience kit.</span></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <aside class="qs-dropdown-aside">
+                                        <p class="qs-dropdown-group-title">Featured</p>
+                                        <div class="mt-3 space-y-2">
+                                            <a href="#" class="qs-dropdown-aside-card">
+                                                <p class="qs-dropdown-title">Compare Products</p>
+                                                <p class="qs-dropdown-desc">Find the best plugin stack for your team.
+                                                </p>
+                                            </a>
+                                            <a href="#" class="qs-dropdown-aside-card">
+                                                <p class="qs-dropdown-title">View Product Roadmap</p>
+                                                <p class="qs-dropdown-desc">See upcoming features and release
+                                                    milestones.</p>
+                                            </a>
+                                        </div>
+                                    </aside>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="qs-dropdown" data-dropdown>
+                            <button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary"
+                                data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-services">
+                                Services
+                                <i data-lucide="chevron-down" class="qs-icon h-4 w-4" aria-hidden="true"></i>
+                            </button>
+                            <div id="dropdown-services"
+                                class="qs-dropdown-panel hidden absolute left-0 top-[calc(100%+0.75rem)] w-[46rem]"
+                                data-dropdown-panel>
+                                <div class="qs-dropdown-grid">
+                                    <div class="qs-dropdown-main">
+                                        <p class="qs-dropdown-group-title">Services</p>
+                                        <ul class="qs-dropdown-list mt-3">
+                                            <li><a href="#" class="qs-dropdown-link"><span
+                                                        class="qs-dropdown-title">Custom Plugin Development</span><span
+                                                        class="qs-dropdown-desc">Build bespoke functionality with
+                                                        maintainable architecture.</span></a></li>
+                                            <li><a href="#" class="qs-dropdown-link"><span
+                                                        class="qs-dropdown-title">Block Theme Development</span><span
+                                                        class="qs-dropdown-desc">Design-system driven Full Site Editing
+                                                        implementation.</span></a></li>
+                                            <li><a href="#" class="qs-dropdown-link"><span
+                                                        class="qs-dropdown-title">Performance &amp; Core Web
+                                                        Vitals</span><span class="qs-dropdown-desc">Technical audits and
+                                                        optimization sprints with clear KPIs.</span></a></li>
+                                            <li><a href="#" class="qs-dropdown-link"><span
+                                                        class="qs-dropdown-title">WooCommerce Optimization</span><span
+                                                        class="qs-dropdown-desc">Faster category, product, cart, and
+                                                        checkout journeys.</span></a></li>
+                                            <li><a href="#" class="qs-dropdown-link"><span
+                                                        class="qs-dropdown-title">Support &amp; Maintenance</span><span
+                                                        class="qs-dropdown-desc">Ongoing releases, monitoring, and
+                                                        incident response.</span></a></li>
+                                        </ul>
+                                    </div>
+                                    <aside class="qs-dropdown-aside">
+                                        <p class="qs-dropdown-group-title">Start here</p>
+                                        <div class="mt-3 space-y-2">
+                                            <a href="#" class="qs-dropdown-aside-card">
+                                                <p class="qs-dropdown-title">Book Technical Discovery</p>
+                                                <p class="qs-dropdown-desc">Map priorities and architecture before
+                                                    development.</p>
+                                            </a>
+                                        </div>
+                                    </aside>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#" class="hover:text-text-primary">About Us</a>
+                        <a href="#" class="hover:text-text-primary">Blog</a>
+
+                        <div class="qs-dropdown" data-dropdown>
+                            <button type="button" class="inline-flex items-center gap-1.5 hover:text-text-primary"
+                                data-dropdown-trigger aria-expanded="false" aria-controls="dropdown-help">
+                                Help
+                                <i data-lucide="chevron-down" class="qs-icon h-4 w-4" aria-hidden="true"></i>
+                            </button>
+                            <div id="dropdown-help"
+                                class="qs-dropdown-panel hidden absolute right-0 top-[calc(100%+0.75rem)] w-[26rem]"
+                                data-dropdown-panel>
+                                <p class="qs-dropdown-group-title">Resources</p>
+                                <ul class="qs-dropdown-list mt-3">
+                                    <li><a href="#" class="qs-dropdown-link"><span
+                                                class="qs-dropdown-title">Docs</span><span
+                                                class="qs-dropdown-desc">Implementation guides and
+                                                references.</span></a></li>
+                                    <li><a href="#" class="qs-dropdown-link"><span
+                                                class="qs-dropdown-title">FAQs</span><span
+                                                class="qs-dropdown-desc">Answers to common setup and workflow
+                                                questions.</span></a></li>
+                                    <li><a href="#" class="qs-dropdown-link"><span
+                                                class="qs-dropdown-title">Contact</span><span
+                                                class="qs-dropdown-desc">Talk to the QodeSphere support team.</span></a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </nav>
+                    <a href="#" class="qs-btn qs-btn-primary">Contact Us</a>
+                </div>
+
+                <button type="button" id="mobile-menu-toggle"
+                    class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border-light text-text-primary lg:hidden"
+                    aria-expanded="false" aria-controls="mobile-menu-overlay" aria-label="Open menu">
+                    <i data-lucide="menu" class="qs-icon" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="mobile-menu-overlay" class="fixed inset-0 z-[60] hidden bg-navy/40 lg:hidden" aria-hidden="true">
+        <div id="mobile-menu-panel"
+            class="ml-auto flex h-full w-full max-w-sm flex-col bg-background px-5 pb-6 pt-5 shadow-lg">
+            <div class="mb-6 flex items-center justify-between">
+                <span class="text-base font-semibold text-navy">Menu</span>
+                <button type="button" id="mobile-menu-close"
+                    class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border-light text-text-primary"
+                    aria-label="Close menu">
+                    <i data-lucide="x" class="qs-icon" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <nav class="flex-1 space-y-2 overflow-y-auto" aria-label="Mobile">
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Themes</a>
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Plugins</a>
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Services</a>
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">About
+                    Us</a>
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Blog</a>
+                <a href="#"
+                    class="block rounded-md px-3 py-2 text-sm font-medium text-text-primary hover:bg-background-soft">Help</a>
+            </nav>
+
+            <div class="mt-6 border-t border-border-light pt-4">
+                <a href="#" class="qs-btn qs-btn-primary w-full">Contact Us</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section
+            class="border-b border-border-light bg-background-soft pb-16 pt-32 md:pb-20 md:pt-36 lg:pb-24 lg:pt-40">
+            <div class="qs-container">
+                <p class="text-sm font-medium text-text-muted"><a href="#"
+                        class="text-text-muted hover:text-primary">Home</a> / Services / WordPress Technical Support</p>
+                <div class="mt-5 grid gap-8 lg:grid-cols-12">
+                    <div class="lg:col-span-8">
+                        <span class="qs-kicker">Technical Support Service</span>
+                        <h1 class="qs-h1 mt-3">Senior WordPress Technical Support When Something Just Needs to Work</h1>
+                        <p class="qs-body mt-5 max-w-3xl">Get experienced help with complex WordPress and WooCommerce
+                            problems, plugin conflicts, performance issues, migrations and integrations without hiring
+                            another full-time developer.</p>
+                        <div class="mt-7 flex flex-wrap gap-3">
+                            <a href="#support-form" class="qs-btn qs-btn-primary">Get WordPress Help</a>
+                            <a href="#agency-support" class="qs-btn qs-btn-outline">Agency Overflow Support</a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-4">
+                        <div class="qs-card h-full">
+                            <p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-muted">Trust Line</p>
+                            <p class="mt-3 text-base font-semibold leading-relaxed text-navy">10+ years of WordPress
+                                troubleshooting and international technical support experience.</p>
+                            <p class="qs-small mt-3">Clear communication, practical diagnosis and focused execution.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="qs-section bg-background">
+            <div class="qs-container">
+                <div class="max-w-4xl">
+                    <span class="qs-kicker">Problems Solved</span>
+                    <h2 class="qs-h2">The WordPress Problems I Can Take Off Your Plate</h2>
+                </div>
+                <div class="mt-8 grid gap-4 md:grid-cols-2">
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">Broken pages, errors and difficult-to-reproduce bugs
+                        </p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">Plugin and theme conflicts</p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">WooCommerce checkout, payment and order issues</p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">Slow WordPress sites, Core Web Vitals and caching
+                            problems</p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">Hosting, DNS, SSL, CDN and Cloudflare issues</p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">WordPress migrations and post-migration troubleshooting
+                        </p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">API integrations and small custom plugin work</p>
+                    </article>
+                    <article class="qs-card">
+                        <p class="text-sm font-medium text-navy">Overflow technical support for WordPress agencies</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="qs-section border-y border-border-light bg-background-soft">
+            <div class="qs-container">
+                <div class="mx-auto max-w-4xl text-center">
+                    <span class="qs-kicker">How It Works</span>
+                    <h2 class="qs-h2">Get the Problem Diagnosed Without Adding Another Layer of Complexity</h2>
+                </div>
+                <div class="mt-10 grid gap-4 md:grid-cols-3">
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-primary">1. Send the issue</p>
+                        <p class="qs-small mt-3">Describe what is happening, what changed and what you have already
+                            tried.</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-primary">2. I investigate</p>
+                        <p class="qs-small mt-3">I reproduce the problem where possible, isolate likely causes and
+                            explain the next step clearly.</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-primary">3. We fix it</p>
+                        <p class="qs-small mt-3">Approve the scope and I implement, test and document the solution.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="agency-support" class="qs-section bg-background">
+            <div class="qs-container grid items-start gap-8 lg:grid-cols-12">
+                <div class="lg:col-span-8">
+                    <span class="qs-kicker">For Agencies</span>
+                    <h2 class="qs-h2 mt-3">White-Label Overflow Support for WordPress Agencies</h2>
+                    <p class="qs-body mt-4">Your senior developers should not lose half a day to every stubborn
+                        WordPress ticket. I can step in as an external technical support specialist for plugin
+                        conflicts, WooCommerce cases, migrations, performance investigations and difficult client
+                        issues.</p>
+                    <p class="qs-body mt-4">Use me when your backlog spikes, a case is consuming too much senior-dev
+                        time, or you need temporary capacity without adding payroll.</p>
+                </div>
+                <div class="lg:col-span-4">
+                    <div class="qs-card h-full flex flex-col justify-between">
+                        <div>
+                            <p class="text-sm font-semibold text-navy">Need backup for urgent client tickets?</p>
+                            <p class="qs-small mt-3">Fast onboarding and clear communication for agency-side delivery.
+                            </p>
+                        </div>
+                        <a href="#support-form" class="qs-btn qs-btn-primary mt-6">Discuss Agency Support</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="qs-section border-y border-border-light bg-background-soft">
+            <div class="qs-container">
+                <div class="max-w-3xl">
+                    <span class="qs-kicker">Pricing</span>
+                    <h2 class="qs-h2">Simple Starting Points</h2>
+                </div>
+                <div class="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">Emergency WordPress Fix</p>
+                        <p class="qs-small mt-2">from US$149</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">WooCommerce Troubleshooting</p>
+                        <p class="qs-small mt-2">from US$199</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">Performance Audit + Fix</p>
+                        <p class="qs-small mt-2">from US$299</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">Migration / Hosting / Cloudflare</p>
+                        <p class="qs-small mt-2">from US$199</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">Custom integration or plugin work</p>
+                        <p class="qs-small mt-2">scoped individually</p>
+                    </div>
+                    <div class="qs-card">
+                        <p class="text-sm font-semibold text-navy">Ongoing agency support</p>
+                        <p class="qs-small mt-2">from US$40-60/hour or monthly retainer</p>
+                    </div>
+                </div>
+                <p class="mt-6 text-sm text-text-muted">Note: Final scope and price depend on complexity. You receive a
+                    clear estimate before paid work begins.</p>
+            </div>
+        </section>
+
+        <section class="qs-section bg-background">
+            <div class="qs-container">
+                <div class="rounded-2xl border border-border-light bg-navy px-8 py-12 text-text-inverse md:px-12">
+                    <div class="max-w-3xl">
+                        <span class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Final
+                            CTA</span>
+                        <h2 class="qs-h2 mt-3 text-text-inverse" style="font-family:'Lora', Georgia, serif;">Have a
+                            WordPress Problem Eating Your Time?</h2>
+                        <p class="mt-4 text-base leading-relaxed text-text-inverse/80">Send the problem, URL and what
+                            you have already tried. I will tell you whether I can help and what the next step should be.
+                        </p>
+                        <div class="mt-7">
+                            <a href="#support-form" class="qs-btn qs-btn-primary">Tell Me What&apos;s Broken</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="support-form" class="qs-section border-y border-border-light bg-background-soft">
+            <div class="qs-container grid items-start gap-8 lg:grid-cols-12">
+                <div class="lg:col-span-7">
+                    <div class="qs-card">
+                        <h2 class="qs-h2 text-3xl">Get WordPress Help</h2>
+                        <p class="qs-small mt-3">Share the issue and current status. You will receive a practical next
+                            step.</p>
+                        <form class="mt-6 qs-stack" style="--qs-stack-space: 0.875rem;">
+                            <div class="grid gap-3 md:grid-cols-2">
+                                <div>
+                                    <label class="mb-2 block text-sm font-medium text-text-primary"
+                                        for="support-name">Name</label>
+                                    <input id="support-name" type="text" class="qs-input" placeholder="Your full name">
+                                </div>
+                                <div>
+                                    <label class="mb-2 block text-sm font-medium text-text-primary"
+                                        for="support-email">Email</label>
+                                    <input id="support-email" type="email" class="qs-input"
+                                        placeholder="you@company.com">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="mb-2 block text-sm font-medium text-text-primary"
+                                    for="support-url">Website URL</label>
+                                <input id="support-url" type="url" class="qs-input" placeholder="https://example.com">
+                            </div>
+                            <div>
+                                <label class="mb-2 block text-sm font-medium text-text-primary" for="support-issue">What
+                                    is happening?</label>
+                                <textarea id="support-issue" class="qs-input" rows="5"
+                                    placeholder="Describe the error, affected pages and impact"></textarea>
+                            </div>
+                            <div>
+                                <label class="mb-2 block text-sm font-medium text-text-primary" for="support-tried">What
+                                    have you already tried?</label>
+                                <textarea id="support-tried" class="qs-input" rows="4"
+                                    placeholder="Tell me what has been tested so far"></textarea>
+                            </div>
+                            <div>
+                                <label class="mb-2 block text-sm font-medium text-text-primary"
+                                    for="support-urgency">Urgency</label>
+                                <select id="support-urgency" class="qs-input">
+                                    <option>Today</option>
+                                    <option>This week</option>
+                                    <option>No rush</option>
+                                </select>
+                            </div>
+                            <div class="pt-2">
+                                <button type="submit" class="qs-btn qs-btn-primary">Tell Me What&apos;s Broken</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <aside class="lg:col-span-5">
+                    <div class="qs-stack" style="--qs-stack-space: 1rem;">
+                        <div class="qs-card">
+                            <h3 class="text-xl font-semibold text-navy">What happens next</h3>
+                            <ul class="mt-4 space-y-2 text-sm text-text-secondary">
+                                <li>Initial review and feasibility check</li>
+                                <li>Clear scope recommendation</li>
+                                <li>Estimate before paid work starts</li>
+                            </ul>
+                        </div>
+                        <div class="qs-card">
+                            <h3 class="text-xl font-semibold text-navy">Who this is for</h3>
+                            <p class="qs-small mt-3">Agencies, stores and business teams that need senior-level
+                                troubleshooting without adding permanent headcount.</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-navy text-text-inverse">
+        <div class="qs-container py-14">
+            <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">About</h3>
+                    <p class="mt-4 text-sm leading-relaxed text-text-inverse/75">QodeSphere builds enterprise-ready
+                        WordPress products, themes, and services with a focus on long-term maintainability.</p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Products</h3>
+                    <ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Forms Pro</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Analytics Hub</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Qode Schema Engine</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">QodeSphere Core Theme</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Get Help</h3>
+                    <ul class="mt-4 space-y-2 text-sm text-text-inverse/75">
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Documentation</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">FAQs</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Support Center</a></li>
+                        <li><a href="#" class="text-text-inverse/75 hover:text-text-inverse">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse">Stay Connected</h3>
+                    <p class="mt-4 text-sm text-text-inverse/75">Get product updates and implementation insights in your
+                        inbox.</p>
+                    <form class="mt-4 space-y-3">
+                        <label for="newsletter-email" class="text-sm font-medium text-text-inverse/90">Email</label>
+                        <div class="flex gap-2">
+                            <input id="newsletter-email" type="email"
+                                class="qs-input border-border-strong bg-background text-text-primary placeholder:text-text-muted focus:border-primary"
+                                placeholder="you@company.com">
+                            <button type="submit" class="qs-btn qs-btn-primary px-4">Join</button>
+                        </div>
+                    </form>
+                    <div class="mt-4 inline-flex items-center gap-2 text-sm text-text-inverse/75">
+                        <i data-lucide="mail" class="qs-icon h-4 w-4" aria-hidden="true"></i>
+                        hello@qodesphere.com
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-10 border-t border-text-inverse/15 pt-6 text-sm text-text-inverse/60">
+                <p>&copy; 2026 QodeSphere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/dist/js/lucide.min.js" defer></script>
+    <script src="../assets/dist/js/theme.js" defer></script>
+</body>
+
+</html>
