@@ -38,7 +38,9 @@
 			</p>
 
 			<div class="mt-8 flex flex-col gap-3 sm:flex-row">
-				<a href="#download" data-analytics-event="postgate_cta_click" data-analytics-location="hero"
+				<a href="#download" 
+					data-analytics-event="postgate_cta_click" 
+					data-analytics-location="hero"
 					data-analytics-name="Download Now"
 					class="inline-flex items-center justify-center rounded-full bg-[#b1ea03] px-5 py-2.5 text-sm font-bold text-[#002e1e] shadow-[0_0_32px_rgba(177,234,3,0.35)] transition hover:scale-105 hover:bg-[#c6ff22] no-underline hover:no-underline">
 					Download Now
