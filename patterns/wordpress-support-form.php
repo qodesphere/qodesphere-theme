@@ -26,8 +26,8 @@
 					<!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} -->
 					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="route" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"text-xl font-semibold text-navy"} --><h3 class="wp-block-heading text-xl font-semibold text-navy">What happens next</h3><!-- /wp:heading --></div>
 					<!-- /wp:group -->
-					<!-- wp:list {"className":"mt-4 space-y-2 text-sm text-text-secondary"} -->
-					<ul class="wp-block-list mt-4 space-y-2 text-sm text-text-secondary"><!-- wp:list-item --><li>Initial review and feasibility check</li><!-- /wp:list-item --><!-- wp:list-item --><li>Clear scope recommendation</li><!-- /wp:list-item --><!-- wp:list-item --><li>Estimate before paid work starts</li><!-- /wp:list-item --></ul>
+					<!-- wp:list {"className":"qs-check-list list-none mt-4"} -->
+					<ul class="wp-block-list qs-check-list list-none mt-4"><!-- wp:list-item --><li>Initial review and feasibility check</li><!-- /wp:list-item --><!-- wp:list-item --><li>Clear scope recommendation</li><!-- /wp:list-item --><!-- wp:list-item --><li>Estimate before paid work starts</li><!-- /wp:list-item --></ul>
 					<!-- /wp:list -->
 				</div>
 				<!-- /wp:group -->

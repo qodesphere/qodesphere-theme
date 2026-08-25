@@ -41,8 +41,8 @@
 					</div>
 					<!-- /wp:group -->
 
-					<!-- wp:list {"className":"mt-4 space-y-2 text-sm text-text-secondary"} -->
-					<ul class="wp-block-list mt-4 space-y-2 text-sm text-text-secondary"><!-- wp:list-item -->
+					<!-- wp:list {"className":"qs-check-list list-none mt-4"} -->
+					<ul class="wp-block-list qs-check-list list-none mt-4"><!-- wp:list-item -->
 						<li>Mon - Fri: 9:00 to 18:00 (UTC-3)</li>
 						<!-- /wp:list-item -->
 
