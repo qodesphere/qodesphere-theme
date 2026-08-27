@@ -18,8 +18,8 @@
 				<!-- wp:paragraph {"className":"text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75"} -->
 				<p class="text-xs font-semibold uppercase tracking-[0.08em] text-text-inverse/75">Get a Clear Next Step</p>
 				<!-- /wp:paragraph -->
-				<!-- wp:heading {"className":"qs-h2 mt-3 text-text-inverse","style":{"typography":{"fontFamily":"'Lora', Georgia, serif"}}} -->
-				<h2 class="wp-block-heading qs-h2 mt-3 text-text-inverse" style="font-family:'Lora', Georgia, serif">Have a WordPress Problem Eating Your Time?</h2>
+				<!-- wp:heading {"className":"qs-h2 mt-3 text-text-inverse"} -->
+				<h2 class="wp-block-heading qs-h2 mt-3 text-text-inverse">Have a WordPress Problem Eating Your Time?</h2>
 				<!-- /wp:heading -->
 				<!-- wp:paragraph {"className":"mt-4 text-base leading-relaxed text-text-inverse/80"} -->
 				<p class="mt-4 text-base leading-relaxed text-text-inverse/80">Do not let a technical issue sit between your team, your customers and a working WordPress site.</p>

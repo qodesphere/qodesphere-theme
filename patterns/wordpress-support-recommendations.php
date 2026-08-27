@@ -7,8 +7,8 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-recommendations","name":"WordPress Support Recommendations","categories":["qodesphere-services"]},"align":"full","className":"qs-section bg-background","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull qs-section bg-background">
+<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-recommendations","name":"WordPress Support Recommendations","categories":["qodesphere-services"]},"align":"full","className":"qs-section border-y border-border-light bg-background-soft","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull qs-section border-y border-border-light bg-background-soft">
 	<!-- wp:group {"align":"wide","className":"qs-container","layout":{"type":"default"}} -->
 	<div class="wp-block-group alignwide qs-container">
 		<!-- wp:group {"className":"grid items-end gap-6 lg:grid-cols-12","layout":{"type":"default"}} -->

@@ -7,12 +7,12 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-process","name":"WordPress Support Process","categories":["qodesphere-services"]},"align":"full","className":"qs-section border-y border-border-light bg-background-soft","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull qs-section border-y border-border-light bg-background-soft">
+<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-process","name":"WordPress Support Process","categories":["qodesphere-services"]},"align":"full","className":"qs-section bg-background","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull qs-section bg-background">
 	<!-- wp:group {"align":"wide","className":"qs-container","layout":{"type":"default"}} -->
 	<div class="wp-block-group alignwide qs-container">
-		<!-- wp:group {"className":"mx-auto max-w-4xl text-center","layout":{"type":"default"}} -->
-		<div class="wp-block-group mx-auto max-w-4xl text-center">
+		<!-- wp:group {"className":"max-w-4xl","layout":{"type":"default"}} -->
+		<div class="wp-block-group max-w-4xl">
 			<!-- wp:paragraph {"className":"qs-kicker"} -->
 			<p class="qs-kicker">How It Works</p>
 			<!-- /wp:paragraph -->
@@ -24,16 +24,19 @@
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
+
 		<!-- wp:group {"className":"mt-10 grid gap-4 md:grid-cols-3","layout":{"type":"default"}} -->
 		<div class="wp-block-group mt-10 grid gap-4 md:grid-cols-3">
 			<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group qs-card"><!-- wp:html --><span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary"><i data-lucide="inbox" class="qs-icon h-4 w-4" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:paragraph {"className":"mt-4 text-sm font-semibold text-primary"} --><p class="mt-4 text-sm font-semibold text-primary">1. Send the issue</p><!-- /wp:paragraph --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">Describe what is happening, what changed and what you have already tried.</p><!-- /wp:paragraph --></div>
+			<div class="wp-block-group qs-card"><!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} --><div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary-light text-sm font-semibold text-primary">1</span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">Send the issue</h3><!-- /wp:heading --></div><!-- /wp:group --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">Describe what is happening, what changed and what you have already tried.</p><!-- /wp:paragraph --></div>
 			<!-- /wp:group -->
+
 			<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group qs-card"><!-- wp:html --><span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary"><i data-lucide="search" class="qs-icon h-4 w-4" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:paragraph {"className":"mt-4 text-sm font-semibold text-primary"} --><p class="mt-4 text-sm font-semibold text-primary">2. I investigate</p><!-- /wp:paragraph --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">I reproduce the problem where possible, isolate likely causes and explain the next step clearly.</p><!-- /wp:paragraph --></div>
+			<div class="wp-block-group qs-card"><!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} --><div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary-light text-sm font-semibold text-primary">2</span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">I investigate</h3><!-- /wp:heading --></div><!-- /wp:group --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">I reproduce the problem where possible, isolate likely causes and explain the next step clearly.</p><!-- /wp:paragraph --></div>
 			<!-- /wp:group -->
+
 			<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
-			<div class="wp-block-group qs-card"><!-- wp:html --><span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-primary-light text-primary"><i data-lucide="wrench" class="qs-icon h-4 w-4" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:paragraph {"className":"mt-4 text-sm font-semibold text-primary"} --><p class="mt-4 text-sm font-semibold text-primary">3. We fix it</p><!-- /wp:paragraph --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">Approve the scope and I implement, test and document the solution.</p><!-- /wp:paragraph --></div>
+			<div class="wp-block-group qs-card"><!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} --><div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-primary-light text-sm font-semibold text-primary">3</span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">We fix it</h3><!-- /wp:heading --></div><!-- /wp:group --><!-- wp:paragraph {"className":"qs-small mt-3"} --><p class="qs-small mt-3">Approve the scope and I implement, test and document the solution.</p><!-- /wp:paragraph --></div>
 			<!-- /wp:group -->
 		</div>
 		<!-- /wp:group -->

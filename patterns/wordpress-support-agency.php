@@ -7,8 +7,8 @@
  * Inserter: true
  */
 ?>
-<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-agency","name":"WordPress Support Agency","categories":["qodesphere-services"]},"tagName":"section","className":"qs-section bg-background","layout":{"type":"default"}} -->
-<section id="agency-support" class="wp-block-group qs-section bg-background">
+<!-- wp:group {"metadata":{"patternName":"qodesphere/wordpress-support-agency","name":"WordPress Support Agency","categories":["qodesphere-services"]},"tagName":"section","className":"qs-section border-y border-border-light bg-background-soft","layout":{"type":"default"}} -->
+<section id="agency-support" class="wp-block-group qs-section border-y border-border-light bg-background-soft">
 	<!-- wp:group {"align":"wide","className":"qs-container grid items-start gap-8 lg:grid-cols-12","layout":{"type":"default"}} -->
 	<div class="wp-block-group alignwide qs-container grid items-start gap-8 lg:grid-cols-12">
 		<!-- wp:group {"className":"lg:col-span-8","layout":{"type":"default"}} -->
@@ -37,8 +37,8 @@
 			<div class="wp-block-group qs-card h-full flex flex-col justify-between">
 				<!-- wp:group {"layout":{"type":"default"}} -->
 				<div class="wp-block-group">
-					<!-- wp:group {"className":"flex items-center gap-2","layout":{"type":"default"}} -->
-					<div class="wp-block-group flex items-center gap-2"><!-- wp:html --><span class="inline-flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="life-buoy" class="qs-icon h-4 w-4" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:paragraph {"className":"text-sm font-semibold text-navy"} --><p class="text-sm font-semibold text-navy">Need backup for urgent client tickets?</p><!-- /wp:paragraph --></div>
+					<!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} -->
+					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="life-buoy" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">Need backup for urgent client tickets?</h3><!-- /wp:heading --></div>
 					<!-- /wp:group -->
 					<!-- wp:paragraph {"className":"qs-small mt-3"} -->
 					<p class="qs-small mt-3">Fast onboarding and clear communication for agency-side delivery.</p>

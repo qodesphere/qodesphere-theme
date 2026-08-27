@@ -8,6 +8,7 @@
  */
 ?>
 <!-- wp:pattern {"slug":"qodesphere/wordpress-support-hero"} /-->
+<!-- wp:pattern {"slug":"qodesphere/wordpress-support-who-i-am"} /-->
 <!-- wp:pattern {"slug":"qodesphere/wordpress-support-problems"} /-->
 <!-- wp:pattern {"slug":"qodesphere/wordpress-support-process"} /-->
 <!-- wp:pattern {"slug":"qodesphere/wordpress-support-agency"} /-->
