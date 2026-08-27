@@ -8,8 +8,7 @@
  */
 ?>
 <!-- wp:pattern {"slug":"qodesphere/about-alt-hero"} /-->
-<!-- wp:pattern {"slug":"qodesphere/about-alt-metrics"} /-->
-<!-- wp:pattern {"slug":"qodesphere/about-alt-mission-values"} /-->
-<!-- wp:pattern {"slug":"qodesphere/about-alt-story-timeline"} /-->
-<!-- wp:pattern {"slug":"qodesphere/about-alt-leadership"} /-->
-<!-- wp:pattern {"slug":"qodesphere/about-alt-cta"} /-->
+<!-- wp:pattern {"slug":"qodesphere/about-alt-what-we-do"} /-->
+<!-- wp:pattern {"slug":"qodesphere/about-alt-story"} /-->
+<!-- wp:pattern {"slug":"qodesphere/about-alt-services"} /-->
+<!-- wp:pattern {"slug":"qodesphere/about-alt-testimonials"} /-->
