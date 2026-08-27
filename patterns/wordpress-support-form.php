@@ -24,7 +24,7 @@
 				<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
 				<div class="wp-block-group qs-card">
 					<!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} -->
-					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="route" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"text-xl font-semibold text-navy"} --><h3 class="wp-block-heading text-xl font-semibold text-navy">What happens next</h3><!-- /wp:heading --></div>
+					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="route" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">What happens next</h3><!-- /wp:heading --></div>
 					<!-- /wp:group -->
 					<!-- wp:list {"className":"qs-check-list list-none mt-4"} -->
 					<ul class="wp-block-list qs-check-list list-none mt-4"><!-- wp:list-item --><li>Initial review and feasibility check</li><!-- /wp:list-item --><!-- wp:list-item --><li>Clear scope recommendation</li><!-- /wp:list-item --><!-- wp:list-item --><li>Estimate before paid work starts</li><!-- /wp:list-item --></ul>
@@ -35,11 +35,22 @@
 				<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
 				<div class="wp-block-group qs-card">
 					<!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} -->
-					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="target" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"text-xl font-semibold text-navy"} --><h3 class="wp-block-heading text-xl font-semibold text-navy">Who this is for</h3><!-- /wp:heading --></div>
+					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="target" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">Who this is for</h3><!-- /wp:heading --></div>
 					<!-- /wp:group -->
 					<!-- wp:paragraph {"className":"qs-small mt-3"} -->
 					<p class="qs-small mt-3">Agencies, stores and business teams that need senior-level troubleshooting without adding permanent headcount.</p>
 					<!-- /wp:paragraph -->
+				</div>
+				<!-- /wp:group -->
+
+				<!-- wp:group {"className":"qs-card","layout":{"type":"default"}} -->
+				<div class="wp-block-group qs-card">
+					<!-- wp:group {"className":"flex items-center gap-3","layout":{"type":"default"}} -->
+					<div class="wp-block-group flex items-center gap-3"><!-- wp:html --><span class="inline-flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-light text-primary"><i data-lucide="clock" class="qs-icon h-5 w-5" aria-hidden="true"></i></span><!-- /wp:html --><!-- wp:heading {"level":3,"className":"font-serif text-lg font-semibold leading-snug text-navy"} --><h3 class="wp-block-heading font-serif text-lg font-semibold leading-snug text-navy">Office Hours</h3><!-- /wp:heading --></div>
+					<!-- /wp:group -->
+					<!-- wp:list {"className":"qs-check-list list-none mt-4"} -->
+					<ul class="wp-block-list qs-check-list list-none mt-4"><!-- wp:list-item --><li>Mon - Fri: 9:00 to 18:00 (UTC-3)</li><!-- /wp:list-item --><!-- wp:list-item --><li>Response time: within 1 business day</li><!-- /wp:list-item --><!-- wp:list-item --><li>Priority support for active clients</li><!-- /wp:list-item --></ul>
+					<!-- /wp:list -->
 				</div>
 				<!-- /wp:group -->
 			</div>
