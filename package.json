@@ -1,6 +1,6 @@
 {
 	"name": "qodesphere-theme",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"private": true,
 	"description": "Build pipeline for the QodeSphere WordPress block theme.",
 	"scripts": {
