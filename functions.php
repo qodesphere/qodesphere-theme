@@ -44,6 +44,27 @@ add_action( 'after_setup_theme', 'qodesphere_setup' );
  * Enqueues shared styles for frontend and editor.
  */
 function qodesphere_enqueue_styles() {
+	$fontawesome_style = 'assets/dist/vendor/fontawesome/css/fontawesome.min.css';
+	$fontawesome_brands_style = 'assets/dist/vendor/fontawesome/css/brands.min.css';
+
+	if ( file_exists( get_theme_file_path( $fontawesome_style ) ) ) {
+		wp_enqueue_style(
+			'qodesphere-fontawesome',
+			get_theme_file_uri( $fontawesome_style ),
+			array(),
+			qodesphere_asset_version( $fontawesome_style )
+		);
+	}
+
+	if ( file_exists( get_theme_file_path( $fontawesome_brands_style ) ) ) {
+		wp_enqueue_style(
+			'qodesphere-fontawesome-brands',
+			get_theme_file_uri( $fontawesome_brands_style ),
+			array( 'qodesphere-fontawesome' ),
+			qodesphere_asset_version( $fontawesome_brands_style )
+		);
+	}
+
 	if ( is_page( 'postgate' ) ) {
 		return;
 	}

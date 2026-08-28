@@ -12,12 +12,14 @@
 		"build:js:postgate": "mkdir -p ./assets/dist/js && terser ./assets/src/js/postgate.js --compress --mangle --output ./assets/dist/js/postgate.js",
 		"build:fonts": "mkdir -p ./assets/dist/fonts && cp ./assets/src/fonts/*.woff2 ./assets/dist/fonts/",
 		"build:icons": "mkdir -p ./assets/dist/icons && cp ./assets/src/icons/lucide-sprite.svg ./assets/dist/icons/lucide-sprite.svg",
+		"build:fontawesome": "mkdir -p ./assets/dist/vendor/fontawesome/css ./assets/dist/vendor/fontawesome/webfonts && cp ./node_modules/@fortawesome/fontawesome-free/css/fontawesome.min.css ./assets/dist/vendor/fontawesome/css/fontawesome.min.css && cp ./node_modules/@fortawesome/fontawesome-free/css/brands.min.css ./assets/dist/vendor/fontawesome/css/brands.min.css && cp ./node_modules/@fortawesome/fontawesome-free/webfonts/fa-brands-400.woff2 ./assets/dist/vendor/fontawesome/webfonts/fa-brands-400.woff2",
 		"check:css-scope": "npm run build:css && npm run build:css:postgate && node ./scripts/check-css-scope.js",
-		"build": "npm run build:css && npm run build:css:postgate && npm run build:js && npm run build:js:postgate && npm run build:fonts && npm run build:icons",
+		"build": "npm run build:css && npm run build:css:postgate && npm run build:js && npm run build:js:postgate && npm run build:fonts && npm run build:icons && npm run build:fontawesome",
 		"package:theme": "sh ./scripts/package-theme.sh",
 		"dist": "npm run build && npm run package:theme"
 	},
 	"devDependencies": {
+		"@fortawesome/fontawesome-free": "^7.3.1",
 		"autoprefixer": "^10.4.21",
 		"postcss": "^8.5.6",
 		"tailwindcss": "^3.4.18",
