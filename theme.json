@@ -438,7 +438,7 @@
 						"text": "var:preset|color|primary-hover"
 					},
 					"typography": {
-						"textDecoration": "underline"
+						"textDecoration": "none"
 					}
 				}
 			},

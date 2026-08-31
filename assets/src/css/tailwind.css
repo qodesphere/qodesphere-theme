@@ -109,6 +109,17 @@
 		@apply border-border-light bg-background text-text-primary hover:bg-background-soft;
 	}
 
+	a:hover,
+	a:focus-visible,
+	.qs-btn:hover,
+	.qs-btn:focus-visible,
+	.wp-element-button:hover,
+	.wp-element-button:focus-visible,
+	.wp-block-button__link:hover,
+	.wp-block-button__link:focus-visible {
+		text-decoration: none;
+	}
+
 	.qs-card {
 		@apply rounded-xl border border-border-light bg-background p-6 shadow-xs;
 	}
@@ -600,6 +611,10 @@ footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > 
 	@apply m-0 text-sm leading-relaxed text-text-secondary;
 }
 
+.qs-author-box__bio p + p {
+	@apply mt-3;
+}
+
 .qs-author-box__socials {
 	@apply mt-5 flex flex-wrap items-center gap-2;
 }
@@ -629,26 +644,8 @@ footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > 
 }
 
 @media (min-width: 640px) {
-	.qs-author-box-main {
-		display: grid;
-		grid-template-columns: 5rem minmax(0, 1fr);
-		column-gap: 2rem;
-		align-items: start;
-	}
-
 	.qs-author-box-main .qs-author-box__header {
-		display: contents;
-	}
-
-	.qs-author-box-main .qs-author-box__avatar {
-		grid-column: 1;
-		grid-row: 1 / span 3;
-	}
-
-	.qs-author-box-main .qs-author-box__identity,
-	.qs-author-box-main .qs-author-box__bio,
-	.qs-author-box-main .qs-author-box__socials {
-		grid-column: 2;
+		@apply items-start gap-8;
 	}
 
 	.qs-author-box-main .qs-author-box__bio {
@@ -697,6 +694,11 @@ footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > 
 
 .wp-block-group .wp-block-post-comments-form .wp-element-button {
 	@apply qs-btn qs-btn-primary;
+}
+
+.wp-block-group .wp-block-post-comments-form .form-submit,
+.wp-block-group .wp-block-post-comments-form .form-submit.wp-block-button {
+	margin: 0;
 }
 
 .wp-block-group .comment-respond {
