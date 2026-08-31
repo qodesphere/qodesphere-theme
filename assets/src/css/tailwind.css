@@ -605,7 +605,11 @@ footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > 
 }
 
 .qs-author-box__social {
-	@apply inline-flex h-9 w-9 items-center justify-center rounded-full bg-primary-light text-primary transition-colors hover:bg-primary hover:text-text-inverse;
+	@apply inline-flex h-8 w-8 items-center justify-center rounded-full bg-primary-light text-primary transition-colors hover:bg-primary hover:text-text-inverse;
+}
+
+.qs-author-box__social .qs-icon {
+	@apply h-3.5 w-3.5;
 }
 
 .qs-author-box-main {
