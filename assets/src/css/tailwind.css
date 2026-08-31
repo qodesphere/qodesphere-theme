@@ -378,15 +378,32 @@ body.admin-bar #site-header {
 }
 
 .qs-brevo-newsletter {
-	@apply qs-card;
+	@apply relative overflow-hidden rounded-2xl border border-border-light bg-navy px-6 py-7 text-text-inverse shadow-xs;
+}
+
+.qs-brevo-newsletter::before {
+	content: "";
+	@apply pointer-events-none absolute right-5 top-5 h-24 w-24 bg-text-inverse/10;
+	-webkit-mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.7' viewBox='0 0 24 24'%3E%3Cpath d='m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7'/%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3C/svg%3E");
+	mask-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='%23000' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.7' viewBox='0 0 24 24'%3E%3Cpath d='m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7'/%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3C/svg%3E");
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+	-webkit-mask-position: center;
+	mask-position: center;
+	-webkit-mask-size: 100% 100%;
+	mask-size: 100% 100%;
+}
+
+.qs-brevo-newsletter > * {
+	@apply relative z-10;
 }
 
 .qs-brevo-newsletter__title {
-	@apply font-serif text-lg font-semibold leading-snug text-navy;
+	@apply font-serif text-xl font-semibold leading-snug text-text-inverse;
 }
 
 .qs-brevo-newsletter__description {
-	@apply qs-small mt-2;
+	@apply mt-3 text-sm leading-relaxed text-text-inverse/80;
 }
 
 .qs-brevo-newsletter__form,
@@ -411,7 +428,7 @@ body.admin-bar #site-header {
 }
 
 .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > p {
-	@apply flex flex-col gap-3 sm:flex-row;
+	@apply flex flex-col gap-4;
 }
 
 .qs-brevo-newsletter .sib_signup_form .sib-email-area,
@@ -421,12 +438,19 @@ body.admin-bar #site-header {
 
 .qs-brevo-newsletter .sib_signup_form .sib-default-btn,
 .qs-brevo-newsletter .sib_signup_form input[type="submit"] {
-	@apply qs-btn qs-btn-primary w-full whitespace-nowrap px-5 sm:w-auto;
+	@apply qs-btn qs-btn-primary mt-3 w-full whitespace-nowrap px-5 py-3.5;
 }
 
-.qs-brevo-newsletter .sib_signup_form .sib_msg_disp,
 .qs-brevo-newsletter .sib_signup_form .sib-alert-message {
-	@apply mt-3 rounded-lg border border-border-light bg-background-soft px-3 py-2 text-sm leading-relaxed text-text-secondary;
+	@apply mt-3 rounded-lg border border-text-inverse/10 bg-text-inverse/10 px-3 py-2 text-sm leading-relaxed text-text-inverse/80;
+}
+
+.qs-brevo-newsletter .sib_signup_form .sib_msg_disp {
+	display: none;
+}
+
+.qs-brevo-newsletter .sib_signup_form .sib_msg_disp:has(.sib-alert-message) {
+	display: block;
 }
 
 .qs-brevo-newsletter .sib_signup_form .sib-alert-message-success {
@@ -439,15 +463,15 @@ body.admin-bar #site-header {
 }
 
 .qs-single-newsletter-cta {
-	@apply mt-10 rounded-2xl border border-border-light bg-navy px-6 py-8 text-text-inverse shadow-xs sm:px-8 md:px-10;
+	@apply mt-10 px-6 py-8 sm:px-8 md:px-10;
 }
 
 .qs-single-newsletter-cta .qs-brevo-newsletter__title {
-	@apply text-2xl text-text-inverse;
+	@apply text-2xl;
 }
 
 .qs-single-newsletter-cta .qs-brevo-newsletter__description {
-	@apply mt-3 text-base leading-relaxed text-text-inverse/80;
+	@apply text-base;
 }
 
 .qs-single-newsletter-cta .sib_signup_form .sib-email-area,
@@ -458,6 +482,41 @@ body.admin-bar #site-header {
 .qs-single-newsletter-cta .sib_signup_form .sib_msg_disp,
 .qs-single-newsletter-cta .sib_signup_form .sib-alert-message {
 	@apply border-text-inverse/10 bg-text-inverse/10 text-text-inverse/80;
+}
+
+footer .qs-brevo-newsletter {
+	@apply border-0 bg-transparent p-0 text-text-inverse shadow-none;
+}
+
+footer .qs-brevo-newsletter::before {
+	display: none;
+}
+
+footer .qs-brevo-newsletter__title {
+	@apply text-sm font-semibold uppercase tracking-[0.08em] text-text-inverse;
+}
+
+footer .qs-brevo-newsletter__description {
+	@apply mt-4 text-sm leading-relaxed text-text-inverse/75;
+}
+
+footer .qs-brevo-newsletter__form,
+footer .qs-brevo-newsletter .sib_signup_form {
+	@apply mt-0;
+}
+
+footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > p {
+	@apply flex-row gap-2;
+}
+
+footer .qs-brevo-newsletter .sib_signup_form .sib-email-area,
+footer .qs-brevo-newsletter .sib_signup_form input[type="email"] {
+	@apply border-border-strong bg-background text-text-primary placeholder:text-text-muted focus:border-primary;
+}
+
+footer .qs-brevo-newsletter .sib_signup_form .sib-default-btn,
+footer .qs-brevo-newsletter .sib_signup_form input[type="submit"] {
+	@apply mt-0 w-auto px-4 py-3;
 }
 
 .qs-newsletter-signup__form {
