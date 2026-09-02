@@ -273,6 +273,15 @@
 		@apply inline-block h-5 w-5 shrink-0 align-middle;
 	}
 
+	.qs-h3 a {
+		@apply text-inherit no-underline;
+	}
+
+	.qs-h3 a:hover,
+	.qs-h3 a:focus-visible {
+		@apply text-inherit no-underline;
+	}
+
 	.qs-check-list,
 	.wp-site-blocks main ul.wp-block-list:not(.list-disc):not(.list-none),
 	.wp-site-blocks main .wp-block-column > ul.has-text-secondary-color:not(.list-disc):not(.list-none) {
