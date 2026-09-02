@@ -1558,6 +1558,22 @@ footer .qs-brevo-newsletter .sib_signup_form [class*="sib_signup_box_inside"] > 
 	color: var(--qs-prose-primary-hover);
 }
 
+.qs-single-post-content .qs-h3 a:not(.wp-element-button),
+.wp-block-post-content .qs-h3 a:not(.wp-element-button),
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container .qs-h3 a:not(.wp-element-button),
+.editor-styles-wrapper .wp-block-post-content .qs-h3 a:not(.wp-element-button),
+.qs-single-post-content .qs-h3 a:not(.wp-element-button):hover,
+.qs-single-post-content .qs-h3 a:not(.wp-element-button):focus-visible,
+.wp-block-post-content .qs-h3 a:not(.wp-element-button):hover,
+.wp-block-post-content .qs-h3 a:not(.wp-element-button):focus-visible,
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container .qs-h3 a:not(.wp-element-button):hover,
+.editor-styles-wrapper .block-editor-block-list__layout.is-root-container .qs-h3 a:not(.wp-element-button):focus-visible,
+.editor-styles-wrapper .wp-block-post-content .qs-h3 a:not(.wp-element-button):hover,
+.editor-styles-wrapper .wp-block-post-content .qs-h3 a:not(.wp-element-button):focus-visible {
+	color: inherit;
+	text-decoration: none;
+}
+
 .qs-single-post-content code,
 .qs-single-post-content kbd,
 .editor-styles-wrapper .block-editor-block-list__layout.is-root-container code,
